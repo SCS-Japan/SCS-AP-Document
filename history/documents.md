@@ -1,6 +1,6 @@
 # 取得対象のページと文書
 
-最終確認：2026-11-27
+最終確認：2026-12-01
 
 ## ページ
 
@@ -274,7 +274,7 @@
 |---|---|---|---|---|---|
 | 2026-11-27 | documents（最新） | 419 KB | +1 / -1 | [原本](../documents/scs/regulation/SCS-330B_kenshuu-jissi-kijyun.pdf) / [md](../documents/scs/regulation/SCS-330B_kenshuu-jissi-kijyun.pdf.md) | [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-330B_kenshuu-jissi-kijyun.pdf.diff) |
 | 2026-11-02 | archive | 419 KB | +3 / -2 | [原本](../archive/scs/regulation/2026-11-02_SCS-330B_kenshuu-jissi-kijyun.pdf) / [md](../archive/scs/regulation/2026-11-02_SCS-330B_kenshuu-jissi-kijyun.pdf.md) | [diff](diffs/2026-11-02/www.ipa.go.jp__security__scs__rcu1hd0000007af3-att__SCS-330B_kenshuu-jissi-kijyun.pdf.diff) |
-| 2026-09-18 | archive | 473 KB | — | [原本](../archive/scs/regulation-advisory-committeess/2026-10-28_SCS-330B_kenshuu-jissi-kijyun.pdf) / [md](../archive/scs/regulation-advisory-committeess/2026-10-28_SCS-330B_kenshuu-jissi-kijyun.pdf.md) | — |
+| 2026-09-18 | archive | 473 KB | — | [原本](../archive/scs/regulation/2026-10-28_SCS-330B_kenshuu-jissi-kijyun.pdf) / [md](../archive/scs/regulation/2026-10-28_SCS-330B_kenshuu-jissi-kijyun.pdf.md) | — |
 
 </details>
 
