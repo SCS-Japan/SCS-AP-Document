@@ -1,0 +1,44 @@
+--- archive/scs/2026-10-30_requirements-criteria.md
++++ documents/scs/requirements-criteria.md
+@@ -2,6 +2,6 @@
+ source: https://www.ipa.go.jp/security/scs/requirements-criteria.html
+-title: "要求事項・評価基準"
+-dates: ["公開日：2026年4月21日", "最終更新日：2026年10月29日"]
++title: "要求事項・評価基準及び評価用ガイド類"
++dates: ["公開日：2026年4月21日", "最終更新日：2026年12月1日"]
+ ---
+-# 要求事項・評価基準
++# 要求事項・評価基準及び評価用ガイド類
+ 
+@@ -9,3 +9,3 @@
+ 
+-最終更新日：2026年10月29日
++最終更新日：2026年12月1日
+ 
+@@ -41,4 +41,4 @@
+ - SCS-410
+-- [★3・★4 自己評価等ガイド(PDF:1.3 MB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.pdf)
+-- 更新日：2026年10月29日
++- [★3・★4 自己評価等ガイド(PDF:1.3 MB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.1.pdf)
++- 更新日：2026年12月1日
+ 
+@@ -50,4 +50,4 @@
+   自己評価で用いるアセスメントシート（テンプレート）を以下に掲載する。
+-- [★3・★4 自己評価等ガイド 別紙\_アセスメントシート(Excel:134 KB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410AP-self-assess-sheet-v1.0.xlsx)
+-- 更新日：2026年10月29日
++- [★3・★4 自己評価等ガイド 別紙\_アセスメントシート(Excel:104 KB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410AP-self-assess-sheet-v1.0.1.xlsx)
++- 更新日：2026年12月1日
+ 
+@@ -56,4 +56,4 @@
+ - SCS-420
+-- [★4 第三者評価ガイド(PDF:1.2 MB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf)
+-- 更新日：2026年10月29日
++- [★4 第三者評価ガイド(PDF:1.2 MB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.1.pdf)
++- 更新日：2026年12月1日
+ 
+@@ -87,2 +87,5 @@
+ 
++- 2026年12月1日
++
++  ★3・★4 自己評価等ガイド、★3・★4 自己評価等ガイド 別紙\_アセスメントシート、★4 第三者評価ガイドについて、軽微な修正を行い、バージョンを更新しました。
+ - 2026年10月29日

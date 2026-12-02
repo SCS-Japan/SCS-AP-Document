@@ -241,14 +241,15 @@
         }
       ]
     },
-    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.pdf": {
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.1.pdf": {
       "doc_no": "SCS-410",
-      "first_seen": "2026-10-28",
-      "official_updated": "2026年10月29日",
+      "first_seen": "2026-12-02",
+      "official_updated": "2026年12月1日",
       "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
       "pages": [
         "https://www.ipa.go.jp/security/scs/requirements-criteria.html"
       ],
+      "replaces": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.pdf",
       "section": "評価用ガイド",
       "status": "active",
       "title": "★3・★4 自己評価等ガイド",
@@ -269,27 +270,58 @@
         },
         {
           "added": 30,
+          "archived": true,
           "date": "2026-10-29",
           "diff": "history/diffs/2026-10-29/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-410-self-assess-guide-v1.0.pdf.diff",
           "last_modified": "Thu, 29 Oct 2026 06:31:35 GMT",
-          "markdown": "documents/scs/requirements-criteria/SCS-410-self-assess-guide-v1.0.pdf.md",
-          "original": "documents/scs/requirements-criteria/SCS-410-self-assess-guide-v1.0.pdf",
+          "markdown": "archive/scs/requirements-criteria/2026-10-29_SCS-410-self-assess-guide-v1.0.pdf.md",
+          "original": "archive/scs/requirements-criteria/2026-10-29_SCS-410-self-assess-guide-v1.0.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
           "removed": 19,
           "sha256": "fc61ddc351f4fc6af3a5a4b7285db563ea17216b6edc1c704ed1d565a5331ce9",
           "size": 1267026,
           "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.pdf",
           "version": "2026-10-29"
+        },
+        {
+          "added": 129,
+          "date": "2026-12-02",
+          "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-410-self-assess-guide-v1.0.1.pdf.diff",
+          "last_modified": "Tue, 01 Dec 2026 08:02:23 GMT",
+          "markdown": "documents/scs/requirements-criteria/SCS-410-self-assess-guide-v1.0.1.pdf.md",
+          "original": "documents/scs/requirements-criteria/SCS-410-self-assess-guide-v1.0.1.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
+          "removed": 31,
+          "sha256": "21f621e31060f9469238c464a7ad513e2fce694ccf903c2ad0c426bc578ac2eb",
+          "size": 1271785,
+          "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.1.pdf",
+          "version": "2026-12-02"
         }
       ]
     },
-    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410AP-self-assess-sheet-v1.0.xlsx": {
-      "doc_no": "SCS-410AP",
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.pdf": {
+      "doc_no": "SCS-410",
       "first_seen": "2026-10-28",
+      "official_updated": "2026年10月29日",
+      "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/requirements-criteria.html"
+      ],
+      "removed": "2026-12-02",
+      "section": "評価用ガイド",
+      "status": "replaced",
+      "title": "★3・★4 自己評価等ガイド",
+      "versions": []
+    },
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410AP-self-assess-sheet-v1.0.1.xlsx": {
+      "doc_no": "SCS-410AP",
+      "first_seen": "2026-12-02",
       "official_updated": null,
       "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
       "pages": [
         "https://www.ipa.go.jp/security/scs/requirements-criteria.html"
       ],
+      "replaces": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410AP-self-assess-sheet-v1.0.xlsx",
       "section": "評価用ガイド",
       "status": "active",
       "title": "★3・★4 自己評価等ガイド 別紙_アセスメントシート",
@@ -310,27 +342,58 @@
         },
         {
           "added": 5,
+          "archived": true,
           "date": "2026-10-29",
           "diff": "history/diffs/2026-10-29/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-410AP-self-assess-sheet-v1.0.xlsx.diff",
           "last_modified": "Thu, 29 Oct 2026 06:31:35 GMT",
-          "markdown": "documents/scs/requirements-criteria/SCS-410AP-self-assess-sheet-v1.0.xlsx.md",
-          "original": "documents/scs/requirements-criteria/SCS-410AP-self-assess-sheet-v1.0.xlsx",
+          "markdown": "archive/scs/requirements-criteria/2026-10-29_SCS-410AP-self-assess-sheet-v1.0.xlsx.md",
+          "original": "archive/scs/requirements-criteria/2026-10-29_SCS-410AP-self-assess-sheet-v1.0.xlsx",
+          "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
           "removed": 5,
           "sha256": "a91cf8bcd798c40a3e2d989bb76c81a0c1da1f5063f062bb9cbbfbc8ec6731e5",
           "size": 136622,
           "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410AP-self-assess-sheet-v1.0.xlsx",
           "version": "2026-10-29"
+        },
+        {
+          "added": 143,
+          "date": "2026-12-02",
+          "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-410AP-self-assess-sheet-v1.0.1.xlsx.diff",
+          "last_modified": "Tue, 01 Dec 2026 08:02:24 GMT",
+          "markdown": "documents/scs/requirements-criteria/SCS-410AP-self-assess-sheet-v1.0.1.xlsx.md",
+          "original": "documents/scs/requirements-criteria/SCS-410AP-self-assess-sheet-v1.0.1.xlsx",
+          "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
+          "removed": 143,
+          "sha256": "4226914fd70ec9588294a4f93bf774c4ada68db6d00876d24f421a78a3456140",
+          "size": 106172,
+          "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410AP-self-assess-sheet-v1.0.1.xlsx",
+          "version": "2026-12-02"
         }
       ]
     },
-    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf": {
-      "doc_no": "SCS-420",
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410AP-self-assess-sheet-v1.0.xlsx": {
+      "doc_no": "SCS-410AP",
       "first_seen": "2026-10-28",
-      "official_updated": "2026年10月29日",
+      "official_updated": null,
       "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
       "pages": [
         "https://www.ipa.go.jp/security/scs/requirements-criteria.html"
       ],
+      "removed": "2026-12-02",
+      "section": "評価用ガイド",
+      "status": "replaced",
+      "title": "★3・★4 自己評価等ガイド 別紙_アセスメントシート",
+      "versions": []
+    },
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.1.pdf": {
+      "doc_no": "SCS-420",
+      "first_seen": "2026-12-02",
+      "official_updated": "2026年12月1日",
+      "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/requirements-criteria.html"
+      ],
+      "replaces": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf",
       "section": "評価用ガイド",
       "status": "active",
       "title": "★4 第三者評価ガイド",
@@ -351,18 +414,48 @@
         },
         {
           "added": 15,
+          "archived": true,
           "date": "2026-10-29",
           "diff": "history/diffs/2026-10-29/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-420-3rdparty-assess-guide-v1.0.pdf.diff",
           "last_modified": "Thu, 29 Oct 2026 06:31:35 GMT",
-          "markdown": "documents/scs/requirements-criteria/SCS-420-3rdparty-assess-guide-v1.0.pdf.md",
-          "original": "documents/scs/requirements-criteria/SCS-420-3rdparty-assess-guide-v1.0.pdf",
+          "markdown": "archive/scs/requirements-criteria/2026-10-29_SCS-420-3rdparty-assess-guide-v1.0.pdf.md",
+          "original": "archive/scs/requirements-criteria/2026-10-29_SCS-420-3rdparty-assess-guide-v1.0.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
           "removed": 10,
           "sha256": "3e06292b6ab42c1b018dadd474699764668cfc30930c70e8f7c9dde34ef87392",
           "size": 1195859,
           "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf",
           "version": "2026-10-29"
+        },
+        {
+          "added": 56,
+          "date": "2026-12-02",
+          "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-420-3rdparty-assess-guide-v1.0.1.pdf.diff",
+          "last_modified": "Tue, 01 Dec 2026 08:02:25 GMT",
+          "markdown": "documents/scs/requirements-criteria/SCS-420-3rdparty-assess-guide-v1.0.1.pdf.md",
+          "original": "documents/scs/requirements-criteria/SCS-420-3rdparty-assess-guide-v1.0.1.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
+          "removed": 15,
+          "sha256": "ad7860409e853e37d91145ccafd0ef1ea3f11cb66bb3136033fecc78fe924880",
+          "size": 1196227,
+          "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.1.pdf",
+          "version": "2026-12-02"
         }
       ]
+    },
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf": {
+      "doc_no": "SCS-420",
+      "first_seen": "2026-10-28",
+      "official_updated": "2026年10月29日",
+      "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/requirements-criteria.html"
+      ],
+      "removed": "2026-12-02",
+      "section": "評価用ガイド",
+      "status": "replaced",
+      "title": "★4 第三者評価ガイド",
+      "versions": []
     },
     "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-430-vuln-assess-guide-v1.0.pdf": {
       "doc_no": "SCS-430",
@@ -1305,7 +1398,7 @@
     "https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-100.pdf": {
       "doc_no": "SCS-100",
       "first_seen": "2026-11-27",
-      "official_updated": "2026年8月28日",
+      "official_updated": "2026年12月1日",
       "page": "https://www.ipa.go.jp/security/scs/regulation.html",
       "pages": [
         "https://www.ipa.go.jp/security/scs/regulation.html"
@@ -1332,17 +1425,32 @@
         },
         {
           "added": 1,
+          "archived": true,
           "date": "2026-11-27",
           "diff": "history/diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-100.pdf.diff",
           "last_modified": "Fri, 27 Nov 2026 06:03:12 GMT",
-          "markdown": "documents/scs/regulation/SCS-100.pdf.md",
-          "original": "documents/scs/regulation/SCS-100.pdf",
+          "markdown": "archive/scs/regulation/2026-11-27_SCS-100.pdf.md",
+          "original": "archive/scs/regulation/2026-11-27_SCS-100.pdf",
           "page": "https://www.ipa.go.jp/security/scs/regulation.html",
           "removed": 1,
           "sha256": "0837060fb203cbf01fb904332163b80d7395793c78602ce059b70f5ac2d951f3",
           "size": 351486,
           "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-100.pdf",
           "version": "2026-11-27"
+        },
+        {
+          "added": 17,
+          "date": "2026-12-02",
+          "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-100.pdf.diff",
+          "last_modified": "Tue, 01 Dec 2026 08:02:26 GMT",
+          "markdown": "documents/scs/regulation/SCS-100.pdf.md",
+          "original": "documents/scs/regulation/SCS-100.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/regulation.html",
+          "removed": 14,
+          "sha256": "298c52d30506c413eed8f1af235467531842aba9759e304bbab24551cde71d26",
+          "size": 403469,
+          "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-100.pdf",
+          "version": "2026-12-02"
         }
       ]
     },
@@ -2017,10 +2125,130 @@
   },
   "events": [
     {
+      "added": 14,
+      "date": "2026-12-02",
+      "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__index.html.diff",
+      "markdown": "documents/scs/index.md",
+      "original": null,
+      "removed": 11,
+      "title": "サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月1日] お知らせを追加しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/index.html",
+      "version": "2026-12-02"
+    },
+    {
+      "added": 7,
+      "date": "2026-12-02",
+      "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__regulation.html.diff",
+      "markdown": "documents/scs/regulation.md",
+      "original": null,
+      "removed": 4,
+      "title": "制度規程 [2026年12月1日] 基本規程を一部修正し、再公開しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/regulation.html",
+      "version": "2026-12-02"
+    },
+    {
+      "added": 13,
+      "date": "2026-12-02",
+      "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__requirements-criteria.html.diff",
+      "markdown": "documents/scs/requirements-criteria.md",
+      "original": null,
+      "removed": 10,
+      "title": "要求事項・評価基準及び評価用ガイド類 [2026年12月1日] ★3・★4 自己評価等ガイド、★3・★4 自己評価等ガイド 別紙_アセスメントシート、★4 第三者評価ガイドについて、軽微な修正を行い、バージョンを更新しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
+      "version": "2026-12-02"
+    },
+    {
+      "added": 9,
+      "date": "2026-12-02",
+      "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__faq.html.diff",
+      "markdown": "documents/scs/faq.md",
+      "original": null,
+      "removed": 7,
+      "title": "よくある質問 [2026年12月1日] よくある質問を一部修正しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/faq.html",
+      "version": "2026-12-02"
+    },
+    {
+      "added": 25,
+      "date": "2026-12-02",
+      "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__related-regulations-policies.html.diff",
+      "markdown": "documents/scs/related-regulations-policies.md",
+      "original": null,
+      "removed": 2,
+      "title": "関連制度・施策 [2026年12月2日] 関連情報について追記しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/related-regulations-policies.html",
+      "version": "2026-12-02"
+    },
+    {
+      "added": 7,
+      "date": "2026-12-02",
+      "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__sme__otasuke-scs.html.diff",
+      "markdown": "documents/sme/otasuke-scs.md",
+      "original": null,
+      "removed": 8,
+      "title": "サイバーセキュリティお助け隊サービス（新類型）実証事業 [2026年12月1日] 事業者の募集状況等を更新",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
+      "version": "2026-12-02"
+    },
+    {
+      "added": 17,
+      "date": "2026-12-02",
+      "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-100.pdf.diff",
+      "markdown": "documents/scs/regulation/SCS-100.pdf.md",
+      "original": "documents/scs/regulation/SCS-100.pdf",
+      "removed": 14,
+      "title": "基本規程",
+      "type": "文書更新",
+      "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-100.pdf",
+      "version": "2026-12-02"
+    },
+    {
+      "added": 129,
+      "date": "2026-12-02",
+      "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-410-self-assess-guide-v1.0.1.pdf.diff",
+      "markdown": "documents/scs/requirements-criteria/SCS-410-self-assess-guide-v1.0.1.pdf.md",
+      "original": "documents/scs/requirements-criteria/SCS-410-self-assess-guide-v1.0.1.pdf",
+      "removed": 31,
+      "title": "★3・★4 自己評価等ガイド（SCS-410-self-assess-guide-v1.0.pdf → SCS-410-self-assess-guide-v1.0.1.pdf）",
+      "type": "文書差し替え",
+      "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.1.pdf",
+      "version": "2026-12-02"
+    },
+    {
+      "added": 143,
+      "date": "2026-12-02",
+      "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-410AP-self-assess-sheet-v1.0.1.xlsx.diff",
+      "markdown": "documents/scs/requirements-criteria/SCS-410AP-self-assess-sheet-v1.0.1.xlsx.md",
+      "original": "documents/scs/requirements-criteria/SCS-410AP-self-assess-sheet-v1.0.1.xlsx",
+      "removed": 143,
+      "title": "★3・★4 自己評価等ガイド 別紙_アセスメントシート（SCS-410AP-self-assess-sheet-v1.0.xlsx → SCS-410AP-self-assess-sheet-v1.0.1.xlsx）",
+      "type": "文書差し替え",
+      "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410AP-self-assess-sheet-v1.0.1.xlsx",
+      "version": "2026-12-02"
+    },
+    {
+      "added": 56,
+      "date": "2026-12-02",
+      "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-420-3rdparty-assess-guide-v1.0.1.pdf.diff",
+      "markdown": "documents/scs/requirements-criteria/SCS-420-3rdparty-assess-guide-v1.0.1.pdf.md",
+      "original": "documents/scs/requirements-criteria/SCS-420-3rdparty-assess-guide-v1.0.1.pdf",
+      "removed": 15,
+      "title": "★4 第三者評価ガイド（SCS-420-3rdparty-assess-guide-v1.0.pdf → SCS-420-3rdparty-assess-guide-v1.0.1.pdf）",
+      "type": "文書差し替え",
+      "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.1.pdf",
+      "version": "2026-12-02"
+    },
+    {
       "added": 12,
       "date": "2026-11-27",
       "diff": "history/diffs/2026-11-27/www.ipa.go.jp__security__scs__index.html.diff",
-      "markdown": "documents/scs/index.md",
+      "markdown": "archive/scs/2026-11-27_index.md",
       "original": null,
       "removed": 11,
       "title": "サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）",
@@ -2032,7 +2260,7 @@
       "added": 0,
       "date": "2026-11-27",
       "diff": null,
-      "markdown": "documents/scs/regulation.md",
+      "markdown": "archive/scs/2026-11-27_regulation.md",
       "note": "トップページ配下から追加",
       "original": null,
       "removed": 0,
@@ -2058,7 +2286,7 @@
       "added": 1,
       "date": "2026-11-27",
       "diff": "history/diffs/2026-11-27/www.ipa.go.jp__security__scs__faq.html.diff",
-      "markdown": "documents/scs/faq.md",
+      "markdown": "archive/scs/2026-11-27_faq.md",
       "original": null,
       "removed": 1,
       "title": "よくある質問",
@@ -2088,8 +2316,8 @@
       "added": 1,
       "date": "2026-11-27",
       "diff": "history/diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-100.pdf.diff",
-      "markdown": "documents/scs/regulation/SCS-100.pdf.md",
-      "original": "documents/scs/regulation/SCS-100.pdf",
+      "markdown": "archive/scs/regulation/2026-11-27_SCS-100.pdf.md",
+      "original": "archive/scs/regulation/2026-11-27_SCS-100.pdf",
       "removed": 1,
       "title": "基本規程（SCS-100.pdf → SCS-100.pdf）",
       "type": "文書差し替え",
@@ -2376,7 +2604,7 @@
       "added": 8,
       "date": "2026-11-09",
       "diff": "history/diffs/2026-11-09/www.ipa.go.jp__security__sme__otasuke-scs.html.diff",
-      "markdown": "documents/sme/otasuke-scs.md",
+      "markdown": "archive/sme/2026-11-09_otasuke-scs.md",
       "original": null,
       "removed": 8,
       "title": "サイバーセキュリティお助け隊サービス（新類型）実証事業 [2026年11月9日] 事業者の募集状況等を更新",
@@ -2436,7 +2664,7 @@
       "added": 4,
       "date": "2026-10-30",
       "diff": "history/diffs/2026-10-30/www.ipa.go.jp__security__scs__requirements-criteria.html.diff",
-      "markdown": "documents/scs/requirements-criteria.md",
+      "markdown": "archive/scs/2026-10-30_requirements-criteria.md",
       "original": null,
       "removed": 2,
       "title": "要求事項・評価基準 [2026年10月29日] ★3・★4 要求事項・評価基準、★3・★4 自己評価等ガイド、★3・★4 自己評価等ガイド 別紙 アセスメントシート、★4 第三者評価ガイドについて、軽微な修正を行いました。なお、バージョンの変更はありません。",
@@ -2484,8 +2712,8 @@
       "added": 30,
       "date": "2026-10-29",
       "diff": "history/diffs/2026-10-29/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-410-self-assess-guide-v1.0.pdf.diff",
-      "markdown": "documents/scs/requirements-criteria/SCS-410-self-assess-guide-v1.0.pdf.md",
-      "original": "documents/scs/requirements-criteria/SCS-410-self-assess-guide-v1.0.pdf",
+      "markdown": "archive/scs/requirements-criteria/2026-10-29_SCS-410-self-assess-guide-v1.0.pdf.md",
+      "original": "archive/scs/requirements-criteria/2026-10-29_SCS-410-self-assess-guide-v1.0.pdf",
       "removed": 19,
       "title": "★3・★4 自己評価等ガイド",
       "type": "文書更新",
@@ -2496,8 +2724,8 @@
       "added": 5,
       "date": "2026-10-29",
       "diff": "history/diffs/2026-10-29/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-410AP-self-assess-sheet-v1.0.xlsx.diff",
-      "markdown": "documents/scs/requirements-criteria/SCS-410AP-self-assess-sheet-v1.0.xlsx.md",
-      "original": "documents/scs/requirements-criteria/SCS-410AP-self-assess-sheet-v1.0.xlsx",
+      "markdown": "archive/scs/requirements-criteria/2026-10-29_SCS-410AP-self-assess-sheet-v1.0.xlsx.md",
+      "original": "archive/scs/requirements-criteria/2026-10-29_SCS-410AP-self-assess-sheet-v1.0.xlsx",
       "removed": 5,
       "title": "★3・★4 自己評価等ガイド 別紙_アセスメントシート",
       "type": "文書更新",
@@ -2508,8 +2736,8 @@
       "added": 15,
       "date": "2026-10-29",
       "diff": "history/diffs/2026-10-29/www.ipa.go.jp__security__scs__rcu1hd0000007a2i-att__SCS-420-3rdparty-assess-guide-v1.0.pdf.diff",
-      "markdown": "documents/scs/requirements-criteria/SCS-420-3rdparty-assess-guide-v1.0.pdf.md",
-      "original": "documents/scs/requirements-criteria/SCS-420-3rdparty-assess-guide-v1.0.pdf",
+      "markdown": "archive/scs/requirements-criteria/2026-10-29_SCS-420-3rdparty-assess-guide-v1.0.pdf.md",
+      "original": "archive/scs/requirements-criteria/2026-10-29_SCS-420-3rdparty-assess-guide-v1.0.pdf",
       "removed": 10,
       "title": "★4 第三者評価ガイド",
       "type": "文書更新",
@@ -2597,7 +2825,7 @@
       "added": 0,
       "date": "2026-10-28",
       "diff": null,
-      "markdown": "documents/scs/related-regulations-policies.md",
+      "markdown": "archive/scs/2026-10-28_related-regulations-policies.md",
       "note": "トップページ配下から追加",
       "original": null,
       "removed": 0,
@@ -3298,7 +3526,7 @@
         "最終更新日：2026年11月27日"
       ],
       "first_seen": "2026-11-27",
-      "order": 7,
+      "order": 5,
       "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -3348,7 +3576,7 @@
         "最終更新日：2026年11月4日"
       ],
       "first_seen": "2026-10-28",
-      "order": 3,
+      "order": 4,
       "page": "https://www.ipa.go.jp/security/scs/details.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -3385,6 +3613,10 @@
     "https://www.ipa.go.jp/security/scs/faq.html": {
       "changelog": [
         {
+          "date": "2026年12月1日",
+          "text": "よくある質問を一部修正しました。"
+        },
+        {
           "date": "2026年10月30日",
           "text": "よくある質問を一部修正しました。"
         },
@@ -3407,14 +3639,14 @@
       ],
       "dates": [
         "公開日：2026年4月21日",
-        "最終更新日：2026年10月30日"
+        "最終更新日：2026年12月1日"
       ],
       "first_seen": "2026-10-28",
-      "order": 8,
+      "order": 7,
       "page": "https://www.ipa.go.jp/security/scs/faq.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "d625854b485301bc51b9ef365acec3db8c7dead0c0c6eaa2939e11428572227d",
+      "sha256": "b79bac5563167194114d0b936388f5390a200552c4ee7b8fbc7d4aacdeda3a78",
       "status": "active",
       "title": "よくある質問",
       "versions": [
@@ -3443,20 +3675,36 @@
         },
         {
           "added": 1,
+          "archived": true,
           "date": "2026-11-27",
           "diff": "history/diffs/2026-11-27/www.ipa.go.jp__security__scs__faq.html.diff",
-          "markdown": "documents/scs/faq.md",
+          "markdown": "archive/scs/2026-11-27_faq.md",
           "page": "https://www.ipa.go.jp/security/scs/faq.html",
           "removed": 1,
           "sha256": "d625854b485301bc51b9ef365acec3db8c7dead0c0c6eaa2939e11428572227d",
           "url": "https://www.ipa.go.jp/security/scs/faq.html",
           "version": "2026-11-27"
+        },
+        {
+          "added": 9,
+          "date": "2026-12-02",
+          "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__faq.html.diff",
+          "markdown": "documents/scs/faq.md",
+          "page": "https://www.ipa.go.jp/security/scs/faq.html",
+          "removed": 7,
+          "sha256": "b79bac5563167194114d0b936388f5390a200552c4ee7b8fbc7d4aacdeda3a78",
+          "url": "https://www.ipa.go.jp/security/scs/faq.html",
+          "version": "2026-12-02"
         }
       ],
       "via": "トップページ配下"
     },
     "https://www.ipa.go.jp/security/scs/index.html": {
       "changelog": [
+        {
+          "date": "2026年12月1日",
+          "text": "お知らせを追加しました。"
+        },
         {
           "date": "2026年10月28日",
           "text": "お知らせを追加しました。"
@@ -3492,10 +3740,6 @@
         {
           "date": "2026年5月29日",
           "text": "お知らせを追加しました。"
-        },
-        {
-          "date": "2026年4月30日",
-          "text": "お知らせを追加しました。"
         }
       ],
       "dates": [],
@@ -3504,7 +3748,7 @@
       "page": "https://www.ipa.go.jp/security/scs/index.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "6a9182fcf2db16aefaeb4ccf2348e4009165c0bfc0f7369c6d631083189287d0",
+      "sha256": "32b5e6769c537df5051a813fac1d527212e64e297963eff0ab6e58bfd57d943b",
       "status": "active",
       "title": "サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）",
       "versions": [
@@ -3522,14 +3766,26 @@
         },
         {
           "added": 12,
+          "archived": true,
           "date": "2026-11-27",
           "diff": "history/diffs/2026-11-27/www.ipa.go.jp__security__scs__index.html.diff",
-          "markdown": "documents/scs/index.md",
+          "markdown": "archive/scs/2026-11-27_index.md",
           "page": "https://www.ipa.go.jp/security/scs/index.html",
           "removed": 11,
           "sha256": "6a9182fcf2db16aefaeb4ccf2348e4009165c0bfc0f7369c6d631083189287d0",
           "url": "https://www.ipa.go.jp/security/scs/index.html",
           "version": "2026-11-27"
+        },
+        {
+          "added": 14,
+          "date": "2026-12-02",
+          "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__index.html.diff",
+          "markdown": "documents/scs/index.md",
+          "page": "https://www.ipa.go.jp/security/scs/index.html",
+          "removed": 11,
+          "sha256": "32b5e6769c537df5051a813fac1d527212e64e297963eff0ab6e58bfd57d943b",
+          "url": "https://www.ipa.go.jp/security/scs/index.html",
+          "version": "2026-12-02"
         }
       ],
       "via": "トップページ"
@@ -3621,6 +3877,10 @@
     "https://www.ipa.go.jp/security/scs/regulation.html": {
       "changelog": [
         {
+          "date": "2026年12月1日",
+          "text": "基本規程を一部修正し、再公開しました。"
+        },
+        {
           "date": "2026年11月27日",
           "text": "制度規程・委員会のページを分割し、再公開しました。"
         },
@@ -3651,33 +3911,49 @@
       ],
       "dates": [
         "公開日：2026年4月21日",
-        "最終更新日：2026年11月27日"
+        "最終更新日：2026年12月1日"
       ],
       "first_seen": "2026-11-27",
-      "order": 6,
+      "order": 1,
       "page": "https://www.ipa.go.jp/security/scs/regulation.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "b4479595caa16d032a786615c9a7cc57ac246161bd656e9e26a5fb8a4f7bd63a",
+      "sha256": "de764d47632088b2c0579bf14981e646bc5e9f1faec3c88ab452c4952b58ec4e",
       "status": "active",
       "title": "制度規程",
       "versions": [
         {
           "added": 0,
+          "archived": true,
           "date": "2026-11-27",
           "diff": null,
-          "markdown": "documents/scs/regulation.md",
+          "markdown": "archive/scs/2026-11-27_regulation.md",
           "page": "https://www.ipa.go.jp/security/scs/regulation.html",
           "removed": 0,
           "sha256": "b4479595caa16d032a786615c9a7cc57ac246161bd656e9e26a5fb8a4f7bd63a",
           "url": "https://www.ipa.go.jp/security/scs/regulation.html",
           "version": "2026-11-27"
+        },
+        {
+          "added": 7,
+          "date": "2026-12-02",
+          "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__regulation.html.diff",
+          "markdown": "documents/scs/regulation.md",
+          "page": "https://www.ipa.go.jp/security/scs/regulation.html",
+          "removed": 4,
+          "sha256": "de764d47632088b2c0579bf14981e646bc5e9f1faec3c88ab452c4952b58ec4e",
+          "url": "https://www.ipa.go.jp/security/scs/regulation.html",
+          "version": "2026-12-02"
         }
       ],
       "via": "トップページ配下"
     },
     "https://www.ipa.go.jp/security/scs/related-regulations-policies.html": {
       "changelog": [
+        {
+          "date": "2026年12月2日",
+          "text": "関連情報について追記しました。"
+        },
         {
           "date": "2026年10月28日",
           "text": "サイバーセキュリティお助け隊サービス（新類型）実証事業について追記しました。"
@@ -3689,32 +3965,49 @@
       ],
       "dates": [
         "公開日：2026年4月21日",
-        "最終更新日：2026年10月28日"
+        "最終更新日：2026年12月2日"
       ],
       "first_seen": "2026-10-28",
-      "order": 5,
+      "order": 8,
       "page": "https://www.ipa.go.jp/security/scs/related-regulations-policies.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "81f22e56dd72cb63bcde9f174e5d0e2b28b3d3f50f2c1146ba2eaa811d4d900b",
+      "sha256": "478a0c5db8a402e227cc5696a11b8c63faa415b31143b9d1d04de1ff7c0eddb7",
       "status": "active",
       "title": "関連制度・施策",
       "versions": [
         {
           "added": 0,
+          "archived": true,
           "date": "2026-10-28",
           "diff": null,
-          "markdown": "documents/scs/related-regulations-policies.md",
+          "markdown": "archive/scs/2026-10-28_related-regulations-policies.md",
+          "page": "https://www.ipa.go.jp/security/scs/related-regulations-policies.html",
           "removed": 0,
           "sha256": "81f22e56dd72cb63bcde9f174e5d0e2b28b3d3f50f2c1146ba2eaa811d4d900b",
           "url": "https://www.ipa.go.jp/security/scs/related-regulations-policies.html",
           "version": "2026-10-28"
+        },
+        {
+          "added": 25,
+          "date": "2026-12-02",
+          "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__related-regulations-policies.html.diff",
+          "markdown": "documents/scs/related-regulations-policies.md",
+          "page": "https://www.ipa.go.jp/security/scs/related-regulations-policies.html",
+          "removed": 2,
+          "sha256": "478a0c5db8a402e227cc5696a11b8c63faa415b31143b9d1d04de1ff7c0eddb7",
+          "url": "https://www.ipa.go.jp/security/scs/related-regulations-policies.html",
+          "version": "2026-12-02"
         }
       ],
       "via": "トップページ配下"
     },
     "https://www.ipa.go.jp/security/scs/requirements-criteria.html": {
       "changelog": [
+        {
+          "date": "2026年12月1日",
+          "text": "★3・★4 自己評価等ガイド、★3・★4 自己評価等ガイド 別紙_アセスメントシート、★4 第三者評価ガイドについて、軽微な修正を行い、バージョンを更新しました。"
+        },
         {
           "date": "2026年10月29日",
           "text": "★3・★4 要求事項・評価基準、★3・★4 自己評価等ガイド、★3・★4 自己評価等ガイド 別紙 アセスメントシート、★4 第三者評価ガイドについて、軽微な修正を行いました。なお、バージョンの変更はありません。"
@@ -3730,16 +4023,16 @@
       ],
       "dates": [
         "公開日：2026年4月21日",
-        "最終更新日：2026年10月29日"
+        "最終更新日：2026年12月1日"
       ],
       "first_seen": "2026-10-28",
-      "order": 1,
+      "order": 2,
       "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "091767b4974dffc3a9c5e23f091e674bfc3ae1f3378db1b44f1b5fc2539e0c10",
+      "sha256": "b76a2acc462d1efe35e1411ff88f4f80730c8e5a351160db45b10c2103afc337",
       "status": "active",
-      "title": "要求事項・評価基準",
+      "title": "要求事項・評価基準及び評価用ガイド類",
       "versions": [
         {
           "added": 0,
@@ -3765,13 +4058,26 @@
         },
         {
           "added": 4,
+          "archived": true,
           "date": "2026-10-30",
           "diff": "history/diffs/2026-10-30/www.ipa.go.jp__security__scs__requirements-criteria.html.diff",
-          "markdown": "documents/scs/requirements-criteria.md",
+          "markdown": "archive/scs/2026-10-30_requirements-criteria.md",
+          "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
           "removed": 2,
           "sha256": "091767b4974dffc3a9c5e23f091e674bfc3ae1f3378db1b44f1b5fc2539e0c10",
           "url": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
           "version": "2026-10-30"
+        },
+        {
+          "added": 13,
+          "date": "2026-12-02",
+          "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__requirements-criteria.html.diff",
+          "markdown": "documents/scs/requirements-criteria.md",
+          "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
+          "removed": 10,
+          "sha256": "b76a2acc462d1efe35e1411ff88f4f80730c8e5a351160db45b10c2103afc337",
+          "url": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
+          "version": "2026-12-02"
         }
       ],
       "via": "トップページ配下"
@@ -3797,7 +4103,7 @@
       ],
       "dates": [],
       "first_seen": "2026-10-28",
-      "order": 4,
+      "order": 6,
       "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -3846,7 +4152,7 @@
         "最終更新日：2026年10月26日"
       ],
       "first_seen": "2026-10-28",
-      "order": 2,
+      "order": 3,
       "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/setsumeikai.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -3944,6 +4250,10 @@
     "https://www.ipa.go.jp/security/sme/otasuke-scs.html": {
       "changelog": [
         {
+          "date": "2026年12月1日",
+          "text": "事業者の募集状況等を更新"
+        },
+        {
           "date": "2026年11月9日",
           "text": "事業者の募集状況等を更新"
         },
@@ -3978,15 +4288,11 @@
         {
           "date": "2026年9月17日",
           "text": "「株式会社セキュアイノベーション」へ実証サービス紹介サイトのリンクを追加および連絡先（電子メール）を変更"
-        },
-        {
-          "date": "2026年9月16日",
-          "text": "「株式会社オプティム」へ実証サービス紹介サイトのリンクを追加 「株式会社セキュアイノベーション」へ連絡先（電子メール）を追加"
         }
       ],
       "dates": [
         "公開日：2026年9月15日",
-        "最終更新日：2026年11月9日",
+        "最終更新日：2026年12月1日",
         "独立行政法人情報処理推進機構 セキュリティセンター"
       ],
       "first_seen": "2026-10-28",
@@ -3994,7 +4300,7 @@
       "page": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "0b8b1efba4428413ce511b7d8918ee368f0f25a3559b3f9543cb80d41fc25e97",
+      "sha256": "cad2fdc4dd38aeb630ff56c7e7ccc59231e64ac96fbb8020909c902839454709",
       "status": "active",
       "title": "サイバーセキュリティお助け隊サービス（新類型）実証事業",
       "versions": [
@@ -4024,14 +4330,26 @@
         },
         {
           "added": 8,
+          "archived": true,
           "date": "2026-11-09",
           "diff": "history/diffs/2026-11-09/www.ipa.go.jp__security__sme__otasuke-scs.html.diff",
-          "markdown": "documents/sme/otasuke-scs.md",
+          "markdown": "archive/sme/2026-11-09_otasuke-scs.md",
           "page": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
           "removed": 8,
           "sha256": "0b8b1efba4428413ce511b7d8918ee368f0f25a3559b3f9543cb80d41fc25e97",
           "url": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
           "version": "2026-11-09"
+        },
+        {
+          "added": 7,
+          "date": "2026-12-02",
+          "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__sme__otasuke-scs.html.diff",
+          "markdown": "documents/sme/otasuke-scs.md",
+          "page": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
+          "removed": 8,
+          "sha256": "cad2fdc4dd38aeb630ff56c7e7ccc59231e64ac96fbb8020909c902839454709",
+          "url": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
+          "version": "2026-12-02"
         }
       ],
       "via": "トップページのリンク"

@@ -26,8 +26,12 @@ dates: []
 
 ## お知らせ
 
+- 【2026年12月1日】
+  - [「制度規程」のページで「基本規程」を更新しました（3.2 「★4の登録に係る手続」、6.5「支払うべき費用」）。](https://www.ipa.go.jp/security/scs/regulation.html)
+  - [「要求事項・評価基準及び評価用ガイド類」のページで「自己評価等ガイド」、「自己評価等ガイド別紙アセスメントシート」、「第三者評価ガイド」を更新しました（軽微な修正）。](https://www.ipa.go.jp/security/scs/requirements-criteria.html)
+  - [問い合わせフォーム「SCS評価制度に関するお問合せ」を設置しました。](https://info.ipa.go.jp/form/pub/inquire/scs-inq)
 - 【2026年10月28日】
-  - [「要求事項・評価基準」のページに評価用ガイド、解説書を公開しました。](https://www.ipa.go.jp/security/scs/requirements-criteria.html)
+  - [「要求事項・評価基準及び評価用ガイド類」のページに評価用ガイド、解説書を公開しました。](https://www.ipa.go.jp/security/scs/requirements-criteria.html)
   - 「SCS評価制度の詳細情報」、「よくある質問」を更新しました。
 - 【2026年9月18日】
   - [SCS評価制度の料金設定について公開しました。(PDF:165 KB)](https://www.ipa.go.jp/security/scs/rcu1hd00000075om-att/pricelist.pdf)
@@ -62,23 +66,25 @@ dates: []
   - サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）のサイトを公開しました。
 
 - [SCS評価制度の詳細情報](https://www.ipa.go.jp/security/scs/details.html)
-- [要求事項・評価基準](https://www.ipa.go.jp/security/scs/requirements-criteria.html)
-- [評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html)
-- [関連制度・施策](https://www.ipa.go.jp/security/scs/related-regulations-policies.html)
 - [制度規程](https://www.ipa.go.jp/security/scs/regulation.html)
+- [要求事項・評価基準及び評価用ガイド類](https://www.ipa.go.jp/security/scs/requirements-criteria.html)
 - [委員会](https://www.ipa.go.jp/security/scs/advisory-committeess.html)
+- [評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html)
 - [よくある質問](https://www.ipa.go.jp/security/scs/faq.html)
+- [関連制度・施策](https://www.ipa.go.jp/security/scs/related-regulations-policies.html)
 
 ## お問い合わせ先
 
 IPA セキュリティセンター リスクマネジメント部 セキュリティ制度グループ
 
-- E-mail
-
-  ![isec-scsアットマークipa.go.jp](https://www.ipa.go.jp/rcu1hd000000kphf-img/rcu1hd000000kphs.png)
+- [「SCS評価制度 に関するお問い合わせ」](https://info.ipa.go.jp/form/pub/inquire/scs-inq)
+  - SCS評価制度に関してご質問されたい方は、上記の問い合わせフォーム「SCS評価制度 に関するお問い合わせ」より、お問い合わせ下さい。
 
 ## 更新履歴
 
+- 2026年12月1日
+
+  お知らせを追加しました。
 - 2026年10月28日
 
   お知らせを追加しました。
@@ -104,8 +110,5 @@ IPA セキュリティセンター リスクマネジメント部 セキュリ�
 
   お知らせを追加しました。
 - 2026年5月29日
-
-  お知らせを追加しました。
-- 2026年4月30日
 
   お知らせを追加しました。
