@@ -1,23 +1,23 @@
 # 取得対象のページと文書
 
-最終確認：2026-12-02
+最終確認：2026-12-03
 
 ## ページ
 
 | ページ | 経路 | 最終更新（公式） | 状態 | 最新バージョン | 保存 |
 |---|---|---|---|---|---|
 | [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）](https://www.ipa.go.jp/security/scs/index.html) | トップページ | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/index.md) |
-| [制度規程](https://www.ipa.go.jp/security/scs/regulation.html) | トップページ配下 | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/regulation.md) |
-| [要求事項・評価基準及び評価用ガイド類](https://www.ipa.go.jp/security/scs/requirements-criteria.html) | トップページ配下 | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/requirements-criteria.md) |
-| [評価機関・技術検証事業者・研修事業者 新規申請事業者向け説明会](https://www.ipa.go.jp/security/scs/security-experts-organization/setsumeikai.html) | トップページ配下 | 2026年10月26日 | 掲載中 | 2026-10-28 | [md](../documents/scs/security-experts-organization/setsumeikai.md) |
-| [SCS評価制度の詳細情報](https://www.ipa.go.jp/security/scs/details.html) | トップページ配下 | 2026年11月4日 | 掲載中 | 2026-11-04 | [md](../documents/scs/details.md) |
-| [委員会](https://www.ipa.go.jp/security/scs/advisory-committeess.html) | トップページ配下 | 2026年11月27日 | 掲載中 | 2026-11-27 | [md](../documents/scs/advisory-committeess.md) |
-| [評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html) | トップページ配下 | 2026年10月28日 | 掲載中 | 2026-10-28 | [md](../documents/scs/security-experts-organization/index.md) |
-| [よくある質問](https://www.ipa.go.jp/security/scs/faq.html) | トップページ配下 | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/faq.md) |
-| [関連制度・施策](https://www.ipa.go.jp/security/scs/related-regulations-policies.html) | トップページ配下 | 2026年12月2日 | 掲載中 | 2026-12-02 | [md](../documents/scs/related-regulations-policies.md) |
-| [指定申請について（評価機関・技術検証事業者・研修事業者向け）](https://www.ipa.go.jp/security/scs/security-experts-organization/shiteishinsei.html) | トップページ配下 | 2026年10月26日 | 掲載中 | 2026-11-27 | [md](../documents/scs/security-experts-organization/shiteishinsei.md) |
+| [SCS評価制度の詳細情報](https://www.ipa.go.jp/security/scs/details.html) | トップページのカード | 2026年11月4日 | 掲載中 | 2026-11-04 | [md](../documents/scs/details.md) |
+| [制度規程](https://www.ipa.go.jp/security/scs/regulation.html) | トップページのカード | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/regulation.md) |
+| [要求事項・評価基準及び評価用ガイド類](https://www.ipa.go.jp/security/scs/requirements-criteria.html) | トップページのカード | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/requirements-criteria.md) |
+| [委員会](https://www.ipa.go.jp/security/scs/advisory-committeess.html) | トップページのカード | 2026年11月27日 | 掲載中 | 2026-11-27 | [md](../documents/scs/advisory-committeess.md) |
+| [評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html) | トップページのカード | 2026年10月28日 | 掲載中 | 2026-10-28 | [md](../documents/scs/security-experts-organization/index.md) |
+| [よくある質問](https://www.ipa.go.jp/security/scs/faq.html) | トップページのカード | 2026年12月3日 | 掲載中 | 2026-12-03 | [md](../documents/scs/faq.md) |
+| [関連制度・施策](https://www.ipa.go.jp/security/scs/related-regulations-policies.html) | トップページのカード | 2026年12月2日 | 掲載中 | 2026-12-02 | [md](../documents/scs/related-regulations-policies.md) |
 | [サイバーセキュリティお助け隊サービス（新類型）実証事業](https://www.ipa.go.jp/security/sme/otasuke-scs.html) | トップページのリンク | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/sme/otasuke-scs.md) |
 | [「サイバーセキュリティお助け隊サービス（新類型）実証事業」に係る企画競争](https://www.ipa.go.jp/choutatsu/koubo/2026/koubo20260626.html) | トップページのリンク | 2026年7月21日 | 掲載中 | 2026-10-28 | [md](../documents/choutatsu/koubo/2026/koubo20260626.md) |
+| [指定申請について（評価機関・技術検証事業者・研修事業者向け）](https://www.ipa.go.jp/security/scs/security-experts-organization/shiteishinsei.html) | カード（SCS評価制度の詳細情報） | 2026年10月26日 | 掲載中 | 2026-11-27 | [md](../documents/scs/security-experts-organization/shiteishinsei.md) |
+| [評価機関・技術検証事業者・研修事業者 新規申請事業者向け説明会](https://www.ipa.go.jp/security/scs/security-experts-organization/setsumeikai.html) | カード（評価機関・技術検証事業者・研修事業者・SCSセキ…） | 2026年10月26日 | 掲載中 | 2026-10-28 | [md](../documents/scs/security-experts-organization/setsumeikai.md) |
 | [制度規程・委員会](https://www.ipa.go.jp/security/scs/regulation-advisory-committeess.html) | トップページ配下 | 2026年11月2日 | 取得対象外 | 2026-11-02 | [md](../archive/scs/2026-11-02_regulation-advisory-committeess.md) |
 
 ## 文書
@@ -27,6 +27,13 @@
 | 文書番号 | 文書 | 形式 | サイズ | 公式の更新日 | 初回取得 | 最終変更 | 最新バージョン | 保存 |
 |---|---|---|---|---|---|---|---|---|
 |  | [SCS評価制度の料金設定について公開しました。](https://www.ipa.go.jp/security/scs/rcu1hd00000075om-att/pricelist.pdf) | PDF | 165 KB |  | 2026-10-28 | 2026-10-28 | 2026-09-18 | [原本](../documents/scs/index/pricelist.pdf) / [md](../documents/scs/index/pricelist.pdf.md) |
+
+### SCS評価制度の詳細情報
+
+| 文書番号 | 文書 | 形式 | サイズ | 公式の更新日 | 初回取得 | 最終変更 | 最新バージョン | 保存 |
+|---|---|---|---|---|---|---|---|---|
+|  | [SCS評価制度概要説明資料](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf) | PDF | 2,001 KB |  | 2026-10-28 | 2026-10-28 | 2026-10-28 | [原本](../documents/scs/details/SCS-overview.pdf) / [md](../documents/scs/details/SCS-overview.pdf.md) |
+|  | [チラシ](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/scs_leaflet.pdf) | PDF | 812 KB |  | 2026-10-28 | 2026-10-28 | 2026-10-28 | [原本](../documents/scs/details/scs_leaflet.pdf) / [md](../documents/scs/details/scs_leaflet.pdf.md) |
 
 ### 制度規程
 
@@ -60,13 +67,6 @@
 |  | [変更箇所（2026年10月28日公開版と2026年3月27日公開版の差異）](https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-criteria-comparison.pdf) | PDF | 1,316 KB |  | 2026-10-28 | 2026-10-28 | 2026-10-28 | [原本](../documents/scs/requirements-criteria/SCS-criteria-comparison.pdf) / [md](../documents/scs/requirements-criteria/SCS-criteria-comparison.pdf.md) |
 |  | [要求事項・評価基準、ガイド、解説書等の位置づけ](https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-documents-overview.pdf) | PDF | 622 KB |  | 2026-10-28 | 2026-10-28 | 2026-10-28 | [原本](../documents/scs/requirements-criteria/SCS-documents-overview.pdf) / [md](../documents/scs/requirements-criteria/SCS-documents-overview.pdf.md) |
 
-### SCS評価制度の詳細情報
-
-| 文書番号 | 文書 | 形式 | サイズ | 公式の更新日 | 初回取得 | 最終変更 | 最新バージョン | 保存 |
-|---|---|---|---|---|---|---|---|---|
-|  | [SCS評価制度概要説明資料](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf) | PDF | 2,001 KB |  | 2026-10-28 | 2026-10-28 | 2026-10-28 | [原本](../documents/scs/details/SCS-overview.pdf) / [md](../documents/scs/details/SCS-overview.pdf.md) |
-|  | [チラシ](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/scs_leaflet.pdf) | PDF | 812 KB |  | 2026-10-28 | 2026-10-28 | 2026-10-28 | [原本](../documents/scs/details/scs_leaflet.pdf) / [md](../documents/scs/details/scs_leaflet.pdf.md) |
-
 ### 委員会
 
 | 文書番号 | 文書 | 形式 | サイズ | 公式の更新日 | 初回取得 | 最終変更 | 最新バージョン | 保存 |
@@ -81,12 +81,6 @@
 |  | [第2回運営審議委員会(2026年7月8日) 配付資料](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0708_BriefingMaterials.pdf) | PDF | 1,641 KB |  | 2026-11-27 | 2026-11-27 | 2026-11-27 | [原本](../documents/scs/advisory-committeess/SCS-0708_BriefingMaterials.pdf) / [md](../documents/scs/advisory-committeess/SCS-0708_BriefingMaterials.pdf.md) |
 |  | [第3回運営審議委員会(2026年9月11日) 議事要旨](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0911_ConciseMinutes_upd.pdf) | PDF | 212 KB |  | 2026-11-27 | 2026-11-27 | 2026-11-27 | [原本](../documents/scs/advisory-committeess/SCS-0911_ConciseMinutes_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0911_ConciseMinutes_upd.pdf.md) |
 |  | [第3回運営審議委員会(2026年9月11日) 配付資料](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0911_BriefingMaterials_upd.pdf) | PDF | 2,444 KB |  | 2026-11-27 | 2026-11-27 | 2026-11-27 | [原本](../documents/scs/advisory-committeess/SCS-0911_BriefingMaterials_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0911_BriefingMaterials_upd.pdf.md) |
-
-### 指定申請について（評価機関・技術検証事業者・研修事業者向け）
-
-| 文書番号 | 文書 | 形式 | サイズ | 公式の更新日 | 初回取得 | 最終変更 | 最新バージョン | 保存 |
-|---|---|---|---|---|---|---|---|---|
-|  | [評価機関、技術検証事業者、研修事業者の指定申請に関するよくあるご質問(10月21日版)](https://www.ipa.go.jp/security/scs/security-experts-organization/rqr7mi0000003fch-att/shitei_faq.pdf) | PDF | 973 KB |  | 2026-10-28 | 2026-10-28 | 2026-10-21 | [原本](../documents/scs/security-experts-organization/shiteishinsei/shitei_faq.pdf) / [md](../documents/scs/security-experts-organization/shiteishinsei/shitei_faq.pdf.md) |
 
 ### サイバーセキュリティお助け隊サービス（新類型）実証事業
 
@@ -106,9 +100,27 @@
 |  | [質問回答書（第2回公開）](https://www.ipa.go.jp/choutatsu/koubo/2026/rcu1hd0000011s13-att/koubo20260626qa-02.pdf) | PDF | 365 KB |  | 2026-10-28 | 2026-10-28 | 2026-07-16 | [原本](../documents/choutatsu/koubo/2026/koubo20260626/koubo20260626qa-02.pdf) / [md](../documents/choutatsu/koubo/2026/koubo20260626/koubo20260626qa-02.pdf.md) |
 |  | [質問回答書（第3回公開）](https://www.ipa.go.jp/choutatsu/koubo/2026/rcu1hd0000011s13-att/koubo20260626qa-03.pdf) | PDF | 472 KB |  | 2026-10-28 | 2026-10-28 | 2026-07-21 | [原本](../documents/choutatsu/koubo/2026/koubo20260626/koubo20260626qa-03.pdf) / [md](../documents/choutatsu/koubo/2026/koubo20260626/koubo20260626qa-03.pdf.md) |
 
+### 指定申請について（評価機関・技術検証事業者・研修事業者向け）
+
+| 文書番号 | 文書 | 形式 | サイズ | 公式の更新日 | 初回取得 | 最終変更 | 最新バージョン | 保存 |
+|---|---|---|---|---|---|---|---|---|
+|  | [評価機関、技術検証事業者、研修事業者の指定申請に関するよくあるご質問(10月21日版)](https://www.ipa.go.jp/security/scs/security-experts-organization/rqr7mi0000003fch-att/shitei_faq.pdf) | PDF | 973 KB |  | 2026-10-28 | 2026-10-28 | 2026-10-21 | [原本](../documents/scs/security-experts-organization/shiteishinsei/shitei_faq.pdf) / [md](../documents/scs/security-experts-organization/shiteishinsei/shitei_faq.pdf.md) |
+
 ## 過去の版
 
 ### ページの過去の版
+
+<details><summary>よくある質問（掲載中）</summary>
+
+| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
+|---|---|---|---|---|---|
+| 2026-12-03 | documents（最新） |  | +6 / -3 | [md](../documents/scs/faq.md) | [diff](diffs/2026-12-03/www.ipa.go.jp__security__scs__faq.html.diff) |
+| 2026-12-02 | archive |  | +9 / -7 | [md](../archive/scs/2026-12-02_faq.md) | [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__faq.html.diff) |
+| 2026-11-27 | archive |  | +1 / -1 | [md](../archive/scs/2026-11-27_faq.md) | [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__faq.html.diff) |
+| 2026-10-30 | archive |  | +6 / -3 | [md](../archive/scs/2026-10-30_faq.md) | [diff](diffs/2026-10-30/www.ipa.go.jp__security__scs__faq.html.diff) |
+| 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_faq.md) | — |
+
+</details>
 
 <details><summary>サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）（掲載中）</summary>
 
@@ -137,17 +149,6 @@
 | 2026-10-30 | archive |  | +4 / -2 | [md](../archive/scs/2026-10-30_requirements-criteria.md) | [diff](diffs/2026-10-30/www.ipa.go.jp__security__scs__requirements-criteria.html.diff) |
 | 2026-10-29 | archive |  | +10 / -6 | [md](../archive/scs/2026-10-29_requirements-criteria.md) | [diff](diffs/2026-10-29/www.ipa.go.jp__security__scs__requirements-criteria.html.diff) |
 | 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_requirements-criteria.md) | — |
-
-</details>
-
-<details><summary>よくある質問（掲載中）</summary>
-
-| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
-|---|---|---|---|---|---|
-| 2026-12-02 | documents（最新） |  | +9 / -7 | [md](../documents/scs/faq.md) | [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__faq.html.diff) |
-| 2026-11-27 | archive |  | +1 / -1 | [md](../archive/scs/2026-11-27_faq.md) | [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__faq.html.diff) |
-| 2026-10-30 | archive |  | +6 / -3 | [md](../archive/scs/2026-10-30_faq.md) | [diff](diffs/2026-10-30/www.ipa.go.jp__security__scs__faq.html.diff) |
-| 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_faq.md) | — |
 
 </details>
 
@@ -458,11 +459,17 @@
 
 </details>
 
-## トップページからリンクされている外部サイト（取得対象外）
+## 取得対象外のリンク（カード・トップページからリンク）
 
-取得の対象にする場合は `tools/archive.py` の `ALLOWED_HOSTS` にホスト名を追加してください。
+SCS評価制度の範囲外・外部サイトのため取得していません。対象にする場合は `tools/archive.py` の `SCOPES`（prefix）と `ALLOWED_HOSTS` を確認してください。
 
 - [登録フォーム](https://info.ipa.go.jp/form/pub/application/scsml)
 - [問い合わせフォーム「SCS評価制度に関するお問合せ」を設置しました。](https://info.ipa.go.jp/form/pub/inquire/scs-inq)
+- [中小企業の情報セキュリティ対策ガイドライン](https://www.ipa.go.jp/security/guide/sme/about.html)
+- [SECURITY ACTION制度](https://www.ipa.go.jp/security/security-action/index.html)
+- [講師派遣](https://www.ipa.go.jp/security/seminar/koushihaken/isec-semi.html)
+- [サイバーセキュリティお助け隊サービス（新類型）実証事業](https://www.ipa.go.jp/security/sme/otasuke-scs.html)
+- [サイバーセキュリティお助け隊サービス](https://www.ipa.go.jp/security/sme/otasuketai/index.html)
+- [中小企業向けサイバーセキュリティ対策支援者リスト](https://www.ipa.go.jp/security/sme/shien/list.html)
 - [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）に関する注意喚起。](https://www.meti.go.jp/policy/netsecurity/20260427_scs.html)
 - [経済産業省がサプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）の特設サイトを公開しました。](https://www.meti.go.jp/policy/netsecurity/scs.html)

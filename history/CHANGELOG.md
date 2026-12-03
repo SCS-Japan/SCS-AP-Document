@@ -59,6 +59,41 @@
 
 ## 検知した変更
 
+### 2026-12-03
+
+- **ページ更新** [よくある質問 [2026年12月3日] よくある質問を一部修正しました。](https://www.ipa.go.jp/security/scs/faq.html)（+6 / -3） — [md](../documents/scs/faq.md) / [diff](diffs/2026-12-03/www.ipa.go.jp__security__scs__faq.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/2026-12-02_faq.md
+  +++ documents/scs/faq.md
+  @@ -3,3 +3,3 @@
+   title: "よくある質問"
+  -dates: ["公開日：2026年4月21日", "最終更新日：2026年12月1日"]
+  +dates: ["公開日：2026年4月21日", "最終更新日：2026年12月3日"]
+   ---
+  @@ -9,3 +9,3 @@
+   
+  -最終更新日：2026年12月1日
+  +最終更新日：2026年12月3日
+   
+  @@ -121,3 +121,3 @@
+   
+  -★の申請方法については「登録申請の手引」を2026年11月末頃に公表予定です。
+  +★の申請方法については「登録申請の手引」を2026年12月末頃に公表予定です。
+   
+  @@ -251,2 +251,5 @@
+   
+  +- 2026年12月3日
+  +
+  +  よくある質問を一部修正しました。
+   - 2026年12月1日
+  ````
+
+  </details>
+
+
 ### 2026-12-02
 
 - **ページ更新** [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月1日] お知らせを追加しました。](https://www.ipa.go.jp/security/scs/index.html)（+14 / -11） — [md](../documents/scs/index.md) / [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__index.html.diff)
@@ -201,7 +236,7 @@
 
   </details>
 
-- **ページ更新** [よくある質問 [2026年12月1日] よくある質問を一部修正しました。](https://www.ipa.go.jp/security/scs/faq.html)（+9 / -7） — [md](../documents/scs/faq.md) / [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__faq.html.diff)
+- **ページ更新** [よくある質問 [2026年12月1日] よくある質問を一部修正しました。](https://www.ipa.go.jp/security/scs/faq.html)（+9 / -7） — [md](../archive/scs/2026-12-02_faq.md) / [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__faq.html.diff)
 
   <details><summary>差分を表示</summary>
 
@@ -1254,20 +1289,6 @@
   </details>
 
 - **文書差し替え** [第2回運営審議委員会(2026年7月8日) 配付資料（SCS-0708_BriefingMaterials.pdf → SCS-0708_BriefingMaterials.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0708_BriefingMaterials.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0708_BriefingMaterials.pdf) / [md](../documents/scs/advisory-committeess/SCS-0708_BriefingMaterials.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0708_BriefingMaterials.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/advisory-committeess/2026-10-28_SCS-0708_BriefingMaterials.pdf.md
-  +++ documents/scs/advisory-committeess/SCS-0708_BriefingMaterials.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-0708_BriefingMaterials.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0708_BriefingMaterials.pdf -->
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [第2回運営審議委員会(2026年7月8日) 議事要旨（SCS-0708_ConciseMinutes.pdf → SCS-0708_ConciseMinutes.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0708_ConciseMinutes.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0708_ConciseMinutes.pdf) / [md](../documents/scs/advisory-committeess/SCS-0708_ConciseMinutes.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0708_ConciseMinutes.pdf.diff)
 - **文書差し替え** [第1回運営審議委員会(2026年6月10日) 配付資料（SCS-0610_BriefingMaterials.pdf → SCS-0610_BriefingMaterials.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0610_BriefingMaterials.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0610_BriefingMaterials.pdf) / [md](../documents/scs/advisory-committeess/SCS-0610_BriefingMaterials.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0610_BriefingMaterials.pdf.diff)
 - **文書差し替え** [第1回運営審議委員会(2026年6月10日) 議事要旨（SCS-0610_ConciseMinutes.pdf → SCS-0610_ConciseMinutes_upd.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0610_ConciseMinutes_upd.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0610_ConciseMinutes_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0610_ConciseMinutes_upd.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0610_ConciseMinutes_upd.pdf.diff)

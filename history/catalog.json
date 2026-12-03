@@ -2125,6 +2125,18 @@
   },
   "events": [
     {
+      "added": 6,
+      "date": "2026-12-03",
+      "diff": "history/diffs/2026-12-03/www.ipa.go.jp__security__scs__faq.html.diff",
+      "markdown": "documents/scs/faq.md",
+      "original": null,
+      "removed": 3,
+      "title": "よくある質問 [2026年12月3日] よくある質問を一部修正しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/faq.html",
+      "version": "2026-12-03"
+    },
+    {
       "added": 14,
       "date": "2026-12-02",
       "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__index.html.diff",
@@ -2164,7 +2176,7 @@
       "added": 9,
       "date": "2026-12-02",
       "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__faq.html.diff",
-      "markdown": "documents/scs/faq.md",
+      "markdown": "archive/scs/2026-12-02_faq.md",
       "original": null,
       "removed": 7,
       "title": "よくある質問 [2026年12月1日] よくある質問を一部修正しました。",
@@ -3461,7 +3473,7 @@
         "独立行政法人情報処理推進機構 理事長 齊藤 裕"
       ],
       "first_seen": "2026-10-28",
-      "order": 11,
+      "order": 9,
       "page": "https://www.ipa.go.jp/choutatsu/koubo/2026/koubo20260626.html",
       "scope": "SCS評価制度",
       "selector": "main",
@@ -3526,7 +3538,7 @@
         "最終更新日：2026年11月27日"
       ],
       "first_seen": "2026-11-27",
-      "order": 5,
+      "order": 4,
       "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -3546,7 +3558,7 @@
           "version": "2026-11-27"
         }
       ],
-      "via": "トップページ配下"
+      "via": "トップページのカード"
     },
     "https://www.ipa.go.jp/security/scs/details.html": {
       "changelog": [
@@ -3576,7 +3588,7 @@
         "最終更新日：2026年11月4日"
       ],
       "first_seen": "2026-10-28",
-      "order": 4,
+      "order": 1,
       "page": "https://www.ipa.go.jp/security/scs/details.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -3608,10 +3620,14 @@
           "version": "2026-11-04"
         }
       ],
-      "via": "トップページ配下"
+      "via": "トップページのカード"
     },
     "https://www.ipa.go.jp/security/scs/faq.html": {
       "changelog": [
+        {
+          "date": "2026年12月3日",
+          "text": "よくある質問を一部修正しました。"
+        },
         {
           "date": "2026年12月1日",
           "text": "よくある質問を一部修正しました。"
@@ -3639,14 +3655,14 @@
       ],
       "dates": [
         "公開日：2026年4月21日",
-        "最終更新日：2026年12月1日"
+        "最終更新日：2026年12月3日"
       ],
       "first_seen": "2026-10-28",
-      "order": 7,
+      "order": 6,
       "page": "https://www.ipa.go.jp/security/scs/faq.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "b79bac5563167194114d0b936388f5390a200552c4ee7b8fbc7d4aacdeda3a78",
+      "sha256": "7c53a27e41957b158b6ae8d7dc309c374de7d86dd34ef718111a78ac93455186",
       "status": "active",
       "title": "よくある質問",
       "versions": [
@@ -3687,17 +3703,29 @@
         },
         {
           "added": 9,
+          "archived": true,
           "date": "2026-12-02",
           "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__faq.html.diff",
-          "markdown": "documents/scs/faq.md",
+          "markdown": "archive/scs/2026-12-02_faq.md",
           "page": "https://www.ipa.go.jp/security/scs/faq.html",
           "removed": 7,
           "sha256": "b79bac5563167194114d0b936388f5390a200552c4ee7b8fbc7d4aacdeda3a78",
           "url": "https://www.ipa.go.jp/security/scs/faq.html",
           "version": "2026-12-02"
+        },
+        {
+          "added": 6,
+          "date": "2026-12-03",
+          "diff": "history/diffs/2026-12-03/www.ipa.go.jp__security__scs__faq.html.diff",
+          "markdown": "documents/scs/faq.md",
+          "page": "https://www.ipa.go.jp/security/scs/faq.html",
+          "removed": 3,
+          "sha256": "7c53a27e41957b158b6ae8d7dc309c374de7d86dd34ef718111a78ac93455186",
+          "url": "https://www.ipa.go.jp/security/scs/faq.html",
+          "version": "2026-12-03"
         }
       ],
-      "via": "トップページ配下"
+      "via": "トップページのカード"
     },
     "https://www.ipa.go.jp/security/scs/index.html": {
       "changelog": [
@@ -3914,7 +3942,7 @@
         "最終更新日：2026年12月1日"
       ],
       "first_seen": "2026-11-27",
-      "order": 1,
+      "order": 2,
       "page": "https://www.ipa.go.jp/security/scs/regulation.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -3946,7 +3974,7 @@
           "version": "2026-12-02"
         }
       ],
-      "via": "トップページ配下"
+      "via": "トップページのカード"
     },
     "https://www.ipa.go.jp/security/scs/related-regulations-policies.html": {
       "changelog": [
@@ -3968,7 +3996,7 @@
         "最終更新日：2026年12月2日"
       ],
       "first_seen": "2026-10-28",
-      "order": 8,
+      "order": 7,
       "page": "https://www.ipa.go.jp/security/scs/related-regulations-policies.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -4000,7 +4028,7 @@
           "version": "2026-12-02"
         }
       ],
-      "via": "トップページ配下"
+      "via": "トップページのカード"
     },
     "https://www.ipa.go.jp/security/scs/requirements-criteria.html": {
       "changelog": [
@@ -4026,7 +4054,7 @@
         "最終更新日：2026年12月1日"
       ],
       "first_seen": "2026-10-28",
-      "order": 2,
+      "order": 3,
       "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -4080,7 +4108,7 @@
           "version": "2026-12-02"
         }
       ],
-      "via": "トップページ配下"
+      "via": "トップページのカード"
     },
     "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html": {
       "changelog": [
@@ -4103,7 +4131,7 @@
       ],
       "dates": [],
       "first_seen": "2026-10-28",
-      "order": 6,
+      "order": 5,
       "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -4122,7 +4150,7 @@
           "version": "2026-10-28"
         }
       ],
-      "via": "トップページ配下"
+      "via": "トップページのカード"
     },
     "https://www.ipa.go.jp/security/scs/security-experts-organization/setsumeikai.html": {
       "changelog": [
@@ -4152,7 +4180,7 @@
         "最終更新日：2026年10月26日"
       ],
       "first_seen": "2026-10-28",
-      "order": 3,
+      "order": 11,
       "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/setsumeikai.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -4171,7 +4199,7 @@
           "version": "2026-10-28"
         }
       ],
-      "via": "トップページ配下"
+      "via": "カード（評価機関・技術検証事業者・研修事業者・SCSセキ…）"
     },
     "https://www.ipa.go.jp/security/scs/security-experts-organization/shiteishinsei.html": {
       "changelog": [
@@ -4213,7 +4241,7 @@
         "最終更新日：2026年10月26日"
       ],
       "first_seen": "2026-10-28",
-      "order": 9,
+      "order": 10,
       "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/shiteishinsei.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -4245,7 +4273,7 @@
           "version": "2026-11-27"
         }
       ],
-      "via": "トップページ配下"
+      "via": "カード（SCS評価制度の詳細情報）"
     },
     "https://www.ipa.go.jp/security/sme/otasuke-scs.html": {
       "changelog": [
@@ -4296,7 +4324,7 @@
         "独立行政法人情報処理推進機構 セキュリティセンター"
       ],
       "first_seen": "2026-10-28",
-      "order": 10,
+      "order": 8,
       "page": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
