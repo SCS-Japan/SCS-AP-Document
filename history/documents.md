@@ -1,13 +1,13 @@
 # 取得対象のページと文書
 
-最終確認：2026-12-08
+最終確認：2026-12-09
 
 ## ページ
 
 | ページ | 経路 | 最終更新（公式） | 状態 | 最新バージョン | 保存 |
 |---|---|---|---|---|---|
-| [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）](https://www.ipa.go.jp/security/scs/index.html) | トップページ | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/index.md) |
-| [SCS評価制度の詳細情報](https://www.ipa.go.jp/security/scs/details.html) | トップページのカード | 2026年11月4日 | 掲載中 | 2026-11-04 | [md](../documents/scs/details.md) |
+| [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）](https://www.ipa.go.jp/security/scs/index.html) | トップページ | 2026年12月8日 | 掲載中 | 2026-12-09 | [md](../documents/scs/index.md) |
+| [SCS評価制度の詳細情報](https://www.ipa.go.jp/security/scs/details.html) | トップページのカード | 2026年12月8日 | 掲載中 | 2026-12-09 | [md](../documents/scs/details.md) |
 | [制度規程](https://www.ipa.go.jp/security/scs/regulation.html) | トップページのカード | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/regulation.md) |
 | [要求事項・評価基準及び評価用ガイド類](https://www.ipa.go.jp/security/scs/requirements-criteria.html) | トップページのカード | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/requirements-criteria.md) |
 | [委員会](https://www.ipa.go.jp/security/scs/advisory-committeess.html) | トップページのカード | 2026年11月27日 | 掲載中 | 2026-11-27 | [md](../documents/scs/advisory-committeess.md) |
@@ -110,6 +110,27 @@
 
 ### ページの過去の版
 
+<details><summary>サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）（掲載中）</summary>
+
+| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
+|---|---|---|---|---|---|
+| 2026-12-09 | documents（最新） |  | +5 / -3 | [md](../documents/scs/index.md) | [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__index.html.diff) |
+| 2026-12-02 | archive |  | +14 / -11 | [md](../archive/scs/2026-12-02_index.md) | [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__index.html.diff) |
+| 2026-11-27 | archive |  | +12 / -11 | [md](../archive/scs/2026-11-27_index.md) | [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__index.html.diff) |
+| 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_index.md) | — |
+
+</details>
+
+<details><summary>SCS評価制度の詳細情報（掲載中）</summary>
+
+| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
+|---|---|---|---|---|---|
+| 2026-12-09 | documents（最新） |  | +17 / -2 | [md](../documents/scs/details.md) | [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__details.html.diff) |
+| 2026-11-04 | archive |  | +14 / -11 | [md](../archive/scs/2026-11-04_details.md) | [diff](diffs/2026-11-04/www.ipa.go.jp__security__scs__details.html.diff) |
+| 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_details.md) | — |
+
+</details>
+
 <details><summary>よくある質問（掲載中）</summary>
 
 | バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
@@ -119,16 +140,6 @@
 | 2026-11-27 | archive |  | +1 / -1 | [md](../archive/scs/2026-11-27_faq.md) | [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__faq.html.diff) |
 | 2026-10-30 | archive |  | +6 / -3 | [md](../archive/scs/2026-10-30_faq.md) | [diff](diffs/2026-10-30/www.ipa.go.jp__security__scs__faq.html.diff) |
 | 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_faq.md) | — |
-
-</details>
-
-<details><summary>サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）（掲載中）</summary>
-
-| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
-|---|---|---|---|---|---|
-| 2026-12-02 | documents（最新） |  | +14 / -11 | [md](../documents/scs/index.md) | [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__index.html.diff) |
-| 2026-11-27 | archive |  | +12 / -11 | [md](../archive/scs/2026-11-27_index.md) | [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__index.html.diff) |
-| 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_index.md) | — |
 
 </details>
 
@@ -178,15 +189,6 @@
 |---|---|---|---|---|---|
 | 2026-11-27 | documents（最新） |  | +1 / -1 | [md](../documents/scs/security-experts-organization/shiteishinsei.md) | [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__security-experts-organization__shiteishinsei.html.diff) |
 | 2026-10-28 | archive |  | — | [md](../archive/scs/security-experts-organization/2026-10-28_shiteishinsei.md) | — |
-
-</details>
-
-<details><summary>SCS評価制度の詳細情報（掲載中）</summary>
-
-| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
-|---|---|---|---|---|---|
-| 2026-11-04 | documents（最新） |  | +14 / -11 | [md](../documents/scs/details.md) | [diff](diffs/2026-11-04/www.ipa.go.jp__security__scs__details.html.diff) |
-| 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_details.md) | — |
 
 </details>
 

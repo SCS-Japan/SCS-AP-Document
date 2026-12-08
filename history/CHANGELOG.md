@@ -5,6 +5,10 @@
 
 ## 公式サイトのお知らせ（最新）
 
+**【2026年12月8日】**
+
+- [制度ロゴマークを公開しました。](https://www.ipa.go.jp/security/scs/details.html)
+
 **【2026年12月1日】**
 
 - [「制度規程」のページで「基本規程」を更新しました（3.2 「★4の登録に係る手続」、6.5「支払うべき費用」）。](https://www.ipa.go.jp/security/scs/regulation.html)
@@ -52,12 +56,79 @@
 
 - メールニュースの登録を開始しました。
 
-**【2026年6月12日】**
-
-- 「制度規程・委員会」のページに運営審議委員会の委員名簿を公開しました。
-- 「制度規程・委員会」のページに第1回運営審議委員会の配付資料を公開しました。
-
 ## 検知した変更
+
+### 2026-12-09
+
+- **ページ更新** [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月8日] お知らせを追加しました。](https://www.ipa.go.jp/security/scs/index.html)（+5 / -3） — [md](../documents/scs/index.md) / [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__index.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/2026-12-02_index.md
+  +++ documents/scs/index.md
+  @@ -28,2 +28,4 @@
+   
+  +- 【2026年12月8日】
+  +  - [制度ロゴマークを公開しました。](https://www.ipa.go.jp/security/scs/details.html)
+   - 【2026年12月1日】
+  @@ -84,2 +86,5 @@
+   
+  +- 2026年12月8日
+  +
+  +  お知らせを追加しました。
+   - 2026年12月1日
+  @@ -111,4 +116 @@
+     お知らせを追加しました。
+  -- 2026年5月29日
+  -
+  -  お知らせを追加しました。
+  ````
+
+  </details>
+
+- **ページ更新** [SCS評価制度の詳細情報 [2026年12月8日] 制度ロゴマークを公開しました。](https://www.ipa.go.jp/security/scs/details.html)（+17 / -2） — [md](../documents/scs/details.md) / [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__details.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/2026-11-04_details.md
+  +++ documents/scs/details.md
+  @@ -3,3 +3,3 @@
+   title: "SCS評価制度の詳細情報"
+  -dates: ["公開日：2026年4月21日", "最終更新日：2026年11月4日"]
+  +dates: ["公開日：2026年4月21日", "最終更新日：2026年12月8日"]
+   ---
+  @@ -9,3 +9,3 @@
+   
+  -最終更新日：2026年11月4日
+  +最終更新日：2026年12月8日
+   
+  @@ -19,2 +19,14 @@
+   - [SCS評価制度概要説明資料(PDF:2.0 MB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf)
+  +
+  +## 制度ロゴマーク
+  +
+  +- ![制度ロゴマーク](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-img/rqr7mi000000navg.png)
+  +
+  +  制度ロゴマーク
+  +
+  +（注記）制度ロゴマークの利用規約は後日公開予定
+  +
+  +<デザインコンセプト>
+  +サプライチェーン全体が強固につながり、企業間の信頼を築いていく姿を表現しました。 文字を包み込むシールド状のラインは、企業や情報を脅威から守る「セキュリティ」と、安全・安心を支える堅牢な防御を象徴しています。
+  +安全・安心と信頼を基盤に、企業同士がつながり、サプライチェーン全体を継続的に強化していく制度の姿をシンボル化したロゴマークとなっております。
+   
+  @@ -135,2 +147,5 @@
+   
+  +- 2026年12月8日
+  +
+  +  制度ロゴマークを公開しました。
+   - 2026年11月4日
+  ````
+
+  </details>
+
 
 ### 2026-12-03
 
@@ -96,7 +167,7 @@
 
 ### 2026-12-02
 
-- **ページ更新** [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月1日] お知らせを追加しました。](https://www.ipa.go.jp/security/scs/index.html)（+14 / -11） — [md](../documents/scs/index.md) / [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__index.html.diff)
+- **ページ更新** [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月1日] お知らせを追加しました。](https://www.ipa.go.jp/security/scs/index.html)（+14 / -11） — [md](../archive/scs/2026-12-02_index.md) / [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__index.html.diff)
 
   <details><summary>差分を表示</summary>
 
@@ -1177,117 +1248,7 @@
   </details>
 
 - **文書差し替え** [第3回運営審議委員会(2026年9月11日) 配付資料（SCS-0911_BriefingMaterials_upd.pdf → SCS-0911_BriefingMaterials_upd.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0911_BriefingMaterials_upd.pdf)（+28 / -32） — [原本](../documents/scs/advisory-committeess/SCS-0911_BriefingMaterials_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0911_BriefingMaterials_upd.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0911_BriefingMaterials_upd.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/advisory-committeess/2026-10-28_SCS-0911_BriefingMaterials_upd.pdf.md
-  +++ documents/scs/advisory-committeess/SCS-0911_BriefingMaterials_upd.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-0911_BriefingMaterials_upd.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0911_BriefingMaterials_upd.pdf -->
-   
-  @@ -279,14 +279,10 @@
-                                   アセスメントシート     *
-  -主な想定読者・
-  -
-  -
-  -
-  -
-  -                                  登録希望組織
-  +
-  +
-  +
-  +
-  +主な想定読者・                           登録希望組織
-  +               登録希望組織             ★3 確認責任者             評価機関           技術検証事業者              登録希望組織
-  +
-     使用者
-  -
-  -
-  -
-  -
-  -               登録希望組織             ★3 確認責任者             評価機関           技術検証事業者              登録希望組織
-                                     ・確認従事者
-  @@ -370,7 +366,7 @@
-                                                                                                                受領
-  +
-  +
-  +
-  +
-        登録希望組織
-  -
-  -
-  -
-  -
-                                                                                                                ★4登録
-  @@ -391,7 +387,7 @@
-                                                                                      不適合有
-  +
-  +
-  +
-  +
-        評価機関＊
-  -
-  -
-  -
-  -
-                                  不備有
-  @@ -455,7 +451,7 @@
-                          の意向                                                           準備             の公開          実施
-  +
-  +
-  +
-  +
-   登録希望組織
-  -
-  -
-  -
-  -
-                         有り                                                                           有り
-  @@ -473,7 +469,7 @@
-                                                                                        実施                                     実施                     確認
-  +
-  +
-  +
-  +
-   技術検証事業者
-  -
-  -
-  -
-  -
-                                                                                                 有り                                     有り                  未実施
-  @@ -489,7 +485,7 @@
-                                         確認*2                      確認*2
-  +
-  +
-  +
-  +
-   評価機関
-  -
-  -
-  -
-  -
-                                                    免除不可                    免除不可
-  ````
-
-  </details>
-
 - **文書差し替え** [第3回運営審議委員会(2026年9月11日) 議事要旨（SCS-0911_ConciseMinutes_upd.pdf → SCS-0911_ConciseMinutes_upd.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0911_ConciseMinutes_upd.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0911_ConciseMinutes_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0911_ConciseMinutes_upd.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0911_ConciseMinutes_upd.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/advisory-committeess/2026-10-28_SCS-0911_ConciseMinutes_upd.pdf.md
-  +++ documents/scs/advisory-committeess/SCS-0911_ConciseMinutes_upd.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-0911_ConciseMinutes_upd.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0911_ConciseMinutes_upd.pdf -->
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [第2回運営審議委員会(2026年7月8日) 配付資料（SCS-0708_BriefingMaterials.pdf → SCS-0708_BriefingMaterials.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0708_BriefingMaterials.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0708_BriefingMaterials.pdf) / [md](../documents/scs/advisory-committeess/SCS-0708_BriefingMaterials.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0708_BriefingMaterials.pdf.diff)
 - **文書差し替え** [第2回運営審議委員会(2026年7月8日) 議事要旨（SCS-0708_ConciseMinutes.pdf → SCS-0708_ConciseMinutes.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0708_ConciseMinutes.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0708_ConciseMinutes.pdf) / [md](../documents/scs/advisory-committeess/SCS-0708_ConciseMinutes.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0708_ConciseMinutes.pdf.diff)
 - **文書差し替え** [第1回運営審議委員会(2026年6月10日) 配付資料（SCS-0610_BriefingMaterials.pdf → SCS-0610_BriefingMaterials.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0610_BriefingMaterials.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0610_BriefingMaterials.pdf) / [md](../documents/scs/advisory-committeess/SCS-0610_BriefingMaterials.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0610_BriefingMaterials.pdf.diff)
@@ -1307,7 +1268,7 @@
 
 ### 2026-11-04
 
-- **ページ更新** [SCS評価制度の詳細情報 [2026年11月4日] 各画像に代替テキストを追加しました。](https://www.ipa.go.jp/security/scs/details.html)（+14 / -11） — [md](../documents/scs/details.md) / [diff](diffs/2026-11-04/www.ipa.go.jp__security__scs__details.html.diff)
+- **ページ更新** [SCS評価制度の詳細情報 [2026年11月4日] 各画像に代替テキストを追加しました。](https://www.ipa.go.jp/security/scs/details.html)（+14 / -11） — [md](../archive/scs/2026-11-04_details.md) / [diff](diffs/2026-11-04/www.ipa.go.jp__security__scs__details.html.diff)
 
 ### 2026-11-02
 
