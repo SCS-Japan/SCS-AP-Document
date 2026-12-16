@@ -58,6 +58,134 @@
 
 ## 検知した変更
 
+### 2026-12-17
+
+- **ページ更新** [SCS評価制度の詳細情報 [2026年12月16日] 制度説明資料（概要）を公開しました。](https://www.ipa.go.jp/security/scs/details.html)（+9 / -6） — [md](../documents/scs/details.md) / [diff](diffs/2026-12-17/www.ipa.go.jp__security__scs__details.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/2026-12-09_details.md
+  +++ documents/scs/details.md
+  @@ -3,3 +3,3 @@
+   title: "SCS評価制度の詳細情報"
+  -dates: ["公開日：2026年4月21日", "最終更新日：2026年12月8日"]
+  +dates: ["公開日：2026年4月21日", "最終更新日：2026年12月16日"]
+   ---
+  @@ -9,3 +9,3 @@
+   
+  -最終更新日：2026年12月8日
+  +最終更新日：2026年12月16日
+   
+  @@ -18,3 +18,4 @@
+   - SCS評価制度の制度概要については、以下の資料をご参照ください。
+  -- [SCS評価制度概要説明資料(PDF:2.0 MB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf)
+  +- [SCS評価制度説明資料(PDF:2.0 MB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf)
+  +- [SCS評価制度説明資料(概要)(PDF:743 KB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview_1p.pdf)
+   
+  @@ -24,7 +25,6 @@
+   
+  -  制度ロゴマーク
+  -
+   （注記）制度ロゴマークの利用規約は後日公開予定
+   
+  -<デザインコンセプト>
+  +### <デザインコンセプト>
+  +
+   サプライチェーン全体が強固につながり、企業間の信頼を築いていく姿を表現しました。 文字を包み込むシールド状のラインは、企業や情報を脅威から守る「セキュリティ」と、安全・安心を支える堅牢な防御を象徴しています。
+  @@ -147,2 +147,5 @@
+   
+  +- 2026年12月16日
+  +
+  +  制度説明資料（概要）を公開しました。
+   - 2026年12月8日
+  ````
+
+  </details>
+
+- **文書更新** [SCS評価制度説明資料](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf)（+20 / -29） — [原本](../documents/scs/details/SCS-overview.pdf) / [md](../documents/scs/details/SCS-overview.pdf.md) / [diff](diffs/2026-12-17/www.ipa.go.jp__security__scs__rcu1hd0000007ajp-att__SCS-overview.pdf.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/details/2026-10-28_SCS-overview.pdf.md
+  +++ documents/scs/details/SCS-overview.pdf.md
+  @@ -374,13 +374,7 @@
+               シート*
+  -主な想定読者・
+  -
+  -
+  -
+  -
+  -                                                                   評価機関               登録希望組織
+  -  使用者
+  -
+  -
+  -
+  -
+  +
+  +
+  +
+  +
+  +主な想定読者・                                                            評価機関               登録希望組織
+                    登録希望組織
+  @@ -388,2 +382,3 @@
+                SCSセキュリティ専門家
+  +  使用者
+                                                                     登録希望組織          SCSセキュリティ専門家
+  @@ -590,8 +585,7 @@
+                                                                   製造環境等の              発注元等に
+  -                                                外部ネットワーク境界
+  -
+  -
+  -
+  -
+  -                                                                                                 外部ネットワーク境界
+  +
+  +
+  +
+  +
+  +                                                外部ネットワーク境界                                       外部ネットワーク境界
+                                                                  制御(OT)システム          提供する製品等
+  @@ -853,7 +847,5 @@
+                                     ・ガイドライン等制度ドキュメント体系概要        ・要求事項・評価基準の主旨及び内容を説明することができる。
+  +
+  +
+   業務従事前
+  -
+  -
+  -
+  -
+           制度を理解する
+  @@ -873,7 +865,6 @@
+                                                                 行うことができる。
+  +
+  +
+  +
+   業務従事中
+  -
+  -
+  -
+  -
+                                     ・要求事項・評価基準に対する評価手法、及び       ・不足する情報を特定し、情報提供を求めることができる。
+  @@ -889,7 +880,7 @@
+                                                                   ・SCSセキュリティ専門家としての倫理観のもと公平・公正な確認を実施できる。
+  +
+  +
+  +
+  +
+   業務終了後
+  -
+  -
+  -
+  -
+           ★登録申請事業者に                                             ・最終的に要求事項・評価基準を全て満たしていると判断した場合に、アセスメントシート
+  ````
+
+  </details>
+
+- **文書追加** [SCS評価制度説明資料(概要)](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview_1p.pdf) — [原本](../documents/scs/details/SCS-overview_1p.pdf) / [md](../documents/scs/details/SCS-overview_1p.pdf.md)
+
 ### 2026-12-09
 
 - **ページ更新** [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月8日] お知らせを追加しました。](https://www.ipa.go.jp/security/scs/index.html)（+5 / -3） — [md](../documents/scs/index.md) / [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__index.html.diff)
@@ -87,7 +215,7 @@
 
   </details>
 
-- **ページ更新** [SCS評価制度の詳細情報 [2026年12月8日] 制度ロゴマークを公開しました。](https://www.ipa.go.jp/security/scs/details.html)（+17 / -2） — [md](../documents/scs/details.md) / [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__details.html.diff)
+- **ページ更新** [SCS評価制度の詳細情報 [2026年12月8日] 制度ロゴマークを公開しました。](https://www.ipa.go.jp/security/scs/details.html)（+17 / -2） — [md](../archive/scs/2026-12-09_details.md) / [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__details.html.diff)
 
   <details><summary>差分を表示</summary>
 
@@ -1211,42 +1339,7 @@
   </details>
 
 - **文書差し替え** [技術検証事業者指定手順（SCS-520_gijyutukeshou-tejyun.pdf → SCS-520_gijyutukeshou-tejyun.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-520_gijyutukeshou-tejyun.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-520_gijyutukeshou-tejyun.pdf) / [md](../documents/scs/regulation/SCS-520_gijyutukeshou-tejyun.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-520_gijyutukeshou-tejyun.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/regulation/2026-10-28_SCS-520_gijyutukeshou-tejyun.pdf.md
-  +++ documents/scs/regulation/SCS-520_gijyutukeshou-tejyun.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-520_gijyutukeshou-tejyun.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-520_gijyutukeshou-tejyun.pdf -->
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [研修事業者指定手順（SCS-530_kenshuu-tejyun.pdf → SCS-530_kenshuu-tejyun.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-530_kenshuu-tejyun.pdf)（+3 / -3） — [原本](../documents/scs/regulation/SCS-530_kenshuu-tejyun.pdf) / [md](../documents/scs/regulation/SCS-530_kenshuu-tejyun.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-530_kenshuu-tejyun.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/regulation/2026-10-28_SCS-530_kenshuu-tejyun.pdf.md
-  +++ documents/scs/regulation/SCS-530_kenshuu-tejyun.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-530_kenshuu-tejyun.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-530_kenshuu-tejyun.pdf -->
-   
-  @@ -455,4 +455,4 @@
-         指定委員会は、報告内容を踏まえ、指定取消しの要否を審議する。指定委員会の
-  -      委員は、審議対象となる研修事業者との間に審議の公平性に影響を及ぼすおそれ
-  -      のある利害関係を有するときは、当該案件の審議及び決定に関与しない。
-  +      委員は、審議対象となる評価機関との間に審議の公平性に影響を及ぼすおそれの
-  +      ある利害関係を有するときは、当該案件の審議及び決定に関与しない。
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [第3回運営審議委員会(2026年9月11日) 配付資料（SCS-0911_BriefingMaterials_upd.pdf → SCS-0911_BriefingMaterials_upd.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0911_BriefingMaterials_upd.pdf)（+28 / -32） — [原本](../documents/scs/advisory-committeess/SCS-0911_BriefingMaterials_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0911_BriefingMaterials_upd.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0911_BriefingMaterials_upd.pdf.diff)
 - **文書差し替え** [第3回運営審議委員会(2026年9月11日) 議事要旨（SCS-0911_ConciseMinutes_upd.pdf → SCS-0911_ConciseMinutes_upd.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0911_ConciseMinutes_upd.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0911_ConciseMinutes_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0911_ConciseMinutes_upd.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0911_ConciseMinutes_upd.pdf.diff)
 - **文書差し替え** [第2回運営審議委員会(2026年7月8日) 配付資料（SCS-0708_BriefingMaterials.pdf → SCS-0708_BriefingMaterials.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0708_BriefingMaterials.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0708_BriefingMaterials.pdf) / [md](../documents/scs/advisory-committeess/SCS-0708_BriefingMaterials.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0708_BriefingMaterials.pdf.diff)
@@ -1334,7 +1427,7 @@
 - **文書追加** [第2回指定委員会(2026年8月20日) 議事要旨](https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/Summary_02-0820.pdf) — [原本](../archive/scs/advisory-committeess/2026-10-28_Summary_02-0820.pdf) / [md](../archive/scs/advisory-committeess/2026-10-28_Summary_02-0820.pdf.md)
 - **文書追加** [第1回指定委員会(2026年7月27日) 配付資料](https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-0727_BriefingMaterials.pdf) — [原本](../archive/scs/advisory-committeess/2026-10-28_SCS-0727_BriefingMaterials.pdf) / [md](../archive/scs/advisory-committeess/2026-10-28_SCS-0727_BriefingMaterials.pdf.md)
 - **文書追加** [第1回指定委員会(2026年7月27日) 議事要旨](https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-0727_ConciseMinutes.pdf) — [原本](../archive/scs/advisory-committeess/2026-10-28_SCS-0727_ConciseMinutes.pdf) / [md](../archive/scs/advisory-committeess/2026-10-28_SCS-0727_ConciseMinutes.pdf.md)
-- **文書追加** [SCS評価制度概要説明資料](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf) — [原本](../documents/scs/details/SCS-overview.pdf) / [md](../documents/scs/details/SCS-overview.pdf.md)
+- **文書追加** [SCS評価制度概要説明資料](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf) — [原本](../archive/scs/details/2026-10-28_SCS-overview.pdf) / [md](../archive/scs/details/2026-10-28_SCS-overview.pdf.md)
 - **文書追加** [チラシ](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/scs_leaflet.pdf) — [原本](../documents/scs/details/scs_leaflet.pdf) / [md](../documents/scs/details/scs_leaflet.pdf.md)
 - **文書追加** [評価機関、技術検証事業者、研修事業者の指定申請に関するよくあるご質問(10月21日版)](https://www.ipa.go.jp/security/scs/security-experts-organization/rqr7mi0000003fch-att/shitei_faq.pdf) — [原本](../documents/scs/security-experts-organization/shiteishinsei/shitei_faq.pdf) / [md](../documents/scs/security-experts-organization/shiteishinsei/shitei_faq.pdf.md)
 - **文書追加** [［ダウンロード］「お助け隊サービス（新類型）実証」説明資料](https://www.ipa.go.jp/security/sme/rqr7mi000000286e-att/setsumei_shiryo.pdf) — [原本](../documents/sme/otasuke-scs/setsumei_shiryo.pdf) / [md](../documents/sme/otasuke-scs/setsumei_shiryo.pdf.md)

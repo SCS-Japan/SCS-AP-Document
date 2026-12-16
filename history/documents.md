@@ -1,13 +1,13 @@
 # 取得対象のページと文書
 
-最終確認：2026-12-16
+最終確認：2026-12-17
 
 ## ページ
 
 | ページ | 経路 | 最終更新（公式） | 状態 | 最新バージョン | 保存 |
 |---|---|---|---|---|---|
 | [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）](https://www.ipa.go.jp/security/scs/index.html) | トップページ | 2026年12月8日 | 掲載中 | 2026-12-09 | [md](../documents/scs/index.md) |
-| [SCS評価制度の詳細情報](https://www.ipa.go.jp/security/scs/details.html) | トップページのカード | 2026年12月8日 | 掲載中 | 2026-12-09 | [md](../documents/scs/details.md) |
+| [SCS評価制度の詳細情報](https://www.ipa.go.jp/security/scs/details.html) | トップページのカード | 2026年12月16日 | 掲載中 | 2026-12-17 | [md](../documents/scs/details.md) |
 | [制度規程](https://www.ipa.go.jp/security/scs/regulation.html) | トップページのカード | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/regulation.md) |
 | [要求事項・評価基準及び評価用ガイド類](https://www.ipa.go.jp/security/scs/requirements-criteria.html) | トップページのカード | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/scs/requirements-criteria.md) |
 | [委員会](https://www.ipa.go.jp/security/scs/advisory-committeess.html) | トップページのカード | 2026年11月27日 | 掲載中 | 2026-11-27 | [md](../documents/scs/advisory-committeess.md) |
@@ -32,7 +32,8 @@
 
 | 文書番号 | 文書 | 形式 | サイズ | 公式の更新日 | 初回取得 | 最終変更 | 最新バージョン | 保存 |
 |---|---|---|---|---|---|---|---|---|
-|  | [SCS評価制度概要説明資料](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf) | PDF | 2,001 KB |  | 2026-10-28 | 2026-10-28 | 2026-10-28 | [原本](../documents/scs/details/SCS-overview.pdf) / [md](../documents/scs/details/SCS-overview.pdf.md) |
+|  | [SCS評価制度説明資料](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf) | PDF | 1,995 KB |  | 2026-10-28 | 2026-12-17 | 2026-12-16 | [原本](../documents/scs/details/SCS-overview.pdf) / [md](../documents/scs/details/SCS-overview.pdf.md) |
+|  | [SCS評価制度説明資料(概要)](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview_1p.pdf) | PDF | 742 KB |  | 2026-12-17 | 2026-12-17 | 2026-12-16 | [原本](../documents/scs/details/SCS-overview_1p.pdf) / [md](../documents/scs/details/SCS-overview_1p.pdf.md) |
 |  | [チラシ](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/scs_leaflet.pdf) | PDF | 812 KB |  | 2026-10-28 | 2026-10-28 | 2026-10-28 | [原本](../documents/scs/details/scs_leaflet.pdf) / [md](../documents/scs/details/scs_leaflet.pdf.md) |
 
 ### 制度規程
@@ -110,6 +111,17 @@
 
 ### ページの過去の版
 
+<details><summary>SCS評価制度の詳細情報（掲載中）</summary>
+
+| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
+|---|---|---|---|---|---|
+| 2026-12-17 | documents（最新） |  | +9 / -6 | [md](../documents/scs/details.md) | [diff](diffs/2026-12-17/www.ipa.go.jp__security__scs__details.html.diff) |
+| 2026-12-09 | archive |  | +17 / -2 | [md](../archive/scs/2026-12-09_details.md) | [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__details.html.diff) |
+| 2026-11-04 | archive |  | +14 / -11 | [md](../archive/scs/2026-11-04_details.md) | [diff](diffs/2026-11-04/www.ipa.go.jp__security__scs__details.html.diff) |
+| 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_details.md) | — |
+
+</details>
+
 <details><summary>サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）（掲載中）</summary>
 
 | バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
@@ -118,16 +130,6 @@
 | 2026-12-02 | archive |  | +14 / -11 | [md](../archive/scs/2026-12-02_index.md) | [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__index.html.diff) |
 | 2026-11-27 | archive |  | +12 / -11 | [md](../archive/scs/2026-11-27_index.md) | [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__index.html.diff) |
 | 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_index.md) | — |
-
-</details>
-
-<details><summary>SCS評価制度の詳細情報（掲載中）</summary>
-
-| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
-|---|---|---|---|---|---|
-| 2026-12-09 | documents（最新） |  | +17 / -2 | [md](../documents/scs/details.md) | [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__details.html.diff) |
-| 2026-11-04 | archive |  | +14 / -11 | [md](../archive/scs/2026-11-04_details.md) | [diff](diffs/2026-11-04/www.ipa.go.jp__security__scs__details.html.diff) |
-| 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_details.md) | — |
 
 </details>
 
@@ -202,6 +204,15 @@
 </details>
 
 ### 文書の過去の版
+
+<details><summary>SCS評価制度説明資料（掲載中）</summary>
+
+| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
+|---|---|---|---|---|---|
+| 2026-12-16 | documents（最新） | 1,995 KB | +20 / -29 | [原本](../documents/scs/details/SCS-overview.pdf) / [md](../documents/scs/details/SCS-overview.pdf.md) | [diff](diffs/2026-12-17/www.ipa.go.jp__security__scs__rcu1hd0000007ajp-att__SCS-overview.pdf.diff) |
+| 2026-10-28 | archive | 2,001 KB | — | [原本](../archive/scs/details/2026-10-28_SCS-overview.pdf) / [md](../archive/scs/details/2026-10-28_SCS-overview.pdf.md) | — |
+
+</details>
 
 <details><summary>基本規程（掲載中）</summary>
 
