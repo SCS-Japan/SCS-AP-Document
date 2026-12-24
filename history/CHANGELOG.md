@@ -5,6 +5,16 @@
 
 ## 公式サイトのお知らせ（最新）
 
+**【2026年12月24日】**
+
+- [「評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家」のページに評価機関・技術検証事業者・研修事業者を公開しました。](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html)
+- [「SCSセキュリティ専門家の登録」のページを公開しました。](https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html)
+- [「制度研修(制度理解)」のページを公開しました。](https://www.ipa.go.jp/security/scs/security-experts-organization/training.html)
+- [「登録申請手続き」ページを公開しました。](https://www.ipa.go.jp/security/scs/entry.html)
+- [「制度規程」のページにSCSセキュリティ専門家規則を公開しました。](https://www.ipa.go.jp/security/scs/regulation.html)
+- [「委員会」のページに第３回指定委員会の配付資料と議事要旨を公開しました。](https://www.ipa.go.jp/security/scs/advisory-committeess.html)
+- 「SCS評価制度の詳細情報」、「よくある質問」を更新しました。
+
 **【2026年12月8日】**
 
 - [制度ロゴマークを公開しました。](https://www.ipa.go.jp/security/scs/details.html)
@@ -52,15 +62,520 @@
 - 「制度規程・委員会」のページに第2回運営審議委員会の配付資料を公開しました。
 - [サイバーセキュリティお助け隊サービス（新類型）実証事業に係るサービス提供事業者の公募を開始しました。](https://www.ipa.go.jp/choutatsu/koubo/2026/koubo20260626.html)
 
-**【2026年7月7日】**
-
-- メールニュースの登録を開始しました。
-
 ## 検知した変更
+
+### 2026-12-24
+
+- **ページ更新** [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月24日] お知らせを追加しました。](https://www.ipa.go.jp/security/scs/index.html)（+13 / -4） — [md](../documents/scs/index.md) / [diff](diffs/2026-12-24/www.ipa.go.jp__security__scs__index.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/2026-12-09_index.md
+  +++ documents/scs/index.md
+  @@ -28,2 +28,10 @@
+   
+  +- 【2026年12月24日】
+  +  - [「評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家」のページに評価機関・技術検証事業者・研修事業者を公開しました。](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html)
+  +  - [「SCSセキュリティ専門家の登録」のページを公開しました。](https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html)
+  +  - [「制度研修(制度理解)」のページを公開しました。](https://www.ipa.go.jp/security/scs/security-experts-organization/training.html)
+  +  - [「登録申請手続き」ページを公開しました。](https://www.ipa.go.jp/security/scs/entry.html)
+  +  - [「制度規程」のページにSCSセキュリティ専門家規則を公開しました。](https://www.ipa.go.jp/security/scs/regulation.html)
+  +  - [「委員会」のページに第３回指定委員会の配付資料と議事要旨を公開しました。](https://www.ipa.go.jp/security/scs/advisory-committeess.html)
+  +  - 「SCS評価制度の詳細情報」、「よくある質問」を更新しました。
+   - 【2026年12月8日】
+  @@ -70,2 +78,3 @@
+   - [SCS評価制度の詳細情報](https://www.ipa.go.jp/security/scs/details.html)
+  +- [登録申請手続き](https://www.ipa.go.jp/security/scs/entry.html)
+   - [制度規程](https://www.ipa.go.jp/security/scs/regulation.html)
+  @@ -82,3 +91,3 @@
+   - [「SCS評価制度 に関するお問い合わせ」](https://info.ipa.go.jp/form/pub/inquire/scs-inq)
+  -  - SCS評価制度に関してご質問されたい方は、上記の問い合わせフォーム「SCS評価制度 に関するお問い合わせ」より、お問い合わせ下さい。
+  +  - SCS評価制度に関してご質問されたい方は、上記の問い合わせフォーム「SCS評価制度に関するお問い合わせ」より、お問い合わせ下さい。
+   
+  @@ -86,2 +95,5 @@
+   
+  +- 2026年12月24日
+  +
+  +  お知らせを追加しました。
+   - 2026年12月8日
+  @@ -113,4 +125 @@
+     メールニュースの登録フォームを公開しました。
+  -- 2026年6月12日
+  -
+  -  お知らせを追加しました。
+  ````
+
+  </details>
+
+- **ページ更新** [SCS評価制度の詳細情報 [2026年12月24日] SCS評価制度説明資料を更新しました。](https://www.ipa.go.jp/security/scs/details.html)（+14 / -12） — [md](../documents/scs/details.md) / [diff](diffs/2026-12-24/www.ipa.go.jp__security__scs__details.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/2026-12-17_details.md
+  +++ documents/scs/details.md
+  @@ -3,3 +3,3 @@
+   title: "SCS評価制度の詳細情報"
+  -dates: ["公開日：2026年4月21日", "最終更新日：2026年12月16日"]
+  +dates: ["公開日：2026年4月21日", "最終更新日：2026年12月24日"]
+   ---
+  @@ -9,3 +9,3 @@
+   
+  -最終更新日：2026年12月16日
+  +最終更新日：2026年12月24日
+   
+  @@ -18,3 +18,3 @@
+   - SCS評価制度の制度概要については、以下の資料をご参照ください。
+  -- [SCS評価制度説明資料(PDF:2.0 MB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf)
+  +- [SCS評価制度説明資料(PDF:2.7 MB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview-v1.1.pdf)
+   - [SCS評価制度説明資料(概要)(PDF:743 KB)](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview_1p.pdf)
+  @@ -23,5 +23,7 @@
+   
+  -- ![制度ロゴマーク](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-img/rqr7mi000000navg.png)
+  +- ![SCS評価制度のロゴマーク（★なし、★3、★4）、商標登録出願中](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-img/rqr7mi000000navg.jpg)
+   
+  -（注記）制度ロゴマークの利用規約は後日公開予定
+  +SCS評価制度を表す制度ロゴマークのほか、★3・★4の登録組織向けに、★の数を表示したロゴマークも用意しています。
+  +
+  +（注記）制度ロゴマークの利用規則は後日公開予定
+   
+  @@ -58,3 +60,3 @@
+   
+  -- ![要求事項・評価基準は、7の大分類（ガバナンスの整備、取引先管理、リスクの特定、攻撃等の防御、攻撃等の検知、インシデントへの対応、インシデントからの復旧）の下、16の中分類から構成され、★3については計26件、★4については計43件の要求事項からなる。 本制度の大分類は、NIST Cyber Security Framework(CSF)の6つの機能（統治、識別、防御、検知、対応、復旧）に対応している。](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-img/rqr7mi000000dmcq.png)
+  +- ![要求事項・評価基準は、7の大分類（ガバナンスの整備、取引先管理、リスクの特定、攻撃等の防御、攻撃等の検知、インシデントへの対応、インシデントからの復旧）の下、16の中分類から構成され、★3については要求項目26件と評価基準81件、★4については要求項目43件と評価基準153件からなる。 本制度の大分類は、NIST Cyber Security Framework(CSF)の6つの機能（統治、識別、防御、検知、対応、復旧）に対応している。](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-img/rqr7mi000000dmcq.png)
+   
+  @@ -107,3 +109,2 @@
+   SCSセキュリティ専門家になるには、力量の保持（情報処理安全確保支援士、公認情報セキュリティ監査人、公認情報セキュリティ主任監査人、CISSP、CISA、CISM、 ISO27001 主任審査員のいずれかの資格を保持）と研修受講の要件を満たしたうえで、SCS評価制度の制度運営機関に登録する必要があります。
+  -SCSセキュリティ専門家に対して研修を実施する研修事業者については、2026年12月末頃より公表予定です。
+   
+  @@ -115,5 +116,3 @@
+   
+  -評価機関は、★4における第三者評価を担い、技術検証事業者は★4における技術検証を行います。
+  -評価機関、技術検証事業者になるには、第三者評価を行うために満たすべき要件及び技術検証を行うために満たすべき要件を満たしているか、指定委員会の審査を受け登録する必要があります。
+  -評価機関、技術検証事業者、研修事業者の指定申請の詳細については、以下のページをご参照ください。
+  +評価機関、技術検証事業者、研修事業者は、以下のページでご確認ください。
+   
+  @@ -121,3 +120,3 @@
+   
+  -- ![評価機関の指定要件（評価機関指定基準 （SCS-310））は、★4評価責任者を1名以上雇用、評価を行う者の研修の受講、情報保護の体制整備、品質管理の運用、社内規程に従った第三者評価の実施。技術検証事業者の指定要件（技術検証事業者指定基準（SCS-320））は、★4技術検証責任者を1名以上雇用、評価を行う者の研修の受講、情報保護の体制整備、品質管理の運用、社内規程に従った技術検証の実施。研修事業者の指定要件（研修事業者指定基準（SCS-330A）、研修実施基準（SCS-330B））は、必要な知識、経験及び指導能力を有する者を講師に任命、制度が定める研修の受講、情報保護の体制整備、品質向上活動の実施、研修実施基準に従った研修の実施。評価機関、技術検証事業者、研修事業者の有効期間は3年。](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-img/rqr7mi000000ajj8.png)
+  +- ![評価機関の指定要件（評価機関指定基準 （SCS-310））は、★4評価責任者を1名以上雇用、評価を行う者の研修の受講、情報保護の体制整備、品質管理の運用、社内規程に従った第三者評価の実施。技術検証事業者の指定要件（技術検証事業者指定基準（SCS-320））は、★4技術検証責任者を1名以上雇用、評価を行う者の研修の受講、情報保護の体制整備、品質管理の運用、社内規程に従った技術検証の実施。研修事業者の指定要件（研修事業者指定基準（SCS-330A）、研修実施基準（SCS-330B））は、必要な知識、経験及び指導能力を有する者を講師に任命、制度が定める研修の受講、情報保護の体制整備、品質向上活動の実施、研修実施基準に従った研修の実施。評価機関、技術検証事業者、研修事業者の有効期間は3年である。](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-img/rqr7mi000000ajj8.png)
+   
+  @@ -141,3 +140,3 @@
+   
+  -- ![2026年10月以降のスケジュールは、2026年12月に評価機関、技術検証事業者、研修事業者を公表。2027年3月に★3・★4受付開始。2027年3月上旬に第4回運営審議委員会を開催。2026年12月上旬に第3回指定委員会を開催。2027年4月以降に取得企業を公表。2027年3月に新類型サービス基準を公表。継続的に、広報・周知、中小企業サイバーセキュリティ普及促進、業界毎の特性を踏まえた導入促進を行う。](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-img/rqr7mi000000ajin.png)
+  +- ![2026年10月以降のスケジュールは、2026年12月に評価機関、技術検証事業者、研修事業者を公表。2027年3月に★3・★4受付開始。2027年3月上旬に第4回運営審議委員会を開催。2026年12月上旬に第3回指定委員会を開催。2027年4月以降に取得組織を公表。2027年3月に新類型サービス基準を公表。継続的に、広報・周知、中小企業サイバーセキュリティ普及促進、業界毎の特性を踏まえた導入促進を行う。](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-img/rqr7mi000000ajin.png)
+   
+  @@ -147,2 +146,5 @@
+   
+  +- 2026年12月24日
+  +
+  +  SCS評価制度説明資料を更新しました。
+   - 2026年12月16日
+  ````
+
+  </details>
+
+- **ページ追加** [登録申請手続き](https://www.ipa.go.jp/security/scs/entry.html)（トップページのカードから追加） — [md](../documents/scs/entry.md)
+- **ページ更新** [制度規程 [2026年12月24日] SCSセキュリティ専門家規則を公開しました](https://www.ipa.go.jp/security/scs/regulation.html)（+15 / -2） — [md](../documents/scs/regulation.md) / [diff](diffs/2026-12-24/www.ipa.go.jp__security__scs__regulation.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/2026-12-02_regulation.md
+  +++ documents/scs/regulation.md
+  @@ -3,3 +3,3 @@
+   title: "制度規程"
+  -dates: ["公開日：2026年4月21日", "最終更新日：2026年12月1日"]
+  +dates: ["公開日：2026年4月21日", "最終更新日：2026年12月24日"]
+   ---
+  @@ -9,3 +9,3 @@
+   
+  -最終更新日：2026年12月1日
+  +最終更新日：2026年12月24日
+   
+  @@ -88,2 +88,12 @@
+   
+  +**文書名**
+  +
+  +- SCS-710
+  +- [SCSセキュリティ専門家規則(PDF:317 KB)](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-710_scs-expert_policy.pdf)
+  +- 更新日：2026年12月24日
+  +
+  +**概要**
+  +
+  +本規則は、SCS評価制度基本規程に基づくSCSセキュリティ専門家に求められる要件、専門家の業務、権利及び責任範囲並びに専門家の登録及び登録の維持に係る事項、遵守すべき職業倫理の規範を定める。
+  +
+   ### 制度基準
+  @@ -164,2 +174,5 @@
+   
+  +- 2026年12月24日
+  +
+  +  SCSセキュリティ専門家規則を公開しました
+   - 2026年12月1日
+  ````
+
+  </details>
+
+- **ページ更新** [委員会 [2026年12月24日] 第3回指定委員会の配付資料と議事要旨を公開しました。](https://www.ipa.go.jp/security/scs/advisory-committeess.html)（+12 / -3） — [md](../documents/scs/advisory-committeess.md) / [diff](diffs/2026-12-24/www.ipa.go.jp__security__scs__advisory-committeess.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/2026-11-27_advisory-committeess.md
+  +++ documents/scs/advisory-committeess.md
+  @@ -3,3 +3,3 @@
+   title: "委員会"
+  -dates: ["公開日：2026年4月21日", "最終更新日：2026年11月27日"]
+  +dates: ["公開日：2026年4月21日", "最終更新日：2026年12月24日"]
+   ---
+  @@ -9,3 +9,3 @@
+   
+  -最終更新日：2026年11月27日
+  +最終更新日：2026年12月24日
+   
+  @@ -94,2 +94,8 @@
+   
+  +### 第3回指定委員会(2026年12月7日)
+  +
+  +- [配付資料(PDF:1.6 MB)](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Handouts_03-1207.pdf)
+  +
+  +- [議事要旨(PDF:237 KB)](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_03-1207.pdf)
+  +
+   ### 第2回指定委員会(2026年8月20日)
+  @@ -98,3 +104,3 @@
+   
+  -- [議事要旨(PDF:250 KB)](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_02-0820.pdf)
+  +- [議事要旨(PDF:224 KB)](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_03-0820.pdf)
+   
+  @@ -107,2 +113,5 @@
+   
+  +- 2026年12月24日
+  +
+  +  第3回指定委員会の配付資料と議事要旨を公開しました。
+   - 2026年11月27日
+  ````
+
+  </details>
+
+- **ページ更新** [評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家 [2026年12月24日] 評価機関・技術検証事業者・研修事業者を公開しました。 「SCSセキュリティ専門家の登録」を公開しました。 「制度研修（制度理解）」を公開しました。](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html)（+18 / -4） — [md](../documents/scs/security-experts-organization/index.md) / [diff](diffs/2026-12-24/www.ipa.go.jp__security__scs__security-experts-organization__index.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/security-experts-organization/2026-10-28_index.md
+  +++ documents/scs/security-experts-organization/index.md
+  @@ -7,5 +7,10 @@
+   
+  +- 2026年度の指定申請について、多数のお申込みをいただいたため、審査に時間を要しています。そのため、2026年12月と2027年1月の2回に分けて公表いたします。尚、公表時期による適合性や指定内容に違いはございません。
+  +- （注釈）2026年度に指定・公表された評価機関・技術検証事業者について、評価業務を開始するにあたり★4評価責任者及び★4評価従事者の制度研修の受講完了を条件としています。評価業務の開始時期等は事業者により異なるため、各事業者へお問い合わせください。
+  +- （注釈）2026年度に指定・公表された研修事業者について、研修業務を開始するにあたり制度運営機関による研修テキストの確認完了を条件としています。研修業務の開始時期等は事業者により異なるため、各事業者へお問い合わせください。
+  +
+   ## 評価機関
+   
+  -- 評価機関については、2026年12月下旬に公表予定です。
+  +- [評価機関(PDF:839 KB)](https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_hyouka.pdf)
+  +  - 掲載日：2026年12月24日
+   
+  @@ -13,3 +18,4 @@
+   
+  -- 技術検証事業者については、2026年12月下旬に公表予定です
+  +- [技術検証事業者(PDF:822 KB)](https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_gijyutu.pdf)
+  +  - 掲載日：2026年12月24日
+   
+  @@ -17,3 +23,4 @@
+   
+  -- 研修事業者については、2026年12月下旬に公表予定です。
+  +- [研修事業者(PDF:578 KB)](https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_kensyu.pdf)
+  +  - 掲載日：2026年12月24日
+   
+  @@ -21,4 +28,6 @@
+   
+  -- SCSセキュリティ専門家については、2027年1月頃より公表予定です。
+  +- SCSセキュリティ専門家の台帳については、2027年1月頃より公表予定です。
+   
+  +- [SCSセキュリティ専門家の登録](https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html)
+  +- [制度研修（制度理解）](https://www.ipa.go.jp/security/scs/security-experts-organization/training.html)
+   - [評価機関・技術検証事業者・研修事業者 新規申請事業者向け説明会](https://www.ipa.go.jp/security/scs/security-experts-organization/setsumeikai.html)
+  @@ -28,2 +37,7 @@
+   
+  +- 2026年12月24日
+  +
+  +  評価機関・技術検証事業者・研修事業者を公開しました。
+  +  「SCSセキュリティ専門家の登録」を公開しました。
+  +  「制度研修（制度理解）」を公開しました。
+   - 2026年10月28日
+  ````
+
+  </details>
+
+- **ページ更新** [よくある質問 [2026年12月24日] よくある質問を一部修正しました。](https://www.ipa.go.jp/security/scs/faq.html)（+28 / -13） — [md](../documents/scs/faq.md) / [diff](diffs/2026-12-24/www.ipa.go.jp__security__scs__faq.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/2026-12-03_faq.md
+  +++ documents/scs/faq.md
+  @@ -3,3 +3,3 @@
+   title: "よくある質問"
+  -dates: ["公開日：2026年4月21日", "最終更新日：2026年12月3日"]
+  +dates: ["公開日：2026年4月21日", "最終更新日：2026年12月24日"]
+   ---
+  @@ -9,3 +9,3 @@
+   
+  -最終更新日：2026年12月3日
+  +最終更新日：2026年12月24日
+   
+  @@ -99,3 +99,3 @@
+   
+  -- [要求事項・評価基準「★3・★4要求事項・評価基準 解説書」](https://www.ipa.go.jp/security/scs/requirements-criteria.html)
+  +- [要求事項・評価基準及び評価用ガイド類](https://www.ipa.go.jp/security/scs/requirements-criteria.html)
+   
+  @@ -107,3 +107,3 @@
+   
+  -- [要求事項・評価基準「★3・★4要求事項・評価基準 解説書」](https://www.ipa.go.jp/security/scs/requirements-criteria.html)
+  +- [要求事項・評価基準及び評価用ガイド類](https://www.ipa.go.jp/security/scs/requirements-criteria.html)
+   
+  @@ -121,3 +121,5 @@
+   
+  -★の申請方法については「登録申請の手引」を2026年12月末頃に公表予定です。
+  +★の申請方法については「★3・★4登録申請の手引」をご確認ください。
+  +
+  +- [登録申請手続き](https://www.ipa.go.jp/security/scs/entry.html)
+   
+  @@ -147,3 +149,3 @@
+   
+  -評価機関・技術検証事業者・研修事業者は2026年12月下旬、SCSセキュリティ専門家は2027年1月以降に「評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家」のページで公開予定です。
+  +評価機関・技術検証事業者・研修事業者については、「評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家」のページを確認してください。SCSセキュリティ専門家は2027年1月以降に同ページで公開予定です。
+   
+  @@ -157,3 +159,3 @@
+   
+  -- 制度規程・委員会
+  +- [制度規程](https://www.ipa.go.jp/security/scs/regulation.html)
+   
+  @@ -171,3 +173,4 @@
+   
+  -SCSセキュリティ専門家とは、セキュリティに係る力量を一定以上有しており、それを継続的に維持していると認められる資格（情報処理安全確保支援士、公認情報セキュリティ監査人（公認情報セキュリティ主任監査人を含む）、CISSP、CISM、CISA又はISO27001主任審査員）を有する者であって、IPA及び研修事業者が提供する研修を受講し、制度運営機関に登録している者です。
+  +- SCSセキュリティ専門家とは、セキュリティに係る力量を一定以上有しており、それを継続的に維持していると認められる資格（情報処理安全確保支援士、公認情報セキュリティ監査人（公認情報セキュリティ主任監査人を含む）、CISSP、CISM、CISA又はISO27001主任審査員）を有する者であって、IPA及び研修事業者が提供する研修を受講し、制度運営機関に登録している者です。SCSセキュリティ専門家の詳細については「SCSセキュリティ専門家の登録」のページをご確認ください。
+  +- [SCSセキュリティ専門家の登録](https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html)
+   
+  @@ -177,3 +180,5 @@
+   
+  -SCSセキュリティ専門家の登録手続きについては2026年12月下旬に公表予定です。
+  +SCSセキュリティ専門家の登録手続きについては「SCSセキュリティ専門家の登録」のページをご確認ください。
+  +
+  +- [SCSセキュリティ専門家の登録](https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html)
+   
+  @@ -183,3 +188,8 @@
+   
+  -2027年1月以降、指定を受けた研修事業者から提供されます。研修事業者は「評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家」のページで公開予定です。
+  +SCSセキュリティ専門家に登録するための研修は、IPAが提供する制度研修（制度理解）と指定された研修事業者が提供する研修の受講が必要です。
+  +IPAが提供する制度研修（制度理解）については、以下のページをご覧ください。
+  +
+  +- [制度研修（制度理解）](https://www.youtube.com/watch?v=1TlHirpnKi0&feature=youtu.be)
+  +
+  +指定された研修事業者については、以下のページをご覧ください。研修の詳細については、各事業者にお問い合わせください。
+   
+  @@ -191,3 +201,5 @@
+   
+  -評価機関やSCSセキュリティ専門家は中立性・公平性の要件を満たすことで★の取得支援を行うことができます。評価機関の中立性・公平性の要件については「評価機関指定基準」をご確認ください。SCSセキュリティ専門家の公平性の要件については2026年12月下旬に公開予定です。
+  +評価機関やSCSセキュリティ専門家は中立性・公平性の要件を満たすことで★の取得支援を行うことができます。評価機関の中立性・公平性の要件については「評価機関指定基準」をご確認ください。SCSセキュリティ専門家の公平性の要件については「SCSセキュリティ専門家規則」をご確認ください。
+  +
+  +- [制度規程](https://www.ipa.go.jp/security/scs/regulation.html)
+   
+  @@ -246,4 +258,4 @@
+   
+  -- [「SCS評価制度 に関するお問い合わせ」](https://info.ipa.go.jp/form/pub/inquire/scs-inq)
+  -  - SCS評価制度に関してご質問されたい方は、上記の問い合わせフォーム「SCS評価制度 に関するお問い合わせ」より、お問い合わせ下さい。
+  +- [「SCS評価制度に関するお問い合わせ」](https://info.ipa.go.jp/form/pub/inquire/scs-inq)
+  +  - SCS評価制度に関してご質問されたい方は、上記の問い合わせフォーム「SCS評価制度に関するお問い合わせ」より、お問い合わせ下さい。
+   
+  @@ -251,2 +263,5 @@
+   
+  +- 2026年12月24日
+  +
+  +  よくある質問を一部修正しました。
+   - 2026年12月3日
+  ````
+
+  </details>
+
+- **ページ追加** [SCSセキュリティ専門家の登録](https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html)（カード（評価機関・技術検証事業者・研修事業者・SCSセキ…）から追加） — [md](../documents/scs/security-experts-organization/expert.md)
+- **ページ追加** [制度研修（制度理解）](https://www.ipa.go.jp/security/scs/security-experts-organization/training.html)（カード（評価機関・技術検証事業者・研修事業者・SCSセキ…）から追加） — [md](../documents/scs/security-experts-organization/training.md)
+- **文書差し替え** [SCS評価制度説明資料（SCS-overview.pdf → SCS-overview-v1.1.pdf）](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview-v1.1.pdf)（+700 / -427） — [原本](../documents/scs/details/SCS-overview-v1.1.pdf) / [md](../documents/scs/details/SCS-overview-v1.1.pdf.md) / [diff](diffs/2026-12-24/www.ipa.go.jp__security__scs__rcu1hd0000007ajp-att__SCS-overview-v1.1.pdf.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/scs/details/2026-12-17_SCS-overview.pdf.md
+  +++ documents/scs/details/SCS-overview-v1.1.pdf.md
+  @@ -4,3 +4,3 @@
+                           概要説明資料
+  -                         2026年10月
+  +                         2026年12月
+   
+  @@ -16,22 +16,24 @@
+   
+  -                                                1．   はじめに
+  -
+  -                                                2．   制度概要
+  -
+  -                                                3．   要求項目・評価基準
+  -
+  -                                                4．   評価
+  -
+  -                                                5．   対象組織・適用範囲
+  -
+  -                                                6．   評価機関・技術検証事業者・研修事業者
+  -
+  -                                                7．   SCSセキュリティ専門家
+  -
+  -                                                8．   研修
+  -
+  -                                                9．   導入促進策
+  -
+  -
+  -© 2026 Innovation Platform Agency, Japan（IPA）                             2
+  +                         1．             はじめに
+  +
+  +                         2．             制度概要
+  +
+  +                         3．             要求項目・評価基準
+  +
+  +                         4．             ★登録申請までの流れ
+  +
+  +                         5．             評価の有効期間等
+  +
+  +                         6．             評価機関・技術検証事業者・研修事業者
+  +
+  +                         7．             SCSセキュリティ専門家
+  +
+  +                         8．             研修
+  +
+  +                         9．             導入促進策
+  +
+  +
+  +
+  +
+  +© 2026 Innovation Platform Agency, Japan（IPA）                2
+   
+  @@ -90,11 +92,14 @@
+   
+  -      (※1) 本制度は、サプライチェーンにおける企業の位置づけや想定リスク等を踏まえて求められるセキュリティ対策の水準を定め、企業の対応状況を可視化する
+  -           ものであり、事業者のセキュリティ対策レベルを競わせることを目的としたもの(格付け制度等)ではない。
+  -      (※2) なお、委託元からの要請が無くとも、各企業が自らのサイバーセキュリティ対策状況を可視化するために★を自主的に取得することも考えられる。
+  -      (※3) ★の取得はあくまで取得又は更新の時点において★ごとに定められた水準を満たしていることを示すものであり、セキュリティインシデントに対して完全
+  -           なセキュリティが確保されていることを保証するものではない。
+  -      (※4) 対策基準の項目において、「重要な取引先におけるセキュリティ対策状況の把握」を求めることを想定。
+  -
+  -
+  -© 2026 Innovation Platform Agency, Japan（IPA）                                      5
+  +
+  +(※1) 本制度は、サプライチェーンにおける企業の位置づけや想定リスク等を踏まえて求められるセキュリティ対策
+  +     の水準を定め、企業の対応状況を可視化するものであり、事業者のセキュリティ対策レベルを競わせることを
+  +     目的としたもの(格付け制度等)ではない。
+  +(※2) なお、委託元からの要請が無くとも、各企業が自らのサイバーセキュリティ対策状況を可視化するために★を
+  +     自主的に取得することも考えられる。
+  +(※3) ★の取得はあくまで取得又は更新の時点において★ごとに定められた水準を満たしていることを示すものであ
+  +     り、セキュリティインシデントに対して完全なセキュリティが確保されていることを保証するものではない。
+  +(※4) 対策基準の項目において、「重要な取引先におけるセキュリティ対策状況の把握」を求めることを想定。
+  +
+  +
+  +© 2026 Innovation Platform Agency, Japan（IPA）                 5
+   
+  @@ -150,2 +155,43 @@
+   
+  +SAMPLE   サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）
+  +
+  +
+  + セキュリティ対策状況を共通の基準で評価・可視化する制度。
+  +         「対策状況は外部から判断が難しい」「複数の取引先から様々な対策を要求される」等の課題に対し、サプライ
+  +         チェーンにおける重要性を踏まえた上で満たすべき対策を提示しつつ、その状況を可視化する仕組を構築。
+  +         ２社間の取引契約等において、発注企業が、受注側に適切な段階の”★”を提示し、示された対策を促すとともに
+  +         実施状況を確認することを想定。 本制度の活用促進を通じ、サプライチェーン全体でのセキュリティ対策水準
+  +         の向上を図る。
+  + ★��★４について、2027年3月よりIPAによる申請受付を開始予定。
+  +         評価制度の概要
+  +                                   ★３                         ★４                          ★ ５ [検討中※]
+  +                                                                                                              政府調達や重要インフラ
+  +                                                     • 供給停止等によりサプライチェーンに大きな影                                  事業者等での活用推進
+  +                  • 広く認知された脆弱性等を悪用する一                  響をもたらす企業への攻撃               • 未知の攻撃も含めた、高度なサイ
+  +想定される脅威
+  +                    般的なサイバー攻撃                        • 機密情報等、情報漏えいにより大きな影響          バー攻撃
+  +                                                       をもたらす資産への攻撃                                              取引先からの
+  +                                                                                                             対策要請による活用促進
+  +                                                     サプライチェーン企業等が                 サプライチェーン企業等が
+  +                  全てのサプライチェーン企業が
+  +                                                     標準的に目指すべきセキュリティ対策：           さらに目指すべき高度な対策：
+  +  対策の             最低限実装すべきセキュリティ対策：
+  +                                                                                  •   国際規格等におけるリスクベースの考え方    利害関係者への情報開示
+  +基本的な考え方                                              • 組織ガバナンス・取引先管理、システム防
+  +                  • 基礎的な組織的対策とシステム防御策を中                                               に基づき、自組織に必要な改善工程を整
+  +                                                       御・検知、インシデント対応等包括的な対策           備、システムに対しては現時点でのベスト
+  +                                                                                                               による対話の促進
+  +                    心に実施                               を実施                            プラクティスの対策を実施
+  +                                                                                                             サプライチェーン間の結び付きが強
+  +要求事項     有効期間            26件                    １年     43件    ３年 （ 毎年自己評価を実施し
+  +                                                                   結果を評価機関へ提出 ）           （今後検討）             固・複雑な主要製造業（自動車、半導
+  +                                                                                                             体等）、流通、金融業等において、優先
+  + 評価スキーム                    専門家確認付き自己評価                       第三者評価                        第三者評価              的に本制度の利用を促進。
+  +
+  +                                                                                      ※ ISMS適合性評価制度、★3・4との
+  +
+  +                                                                                                                              9
+  +                                                                                      整合性も踏まえ、対策事項を今後検討
+  +© 2026 Innovation Platform Agency, Japan（IPA）
+  +
+   制度の運営体制
+  @@ -185,3 +231,3 @@
+                                                                 登録希望組織
+  -© 2026 Innovation Platform Agency, Japan（IPA）                                                             9
+  +© 2026 Innovation Platform Agency, Japan（IPA）                                                             10
+   
+  @@ -217,7 +263,6 @@
+                                    する者であって、研修事業者が提供する研修を受講し、制度運営機関に登録している者である。
+  -                                                                      出典： 基本規程（SCS-100）   10
+  -© 2026 Innovation Platform Agency, Japan（IPA）
+  +                                                                      出典： 基本規程（SCS-100）
+  +© 2026 Innovation Platform Agency, Japan（IPA）                                             11
+   
+   制度規程・評価用ガイド等の公開
+  -
+   
+  @@ -228,6 +273,6 @@
+               SCS-112     指定委員会規則                 指定委員会                      一般公開   2026年8月28日
+  - 規則
+  -            SCS-210     評価機関指定規則                制度運営機関・指定委員会・評価機関          一般公開   2026年8月28日
+  + 規則         SCS-210     評価機関指定規則                制度運営機関・指定委員会・評価機関          一般公開   2026年8月28日
+               SCS-220     技術検証事業者指定規則             制度運営機関・指定委員会・技術検証事業者       一般公開   2026年8月28日
+               SCS-230     研修事業者指定規則               制度運営機関・指定委員会・研修事業者         一般公開   2026年8月28日
+  +            SCS-710     SCSセキュリティ専門家規則          SCSセキュリティ専門家               一般公開   2026年12月24日
+               SCS-310     評価機関指定基準                制度運営機関・指定委員会・評価機関          一般公開   2026年9月11日
+  @@ -244,6 +289,5 @@
+    手引         SCS-530     研修事業者指定手順               指定委員会・制度運営機関               一般公開   2026年9月11日
+  -解説書         SCS-610     ★3・★4 登録申請の手引           登録希望組織                     一般公開   今後公開予定
+  +解説書         SCS-610     ★3・★4 登録申請の手引           登録希望組織                     一般公開   2026年12月24日
+               SCS-620     ★3・★4 要求事項・評価基準 解説書     登録希望組織・SCSセキュリティ専門家        一般公開   2026年10月28日
+  -
+  ````
+
+  （残り 1105 行は [差分ファイル](diffs/2026-12-24/www.ipa.go.jp__security__scs__rcu1hd0000007ajp-att__SCS-overview-v1.1.pdf.diff) を参照）
+
+  </details>
+
+- **文書追加** [★3・★4登録申請の手引](https://www.ipa.go.jp/security/scs/dbu78f0000004fos-att/SCS-610_registration-guide.pdf) — [原本](../documents/scs/entry/SCS-610_registration-guide.pdf) / [md](../documents/scs/entry/SCS-610_registration-guide.pdf.md)
+- **文書追加** [★3★4登録申請の手引_様式-1 ハッシュ値報告書（★3用）](https://www.ipa.go.jp/security/scs/dbu78f0000004fos-att/SCS-610_hash-report.xlsx) — [原本](../documents/scs/entry/SCS-610_hash-report.xlsx) / [md](../documents/scs/entry/SCS-610_hash-report.xlsx.md)
+- **文書追加** [SCSセキュリティ専門家規則](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-710_scs-expert_policy.pdf) — [原本](../documents/scs/regulation/SCS-710_scs-expert_policy.pdf) / [md](../documents/scs/regulation/SCS-710_scs-expert_policy.pdf.md)
+- **文書追加** [第3回指定委員会(2026年12月7日) 配付資料](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Handouts_03-1207.pdf) — [原本](../documents/scs/advisory-committeess/Handouts_03-1207.pdf) / [md](../documents/scs/advisory-committeess/Handouts_03-1207.pdf.md)
+- **文書追加** [第3回指定委員会(2026年12月7日) 議事要旨](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_03-1207.pdf) — [原本](../documents/scs/advisory-committeess/Summary_03-1207.pdf) / [md](../documents/scs/advisory-committeess/Summary_03-1207.pdf.md)
+- **文書差し替え** [第2回指定委員会(2026年8月20日) 議事要旨（Summary_02-0820.pdf → Summary_03-0820.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_03-0820.pdf) — [原本](../documents/scs/advisory-committeess/Summary_03-0820.pdf) / [md](../documents/scs/advisory-committeess/Summary_03-0820.pdf.md)
+- **文書追加** [評価機関](https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_hyouka.pdf) — [原本](../documents/scs/security-experts-organization/index/20261224_sitei_daichou_hyouka.pdf) / [md](../documents/scs/security-experts-organization/index/20261224_sitei_daichou_hyouka.pdf.md)
+- **文書追加** [技術検証事業者](https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_gijyutu.pdf) — [原本](../documents/scs/security-experts-organization/index/20261224_sitei_daichou_gijyutu.pdf) / [md](../documents/scs/security-experts-organization/index/20261224_sitei_daichou_gijyutu.pdf.md)
+- **文書追加** [研修事業者](https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_kensyu.pdf) — [原本](../documents/scs/security-experts-organization/index/20261224_sitei_daichou_kensyu.pdf) / [md](../documents/scs/security-experts-organization/index/20261224_sitei_daichou_kensyu.pdf.md)
 
 ### 2026-12-17
 
-- **ページ更新** [SCS評価制度の詳細情報 [2026年12月16日] 制度説明資料（概要）を公開しました。](https://www.ipa.go.jp/security/scs/details.html)（+9 / -6） — [md](../documents/scs/details.md) / [diff](diffs/2026-12-17/www.ipa.go.jp__security__scs__details.html.diff)
+- **ページ更新** [SCS評価制度の詳細情報 [2026年12月16日] 制度説明資料（概要）を公開しました。](https://www.ipa.go.jp/security/scs/details.html)（+9 / -6） — [md](../archive/scs/2026-12-17_details.md) / [diff](diffs/2026-12-17/www.ipa.go.jp__security__scs__details.html.diff)
 
   <details><summary>差分を表示</summary>
 
@@ -103,7 +618,7 @@
 
   </details>
 
-- **文書更新** [SCS評価制度説明資料](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf)（+20 / -29） — [原本](../documents/scs/details/SCS-overview.pdf) / [md](../documents/scs/details/SCS-overview.pdf.md) / [diff](diffs/2026-12-17/www.ipa.go.jp__security__scs__rcu1hd0000007ajp-att__SCS-overview.pdf.diff)
+- **文書更新** [SCS評価制度説明資料](https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf)（+20 / -29） — [原本](../archive/scs/details/2026-12-17_SCS-overview.pdf) / [md](../archive/scs/details/2026-12-17_SCS-overview.pdf.md) / [diff](diffs/2026-12-17/www.ipa.go.jp__security__scs__rcu1hd0000007ajp-att__SCS-overview.pdf.diff)
 
   <details><summary>差分を表示</summary>
 
@@ -188,7 +703,7 @@
 
 ### 2026-12-09
 
-- **ページ更新** [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月8日] お知らせを追加しました。](https://www.ipa.go.jp/security/scs/index.html)（+5 / -3） — [md](../documents/scs/index.md) / [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__index.html.diff)
+- **ページ更新** [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月8日] お知らせを追加しました。](https://www.ipa.go.jp/security/scs/index.html)（+5 / -3） — [md](../archive/scs/2026-12-09_index.md) / [diff](diffs/2026-12-09/www.ipa.go.jp__security__scs__index.html.diff)
 
   <details><summary>差分を表示</summary>
 
@@ -260,7 +775,7 @@
 
 ### 2026-12-03
 
-- **ページ更新** [よくある質問 [2026年12月3日] よくある質問を一部修正しました。](https://www.ipa.go.jp/security/scs/faq.html)（+6 / -3） — [md](../documents/scs/faq.md) / [diff](diffs/2026-12-03/www.ipa.go.jp__security__scs__faq.html.diff)
+- **ページ更新** [よくある質問 [2026年12月3日] よくある質問を一部修正しました。](https://www.ipa.go.jp/security/scs/faq.html)（+6 / -3） — [md](../archive/scs/2026-12-03_faq.md) / [diff](diffs/2026-12-03/www.ipa.go.jp__security__scs__faq.html.diff)
 
   <details><summary>差分を表示</summary>
 
@@ -348,7 +863,7 @@
 
   </details>
 
-- **ページ更新** [制度規程 [2026年12月1日] 基本規程を一部修正し、再公開しました。](https://www.ipa.go.jp/security/scs/regulation.html)（+7 / -4） — [md](../documents/scs/regulation.md) / [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__regulation.html.diff)
+- **ページ更新** [制度規程 [2026年12月1日] 基本規程を一部修正し、再公開しました。](https://www.ipa.go.jp/security/scs/regulation.html)（+7 / -4） — [md](../archive/scs/2026-12-02_regulation.md) / [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__regulation.html.diff)
 
   <details><summary>差分を表示</summary>
 
@@ -1117,7 +1632,7 @@
   </details>
 
 - **ページ追加** [制度規程](https://www.ipa.go.jp/security/scs/regulation.html)（トップページ配下から追加） — [md](../archive/scs/2026-11-27_regulation.md)
-- **ページ追加** [委員会](https://www.ipa.go.jp/security/scs/advisory-committeess.html)（トップページ配下から追加） — [md](../documents/scs/advisory-committeess.md)
+- **ページ追加** [委員会](https://www.ipa.go.jp/security/scs/advisory-committeess.html)（トップページ配下から追加） — [md](../archive/scs/2026-11-27_advisory-committeess.md)
 - **本文変更（更新履歴に記載なし）** [よくある質問](https://www.ipa.go.jp/security/scs/faq.html)（+1 / -1） — [md](../archive/scs/2026-11-27_faq.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__faq.html.diff)
 
   <details><summary>差分を表示</summary>
@@ -1227,117 +1742,12 @@
   </details>
 
 - **文書差し替え** [技術検証事業者指定規則（SCS-220.pdf → SCS-220.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-220.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-220.pdf) / [md](../documents/scs/regulation/SCS-220.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-220.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/regulation/2026-10-28_SCS-220.pdf.md
-  +++ documents/scs/regulation/SCS-220.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-220.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-220.pdf -->
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [研修事業者指定規則（SCS-230.pdf → SCS-230.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-230.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-230.pdf) / [md](../documents/scs/regulation/SCS-230.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-230.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/regulation/2026-10-28_SCS-230.pdf.md
-  +++ documents/scs/regulation/SCS-230.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-230.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-230.pdf -->
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [評価機関指定基準（SCS-310_hyouka-kijyun.pdf → SCS-310_hyouka-kijyun.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-310_hyouka-kijyun.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-310_hyouka-kijyun.pdf) / [md](../documents/scs/regulation/SCS-310_hyouka-kijyun.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-310_hyouka-kijyun.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/regulation/2026-10-28_SCS-310_hyouka-kijyun.pdf.md
-  +++ documents/scs/regulation/SCS-310_hyouka-kijyun.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-310_hyouka-kijyun.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-310_hyouka-kijyun.pdf -->
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [技術検証事業者指定基準（SCS-320_gijyutukenshou-kijyun.pdf → SCS-320_gijyutukenshou-kijyun.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-320_gijyutukenshou-kijyun.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-320_gijyutukenshou-kijyun.pdf) / [md](../documents/scs/regulation/SCS-320_gijyutukenshou-kijyun.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-320_gijyutukenshou-kijyun.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/regulation/2026-10-28_SCS-320_gijyutukenshou-kijyun.pdf.md
-  +++ documents/scs/regulation/SCS-320_gijyutukenshou-kijyun.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-320_gijyutukenshou-kijyun.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-320_gijyutukenshou-kijyun.pdf -->
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [研修事業者指定基準（SCS-330A_kenshuu-kijyun.pdf → SCS-330A_kenshuu-kijyun.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-330A_kenshuu-kijyun.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-330A_kenshuu-kijyun.pdf) / [md](../documents/scs/regulation/SCS-330A_kenshuu-kijyun.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-330A_kenshuu-kijyun.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/regulation/2026-10-28_SCS-330A_kenshuu-kijyun.pdf.md
-  +++ documents/scs/regulation/SCS-330A_kenshuu-kijyun.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-330A_kenshuu-kijyun.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-330A_kenshuu-kijyun.pdf -->
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [研修実施基準（SCS-330B_kenshuu-jissi-kijyun.pdf → SCS-330B_kenshuu-jissi-kijyun.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-330B_kenshuu-jissi-kijyun.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-330B_kenshuu-jissi-kijyun.pdf) / [md](../documents/scs/regulation/SCS-330B_kenshuu-jissi-kijyun.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-330B_kenshuu-jissi-kijyun.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/regulation/2026-11-02_SCS-330B_kenshuu-jissi-kijyun.pdf.md
-  +++ documents/scs/regulation/SCS-330B_kenshuu-jissi-kijyun.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-330B_kenshuu-jissi-kijyun.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-330B_kenshuu-jissi-kijyun.pdf -->
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [評価機関指定手順（SCS-510_hyouka-tejyun.pdf → SCS-510_hyouka-tejyun.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-510_hyouka-tejyun.pdf)（+3 / -3） — [原本](../documents/scs/regulation/SCS-510_hyouka-tejyun.pdf) / [md](../documents/scs/regulation/SCS-510_hyouka-tejyun.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-510_hyouka-tejyun.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/regulation/2026-10-28_SCS-510_hyouka-tejyun.pdf.md
-  +++ documents/scs/regulation/SCS-510_hyouka-tejyun.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-510_hyouka-tejyun.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-510_hyouka-tejyun.pdf -->
-   
-  @@ -131,4 +131,4 @@
-   新規に指定を申請する者は、評価機関指定基準、評価機関指定手順（本手順）を確認
-  -の上、指定の申請様式に必要事項を記入し、代表者による記名押印又は電子署名の上、
-  -制度運営機関に提出する。
-  +の上、指定の申請様式に必要事項を記入し、代表者又による記名押印又は電子署名の
-  +上、制度運営機関に提出する。
-   申請者は、申請書を提出する際は、次の各号の資料を添付する。
-  ````
-
-  </details>
-
 - **文書差し替え** [技術検証事業者指定手順（SCS-520_gijyutukeshou-tejyun.pdf → SCS-520_gijyutukeshou-tejyun.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-520_gijyutukeshou-tejyun.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-520_gijyutukeshou-tejyun.pdf) / [md](../documents/scs/regulation/SCS-520_gijyutukeshou-tejyun.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-520_gijyutukeshou-tejyun.pdf.diff)
 - **文書差し替え** [研修事業者指定手順（SCS-530_kenshuu-tejyun.pdf → SCS-530_kenshuu-tejyun.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-530_kenshuu-tejyun.pdf)（+3 / -3） — [原本](../documents/scs/regulation/SCS-530_kenshuu-tejyun.pdf) / [md](../documents/scs/regulation/SCS-530_kenshuu-tejyun.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-530_kenshuu-tejyun.pdf.diff)
 - **文書差し替え** [第3回運営審議委員会(2026年9月11日) 配付資料（SCS-0911_BriefingMaterials_upd.pdf → SCS-0911_BriefingMaterials_upd.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0911_BriefingMaterials_upd.pdf)（+28 / -32） — [原本](../documents/scs/advisory-committeess/SCS-0911_BriefingMaterials_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0911_BriefingMaterials_upd.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0911_BriefingMaterials_upd.pdf.diff)
@@ -1347,7 +1757,7 @@
 - **文書差し替え** [第1回運営審議委員会(2026年6月10日) 配付資料（SCS-0610_BriefingMaterials.pdf → SCS-0610_BriefingMaterials.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0610_BriefingMaterials.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0610_BriefingMaterials.pdf) / [md](../documents/scs/advisory-committeess/SCS-0610_BriefingMaterials.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0610_BriefingMaterials.pdf.diff)
 - **文書差し替え** [第1回運営審議委員会(2026年6月10日) 議事要旨（SCS-0610_ConciseMinutes.pdf → SCS-0610_ConciseMinutes_upd.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0610_ConciseMinutes_upd.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/SCS-0610_ConciseMinutes_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0610_ConciseMinutes_upd.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0610_ConciseMinutes_upd.pdf.diff)
 - **文書差し替え** [第2回指定委員会(2026年8月20日) 配付資料（Handouts_02-0820_pt.pdf → Handouts_02-0820_pt.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Handouts_02-0820_pt.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/Handouts_02-0820_pt.pdf) / [md](../documents/scs/advisory-committeess/Handouts_02-0820_pt.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__Handouts_02-0820_pt.pdf.diff)
-- **文書差し替え** [第2回指定委員会(2026年8月20日) 議事要旨（Summary_02-0820.pdf → Summary_02-0820.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_02-0820.pdf)（+1 / -1） — [原本](../documents/scs/advisory-committeess/Summary_02-0820.pdf) / [md](../documents/scs/advisory-committeess/Summary_02-0820.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__Summary_02-0820.pdf.diff)
+- **文書差し替え** [第2回指定委員会(2026年8月20日) 議事要旨（Summary_02-0820.pdf → Summary_02-0820.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_02-0820.pdf)（+1 / -1） — [原本](../archive/scs/advisory-committeess/2026-11-27_Summary_02-0820.pdf) / [md](../archive/scs/advisory-committeess/2026-11-27_Summary_02-0820.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__Summary_02-0820.pdf.diff)
 - **文書差し替え** [第1回指定委員会(2026年7月27日) 配付資料（SCS-0727_BriefingMaterials.pdf → SCS-0727_BriefingMaterials_upd.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0727_BriefingMaterials_upd.pdf)（+4 / -2） — [原本](../documents/scs/advisory-committeess/SCS-0727_BriefingMaterials_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0727_BriefingMaterials_upd.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0727_BriefingMaterials_upd.pdf.diff)
 - **文書差し替え** [第1回指定委員会(2026年7月27日) 議事要旨（SCS-0727_ConciseMinutes.pdf → SCS-0727_ConciseMinutes_upd.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/SCS-0727_ConciseMinutes_upd.pdf)（+5 / -5） — [原本](../documents/scs/advisory-committeess/SCS-0727_ConciseMinutes_upd.pdf) / [md](../documents/scs/advisory-committeess/SCS-0727_ConciseMinutes_upd.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__SCS-0727_ConciseMinutes_upd.pdf.diff)
 
@@ -1388,7 +1798,7 @@
 - **ページ追加** [制度規程・委員会](https://www.ipa.go.jp/security/scs/regulation-advisory-committeess.html)（トップページ配下から追加） — [md](../archive/scs/2026-10-28_regulation-advisory-committeess.md)
 - **ページ追加** [評価機関・技術検証事業者・研修事業者 新規申請事業者向け説明会](https://www.ipa.go.jp/security/scs/security-experts-organization/setsumeikai.html)（トップページ配下から追加） — [md](../documents/scs/security-experts-organization/setsumeikai.md)
 - **ページ追加** [SCS評価制度の詳細情報](https://www.ipa.go.jp/security/scs/details.html)（トップページ配下から追加） — [md](../archive/scs/2026-10-28_details.md)
-- **ページ追加** [評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html)（トップページ配下から追加） — [md](../documents/scs/security-experts-organization/index.md)
+- **ページ追加** [評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html)（トップページ配下から追加） — [md](../archive/scs/security-experts-organization/2026-10-28_index.md)
 - **ページ追加** [関連制度・施策](https://www.ipa.go.jp/security/scs/related-regulations-policies.html)（トップページ配下から追加） — [md](../archive/scs/2026-10-28_related-regulations-policies.md)
 - **ページ追加** [よくある質問](https://www.ipa.go.jp/security/scs/faq.html)（トップページ配下から追加） — [md](../archive/scs/2026-10-28_faq.md)
 - **ページ追加** [指定申請について（評価機関・技術検証事業者・研修事業者向け）](https://www.ipa.go.jp/security/scs/security-experts-organization/shiteishinsei.html)（トップページ配下から追加） — [md](../archive/scs/security-experts-organization/2026-10-28_shiteishinsei.md)

@@ -162,6 +162,62 @@
         }
       ]
     },
+    "https://www.ipa.go.jp/security/scs/dbu78f0000004fos-att/SCS-610_hash-report.xlsx": {
+      "doc_no": "SCS-610",
+      "first_seen": "2026-12-24",
+      "official_updated": null,
+      "page": "https://www.ipa.go.jp/security/scs/entry.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/entry.html"
+      ],
+      "section": "★3・★4登録申請の手引",
+      "status": "active",
+      "title": "★3★4登録申請の手引_様式-1 ハッシュ値報告書（★3用）",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "last_modified": "Thu, 24 Dec 2026 06:32:18 GMT",
+          "markdown": "documents/scs/entry/SCS-610_hash-report.xlsx.md",
+          "original": "documents/scs/entry/SCS-610_hash-report.xlsx",
+          "page": "https://www.ipa.go.jp/security/scs/entry.html",
+          "removed": 0,
+          "sha256": "45ff3ed1316f31ac4b171412fa45db4bb09c64da980b170b142c796da57110e2",
+          "size": 18568,
+          "url": "https://www.ipa.go.jp/security/scs/dbu78f0000004fos-att/SCS-610_hash-report.xlsx",
+          "version": "2026-12-24"
+        }
+      ]
+    },
+    "https://www.ipa.go.jp/security/scs/dbu78f0000004fos-att/SCS-610_registration-guide.pdf": {
+      "doc_no": "SCS-610",
+      "first_seen": "2026-12-24",
+      "official_updated": "2026年12月24日",
+      "page": "https://www.ipa.go.jp/security/scs/entry.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/entry.html"
+      ],
+      "section": "★3・★4登録申請の手引",
+      "status": "active",
+      "title": "★3・★4登録申請の手引",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "last_modified": "Thu, 24 Dec 2026 06:32:18 GMT",
+          "markdown": "documents/scs/entry/SCS-610_registration-guide.pdf.md",
+          "original": "documents/scs/entry/SCS-610_registration-guide.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/entry.html",
+          "removed": 0,
+          "sha256": "03bf4f21882797551969544c23ef08202fab334e00fae62a2c2c983ee6b47624",
+          "size": 5263785,
+          "url": "https://www.ipa.go.jp/security/scs/dbu78f0000004fos-att/SCS-610_registration-guide.pdf",
+          "version": "2026-12-24"
+        }
+      ]
+    },
     "https://www.ipa.go.jp/security/scs/rcu1hd00000075om-att/pricelist.pdf": {
       "doc_no": null,
       "first_seen": "2026-10-28",
@@ -901,14 +957,15 @@
       "title": "第2回指定委員会(2026年8月20日) 議事要旨",
       "versions": []
     },
-    "https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf": {
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview-v1.1.pdf": {
       "doc_no": null,
-      "first_seen": "2026-10-28",
+      "first_seen": "2026-12-24",
       "official_updated": null,
       "page": "https://www.ipa.go.jp/security/scs/details.html",
       "pages": [
         "https://www.ipa.go.jp/security/scs/details.html"
       ],
+      "replaces": "https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf",
       "section": "概要説明資料",
       "status": "active",
       "title": "SCS評価制度説明資料",
@@ -930,19 +987,48 @@
         },
         {
           "added": 20,
+          "archived": true,
           "date": "2026-12-17",
           "diff": "history/diffs/2026-12-17/www.ipa.go.jp__security__scs__rcu1hd0000007ajp-att__SCS-overview.pdf.diff",
           "last_modified": "Wed, 16 Dec 2026 08:01:50 GMT",
-          "markdown": "documents/scs/details/SCS-overview.pdf.md",
-          "original": "documents/scs/details/SCS-overview.pdf",
+          "markdown": "archive/scs/details/2026-12-17_SCS-overview.pdf.md",
+          "original": "archive/scs/details/2026-12-17_SCS-overview.pdf",
           "page": "https://www.ipa.go.jp/security/scs/details.html",
           "removed": 29,
           "sha256": "3f87ac647de3353e840973e02efdac50fbc62b2e803e904889f7e78403e9efce",
           "size": 2043205,
           "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf",
           "version": "2026-12-17"
+        },
+        {
+          "added": 700,
+          "date": "2026-12-24",
+          "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__rcu1hd0000007ajp-att__SCS-overview-v1.1.pdf.diff",
+          "last_modified": "Thu, 24 Dec 2026 06:32:25 GMT",
+          "markdown": "documents/scs/details/SCS-overview-v1.1.pdf.md",
+          "original": "documents/scs/details/SCS-overview-v1.1.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/details.html",
+          "removed": 427,
+          "sha256": "e3398305c44d9f48bbd0f8d7399f0ac6f02b3b60bf5516dbb0d535720ed56d5d",
+          "size": 2813811,
+          "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview-v1.1.pdf",
+          "version": "2026-12-24"
         }
       ]
+    },
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview.pdf": {
+      "doc_no": null,
+      "first_seen": "2026-10-28",
+      "official_updated": null,
+      "page": "https://www.ipa.go.jp/security/scs/details.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/details.html"
+      ],
+      "removed": "2026-12-24",
+      "section": "概要説明資料",
+      "status": "replaced",
+      "title": "SCS評価制度説明資料",
+      "versions": []
     },
     "https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview_1p.pdf": {
       "doc_no": null,
@@ -1040,6 +1126,34 @@
           "size": 1569646,
           "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Handouts_02-0820_pt.pdf",
           "version": "2026-11-27"
+        }
+      ]
+    },
+    "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Handouts_03-1207.pdf": {
+      "doc_no": null,
+      "first_seen": "2026-12-24",
+      "official_updated": null,
+      "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/advisory-committeess.html"
+      ],
+      "section": "第3回指定委員会(2026年12月7日)",
+      "status": "active",
+      "title": "第3回指定委員会(2026年12月7日) 配付資料",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "last_modified": "Thu, 24 Dec 2026 06:32:23 GMT",
+          "markdown": "documents/scs/advisory-committeess/Handouts_03-1207.pdf.md",
+          "original": "documents/scs/advisory-committeess/Handouts_03-1207.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
+          "removed": 0,
+          "sha256": "45543638698b0d4f9621a2ded6250d413aa1228aba02e390aff662812bbc5594",
+          "size": 1631993,
+          "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Handouts_03-1207.pdf",
+          "version": "2026-12-24"
         }
       ]
     },
@@ -1403,7 +1517,22 @@
       "pages": [
         "https://www.ipa.go.jp/security/scs/advisory-committeess.html"
       ],
+      "removed": "2026-12-24",
       "replaces": "https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/Summary_02-0820.pdf",
+      "section": "第2回指定委員会(2026年8月20日)",
+      "status": "replaced",
+      "title": "第2回指定委員会(2026年8月20日) 議事要旨",
+      "versions": []
+    },
+    "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_03-0820.pdf": {
+      "doc_no": null,
+      "first_seen": "2026-12-24",
+      "official_updated": null,
+      "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/advisory-committeess.html"
+      ],
+      "replaces": "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_02-0820.pdf",
       "section": "第2回指定委員会(2026年8月20日)",
       "status": "active",
       "title": "第2回指定委員会(2026年8月20日) 議事要旨",
@@ -1425,17 +1554,60 @@
         },
         {
           "added": 1,
+          "archived": true,
           "date": "2026-11-27",
           "diff": "history/diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__Summary_02-0820.pdf.diff",
           "last_modified": "Fri, 27 Nov 2026 06:03:11 GMT",
-          "markdown": "documents/scs/advisory-committeess/Summary_02-0820.pdf.md",
-          "original": "documents/scs/advisory-committeess/Summary_02-0820.pdf",
+          "markdown": "archive/scs/advisory-committeess/2026-11-27_Summary_02-0820.pdf.md",
+          "original": "archive/scs/advisory-committeess/2026-11-27_Summary_02-0820.pdf",
           "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
           "removed": 1,
           "sha256": "2b401f2b33a36734a26834cea7cabec4444a55d0c4e30621aaef8780fab9d694",
           "size": 255857,
           "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_02-0820.pdf",
           "version": "2026-11-27"
+        },
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "last_modified": "Thu, 24 Dec 2026 06:32:24 GMT",
+          "markdown": "documents/scs/advisory-committeess/Summary_03-0820.pdf.md",
+          "original": "documents/scs/advisory-committeess/Summary_03-0820.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
+          "removed": 0,
+          "sha256": "b6ec5ce7981ae89a97337aded5c5e0e7858d88aae4731ade5b88518e1c46dea7",
+          "size": 228434,
+          "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_03-0820.pdf",
+          "version": "2026-12-24"
+        }
+      ]
+    },
+    "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_03-1207.pdf": {
+      "doc_no": null,
+      "first_seen": "2026-12-24",
+      "official_updated": null,
+      "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/advisory-committeess.html"
+      ],
+      "section": "第3回指定委員会(2026年12月7日)",
+      "status": "active",
+      "title": "第3回指定委員会(2026年12月7日) 議事要旨",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "last_modified": "Thu, 24 Dec 2026 06:32:24 GMT",
+          "markdown": "documents/scs/advisory-committeess/Summary_03-1207.pdf.md",
+          "original": "documents/scs/advisory-committeess/Summary_03-1207.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
+          "removed": 0,
+          "sha256": "dd0c7a3e172708d19088475624339638c762524a63e4a210779ae3fac31f5a04",
+          "size": 242672,
+          "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_03-1207.pdf",
+          "version": "2026-12-24"
         }
       ]
     },
@@ -2085,6 +2257,118 @@
         }
       ]
     },
+    "https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-710_scs-expert_policy.pdf": {
+      "doc_no": "SCS-710",
+      "first_seen": "2026-12-24",
+      "official_updated": "2026年12月24日",
+      "page": "https://www.ipa.go.jp/security/scs/regulation.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/regulation.html"
+      ],
+      "section": "制度規則",
+      "status": "active",
+      "title": "SCSセキュリティ専門家規則",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "last_modified": "Thu, 24 Dec 2026 06:32:28 GMT",
+          "markdown": "documents/scs/regulation/SCS-710_scs-expert_policy.pdf.md",
+          "original": "documents/scs/regulation/SCS-710_scs-expert_policy.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/regulation.html",
+          "removed": 0,
+          "sha256": "aee999b793a78395b4dd8d153a4670c1983be72c44b56a2bbcf3d9ae5a8cabcc",
+          "size": 323950,
+          "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-710_scs-expert_policy.pdf",
+          "version": "2026-12-24"
+        }
+      ]
+    },
+    "https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_gijyutu.pdf": {
+      "doc_no": null,
+      "first_seen": "2026-12-24",
+      "official_updated": null,
+      "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html"
+      ],
+      "section": "技術検証事業者",
+      "status": "active",
+      "title": "技術検証事業者",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "last_modified": "Thu, 24 Dec 2026 06:31:08 GMT",
+          "markdown": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_gijyutu.pdf.md",
+          "original": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_gijyutu.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
+          "removed": 0,
+          "sha256": "b336f8cb6229a6141cdde1dcb2d524bb593383b4f2aaada8a7aff34134dc2744",
+          "size": 840717,
+          "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_gijyutu.pdf",
+          "version": "2026-12-24"
+        }
+      ]
+    },
+    "https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_hyouka.pdf": {
+      "doc_no": null,
+      "first_seen": "2026-12-24",
+      "official_updated": null,
+      "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html"
+      ],
+      "section": "評価機関",
+      "status": "active",
+      "title": "評価機関",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "last_modified": "Thu, 24 Dec 2026 06:31:08 GMT",
+          "markdown": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_hyouka.pdf.md",
+          "original": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_hyouka.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
+          "removed": 0,
+          "sha256": "41c21ffd2edaca1daf9444549dee4b0d36ed00a7db8a55c18f6717661743388d",
+          "size": 858245,
+          "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_hyouka.pdf",
+          "version": "2026-12-24"
+        }
+      ]
+    },
+    "https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_kensyu.pdf": {
+      "doc_no": null,
+      "first_seen": "2026-12-24",
+      "official_updated": null,
+      "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
+      "pages": [
+        "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html"
+      ],
+      "section": "研修事業者",
+      "status": "active",
+      "title": "研修事業者",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "last_modified": "Thu, 24 Dec 2026 06:31:09 GMT",
+          "markdown": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_kensyu.pdf.md",
+          "original": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_kensyu.pdf",
+          "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
+          "removed": 0,
+          "sha256": "e8d30d1ccb20cd975b4295a1412779ae4dcdc8c6a73def24a9ba243d22bd3c1a",
+          "size": 590959,
+          "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_kensyu.pdf",
+          "version": "2026-12-24"
+        }
+      ]
+    },
     "https://www.ipa.go.jp/security/scs/security-experts-organization/rqr7mi0000003fch-att/shitei_faq.pdf": {
       "doc_no": null,
       "first_seen": "2026-10-28",
@@ -2169,10 +2453,241 @@
   },
   "events": [
     {
+      "added": 13,
+      "date": "2026-12-24",
+      "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__index.html.diff",
+      "markdown": "documents/scs/index.md",
+      "original": null,
+      "removed": 4,
+      "title": "サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月24日] お知らせを追加しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/index.html",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 14,
+      "date": "2026-12-24",
+      "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__details.html.diff",
+      "markdown": "documents/scs/details.md",
+      "original": null,
+      "removed": 12,
+      "title": "SCS評価制度の詳細情報 [2026年12月24日] SCS評価制度説明資料を更新しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/details.html",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/entry.md",
+      "note": "トップページのカードから追加",
+      "original": null,
+      "removed": 0,
+      "title": "登録申請手続き",
+      "type": "ページ追加",
+      "url": "https://www.ipa.go.jp/security/scs/entry.html",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 15,
+      "date": "2026-12-24",
+      "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__regulation.html.diff",
+      "markdown": "documents/scs/regulation.md",
+      "original": null,
+      "removed": 2,
+      "title": "制度規程 [2026年12月24日] SCSセキュリティ専門家規則を公開しました",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/regulation.html",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 12,
+      "date": "2026-12-24",
+      "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__advisory-committeess.html.diff",
+      "markdown": "documents/scs/advisory-committeess.md",
+      "original": null,
+      "removed": 3,
+      "title": "委員会 [2026年12月24日] 第3回指定委員会の配付資料と議事要旨を公開しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 18,
+      "date": "2026-12-24",
+      "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__security-experts-organization__index.html.diff",
+      "markdown": "documents/scs/security-experts-organization/index.md",
+      "original": null,
+      "removed": 4,
+      "title": "評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家 [2026年12月24日] 評価機関・技術検証事業者・研修事業者を公開しました。 「SCSセキュリティ専門家の登録」を公開しました。 「制度研修（制度理解）」を公開しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 28,
+      "date": "2026-12-24",
+      "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__faq.html.diff",
+      "markdown": "documents/scs/faq.md",
+      "original": null,
+      "removed": 13,
+      "title": "よくある質問 [2026年12月24日] よくある質問を一部修正しました。",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/scs/faq.html",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/security-experts-organization/expert.md",
+      "note": "カード（評価機関・技術検証事業者・研修事業者・SCSセキ…）から追加",
+      "original": null,
+      "removed": 0,
+      "title": "SCSセキュリティ専門家の登録",
+      "type": "ページ追加",
+      "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/security-experts-organization/training.md",
+      "note": "カード（評価機関・技術検証事業者・研修事業者・SCSセキ…）から追加",
+      "original": null,
+      "removed": 0,
+      "title": "制度研修（制度理解）",
+      "type": "ページ追加",
+      "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/training.html",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 700,
+      "date": "2026-12-24",
+      "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__rcu1hd0000007ajp-att__SCS-overview-v1.1.pdf.diff",
+      "markdown": "documents/scs/details/SCS-overview-v1.1.pdf.md",
+      "original": "documents/scs/details/SCS-overview-v1.1.pdf",
+      "removed": 427,
+      "title": "SCS評価制度説明資料（SCS-overview.pdf → SCS-overview-v1.1.pdf）",
+      "type": "文書差し替え",
+      "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview-v1.1.pdf",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/entry/SCS-610_registration-guide.pdf.md",
+      "original": "documents/scs/entry/SCS-610_registration-guide.pdf",
+      "removed": 0,
+      "title": "★3・★4登録申請の手引",
+      "type": "文書追加",
+      "url": "https://www.ipa.go.jp/security/scs/dbu78f0000004fos-att/SCS-610_registration-guide.pdf",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/entry/SCS-610_hash-report.xlsx.md",
+      "original": "documents/scs/entry/SCS-610_hash-report.xlsx",
+      "removed": 0,
+      "title": "★3★4登録申請の手引_様式-1 ハッシュ値報告書（★3用）",
+      "type": "文書追加",
+      "url": "https://www.ipa.go.jp/security/scs/dbu78f0000004fos-att/SCS-610_hash-report.xlsx",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/regulation/SCS-710_scs-expert_policy.pdf.md",
+      "original": "documents/scs/regulation/SCS-710_scs-expert_policy.pdf",
+      "removed": 0,
+      "title": "SCSセキュリティ専門家規則",
+      "type": "文書追加",
+      "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-710_scs-expert_policy.pdf",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/advisory-committeess/Handouts_03-1207.pdf.md",
+      "original": "documents/scs/advisory-committeess/Handouts_03-1207.pdf",
+      "removed": 0,
+      "title": "第3回指定委員会(2026年12月7日) 配付資料",
+      "type": "文書追加",
+      "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Handouts_03-1207.pdf",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/advisory-committeess/Summary_03-1207.pdf.md",
+      "original": "documents/scs/advisory-committeess/Summary_03-1207.pdf",
+      "removed": 0,
+      "title": "第3回指定委員会(2026年12月7日) 議事要旨",
+      "type": "文書追加",
+      "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_03-1207.pdf",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/advisory-committeess/Summary_03-0820.pdf.md",
+      "original": "documents/scs/advisory-committeess/Summary_03-0820.pdf",
+      "removed": 0,
+      "title": "第2回指定委員会(2026年8月20日) 議事要旨（Summary_02-0820.pdf → Summary_03-0820.pdf）",
+      "type": "文書差し替え",
+      "url": "https://www.ipa.go.jp/security/scs/rqr7mi000000evd2-att/Summary_03-0820.pdf",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_hyouka.pdf.md",
+      "original": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_hyouka.pdf",
+      "removed": 0,
+      "title": "評価機関",
+      "type": "文書追加",
+      "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_hyouka.pdf",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_gijyutu.pdf.md",
+      "original": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_gijyutu.pdf",
+      "removed": 0,
+      "title": "技術検証事業者",
+      "type": "文書追加",
+      "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_gijyutu.pdf",
+      "version": "2026-12-24"
+    },
+    {
+      "added": 0,
+      "date": "2026-12-24",
+      "diff": null,
+      "markdown": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_kensyu.pdf.md",
+      "original": "documents/scs/security-experts-organization/index/20261224_sitei_daichou_kensyu.pdf",
+      "removed": 0,
+      "title": "研修事業者",
+      "type": "文書追加",
+      "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/rcu1hd000001dnci-att/20261224_sitei_daichou_kensyu.pdf",
+      "version": "2026-12-24"
+    },
+    {
       "added": 9,
       "date": "2026-12-17",
       "diff": "history/diffs/2026-12-17/www.ipa.go.jp__security__scs__details.html.diff",
-      "markdown": "documents/scs/details.md",
+      "markdown": "archive/scs/2026-12-17_details.md",
       "original": null,
       "removed": 6,
       "title": "SCS評価制度の詳細情報 [2026年12月16日] 制度説明資料（概要）を公開しました。",
@@ -2184,8 +2699,8 @@
       "added": 20,
       "date": "2026-12-17",
       "diff": "history/diffs/2026-12-17/www.ipa.go.jp__security__scs__rcu1hd0000007ajp-att__SCS-overview.pdf.diff",
-      "markdown": "documents/scs/details/SCS-overview.pdf.md",
-      "original": "documents/scs/details/SCS-overview.pdf",
+      "markdown": "archive/scs/details/2026-12-17_SCS-overview.pdf.md",
+      "original": "archive/scs/details/2026-12-17_SCS-overview.pdf",
       "removed": 29,
       "title": "SCS評価制度説明資料",
       "type": "文書更新",
@@ -2208,7 +2723,7 @@
       "added": 5,
       "date": "2026-12-09",
       "diff": "history/diffs/2026-12-09/www.ipa.go.jp__security__scs__index.html.diff",
-      "markdown": "documents/scs/index.md",
+      "markdown": "archive/scs/2026-12-09_index.md",
       "original": null,
       "removed": 3,
       "title": "サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月8日] お知らせを追加しました。",
@@ -2232,7 +2747,7 @@
       "added": 6,
       "date": "2026-12-03",
       "diff": "history/diffs/2026-12-03/www.ipa.go.jp__security__scs__faq.html.diff",
-      "markdown": "documents/scs/faq.md",
+      "markdown": "archive/scs/2026-12-03_faq.md",
       "original": null,
       "removed": 3,
       "title": "よくある質問 [2026年12月3日] よくある質問を一部修正しました。",
@@ -2256,7 +2771,7 @@
       "added": 7,
       "date": "2026-12-02",
       "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__regulation.html.diff",
-      "markdown": "documents/scs/regulation.md",
+      "markdown": "archive/scs/2026-12-02_regulation.md",
       "original": null,
       "removed": 4,
       "title": "制度規程 [2026年12月1日] 基本規程を一部修正し、再公開しました。",
@@ -2389,7 +2904,7 @@
       "added": 0,
       "date": "2026-11-27",
       "diff": null,
-      "markdown": "documents/scs/advisory-committeess.md",
+      "markdown": "archive/scs/2026-11-27_advisory-committeess.md",
       "note": "トップページ配下から追加",
       "original": null,
       "removed": 0,
@@ -2684,8 +3199,8 @@
       "added": 1,
       "date": "2026-11-27",
       "diff": "history/diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000evd2-att__Summary_02-0820.pdf.diff",
-      "markdown": "documents/scs/advisory-committeess/Summary_02-0820.pdf.md",
-      "original": "documents/scs/advisory-committeess/Summary_02-0820.pdf",
+      "markdown": "archive/scs/advisory-committeess/2026-11-27_Summary_02-0820.pdf.md",
+      "original": "archive/scs/advisory-committeess/2026-11-27_Summary_02-0820.pdf",
       "removed": 1,
       "title": "第2回指定委員会(2026年8月20日) 議事要旨（Summary_02-0820.pdf → Summary_02-0820.pdf）",
       "type": "文書差し替え",
@@ -2928,7 +3443,7 @@
       "added": 0,
       "date": "2026-10-28",
       "diff": null,
-      "markdown": "documents/scs/security-experts-organization/index.md",
+      "markdown": "archive/scs/security-experts-organization/2026-10-28_index.md",
       "note": "トップページ配下から追加",
       "original": null,
       "removed": 0,
@@ -3577,7 +4092,7 @@
         "独立行政法人情報処理推進機構 理事長 齊藤 裕"
       ],
       "first_seen": "2026-10-28",
-      "order": 9,
+      "order": 10,
       "page": "https://www.ipa.go.jp/choutatsu/koubo/2026/koubo20260626.html",
       "scope": "SCS評価制度",
       "selector": "main",
@@ -3600,6 +4115,10 @@
     },
     "https://www.ipa.go.jp/security/scs/advisory-committeess.html": {
       "changelog": [
+        {
+          "date": "2026年12月24日",
+          "text": "第3回指定委員会の配付資料と議事要旨を公開しました。"
+        },
         {
           "date": "2026年11月27日",
           "text": "制度規程・委員会のページを分割し、再公開しました。"
@@ -3639,33 +4158,49 @@
       ],
       "dates": [
         "公開日：2026年4月21日",
-        "最終更新日：2026年11月27日"
+        "最終更新日：2026年12月24日"
       ],
       "first_seen": "2026-11-27",
-      "order": 4,
+      "order": 5,
       "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "bab94502c1d3d6b0ada2bde6ce07ea75d1174029940559b50679a17448448b89",
+      "sha256": "5f78a19e9c54d03ca7aeb200b934eab93dcf2469510e04b5e052f12a2fc6f20a",
       "status": "active",
       "title": "委員会",
       "versions": [
         {
           "added": 0,
+          "archived": true,
           "date": "2026-11-27",
           "diff": null,
-          "markdown": "documents/scs/advisory-committeess.md",
+          "markdown": "archive/scs/2026-11-27_advisory-committeess.md",
           "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
           "removed": 0,
           "sha256": "bab94502c1d3d6b0ada2bde6ce07ea75d1174029940559b50679a17448448b89",
           "url": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
           "version": "2026-11-27"
+        },
+        {
+          "added": 12,
+          "date": "2026-12-24",
+          "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__advisory-committeess.html.diff",
+          "markdown": "documents/scs/advisory-committeess.md",
+          "page": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
+          "removed": 3,
+          "sha256": "5f78a19e9c54d03ca7aeb200b934eab93dcf2469510e04b5e052f12a2fc6f20a",
+          "url": "https://www.ipa.go.jp/security/scs/advisory-committeess.html",
+          "version": "2026-12-24"
         }
       ],
       "via": "トップページのカード"
     },
     "https://www.ipa.go.jp/security/scs/details.html": {
       "changelog": [
+        {
+          "date": "2026年12月24日",
+          "text": "SCS評価制度説明資料を更新しました。"
+        },
         {
           "date": "2026年12月16日",
           "text": "制度説明資料（概要）を公開しました。"
@@ -3697,14 +4232,14 @@
       ],
       "dates": [
         "公開日：2026年4月21日",
-        "最終更新日：2026年12月16日"
+        "最終更新日：2026年12月24日"
       ],
       "first_seen": "2026-10-28",
       "order": 1,
       "page": "https://www.ipa.go.jp/security/scs/details.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "e995b272edb0d2f55295db71bdde526c945a70bc48109735b44cdc4dd729226d",
+      "sha256": "98d1fa631497472a4817f6f3296a47f75daef55dba8c948596d89e56095793e5",
       "status": "active",
       "title": "SCS評価制度の詳細情報",
       "versions": [
@@ -3746,20 +4281,69 @@
         },
         {
           "added": 9,
+          "archived": true,
           "date": "2026-12-17",
           "diff": "history/diffs/2026-12-17/www.ipa.go.jp__security__scs__details.html.diff",
-          "markdown": "documents/scs/details.md",
+          "markdown": "archive/scs/2026-12-17_details.md",
           "page": "https://www.ipa.go.jp/security/scs/details.html",
           "removed": 6,
           "sha256": "e995b272edb0d2f55295db71bdde526c945a70bc48109735b44cdc4dd729226d",
           "url": "https://www.ipa.go.jp/security/scs/details.html",
           "version": "2026-12-17"
+        },
+        {
+          "added": 14,
+          "date": "2026-12-24",
+          "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__details.html.diff",
+          "markdown": "documents/scs/details.md",
+          "page": "https://www.ipa.go.jp/security/scs/details.html",
+          "removed": 12,
+          "sha256": "98d1fa631497472a4817f6f3296a47f75daef55dba8c948596d89e56095793e5",
+          "url": "https://www.ipa.go.jp/security/scs/details.html",
+          "version": "2026-12-24"
+        }
+      ],
+      "via": "トップページのカード"
+    },
+    "https://www.ipa.go.jp/security/scs/entry.html": {
+      "changelog": [
+        {
+          "date": "2026年12月24日",
+          "text": "新規公開しました。"
+        }
+      ],
+      "dates": [
+        "公開日：2026年12月24日"
+      ],
+      "first_seen": "2026-12-24",
+      "order": 2,
+      "page": "https://www.ipa.go.jp/security/scs/entry.html",
+      "scope": "SCS評価制度",
+      "selector": "main.container--col2__main",
+      "sha256": "a31893d6e274bcc7995326b4dff7aeeea6eff6ae90d9543c83613963479e6e5b",
+      "status": "active",
+      "title": "登録申請手続き",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "markdown": "documents/scs/entry.md",
+          "page": "https://www.ipa.go.jp/security/scs/entry.html",
+          "removed": 0,
+          "sha256": "a31893d6e274bcc7995326b4dff7aeeea6eff6ae90d9543c83613963479e6e5b",
+          "url": "https://www.ipa.go.jp/security/scs/entry.html",
+          "version": "2026-12-24"
         }
       ],
       "via": "トップページのカード"
     },
     "https://www.ipa.go.jp/security/scs/faq.html": {
       "changelog": [
+        {
+          "date": "2026年12月24日",
+          "text": "よくある質問を一部修正しました。"
+        },
         {
           "date": "2026年12月3日",
           "text": "よくある質問を一部修正しました。"
@@ -3791,14 +4375,14 @@
       ],
       "dates": [
         "公開日：2026年4月21日",
-        "最終更新日：2026年12月3日"
+        "最終更新日：2026年12月24日"
       ],
       "first_seen": "2026-10-28",
-      "order": 6,
+      "order": 7,
       "page": "https://www.ipa.go.jp/security/scs/faq.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "7c53a27e41957b158b6ae8d7dc309c374de7d86dd34ef718111a78ac93455186",
+      "sha256": "2e7d8efc529cc62b0f4d6c29107cae4233083c8a5e7038768c12a2a283497d60",
       "status": "active",
       "title": "よくある質問",
       "versions": [
@@ -3851,20 +4435,36 @@
         },
         {
           "added": 6,
+          "archived": true,
           "date": "2026-12-03",
           "diff": "history/diffs/2026-12-03/www.ipa.go.jp__security__scs__faq.html.diff",
-          "markdown": "documents/scs/faq.md",
+          "markdown": "archive/scs/2026-12-03_faq.md",
           "page": "https://www.ipa.go.jp/security/scs/faq.html",
           "removed": 3,
           "sha256": "7c53a27e41957b158b6ae8d7dc309c374de7d86dd34ef718111a78ac93455186",
           "url": "https://www.ipa.go.jp/security/scs/faq.html",
           "version": "2026-12-03"
+        },
+        {
+          "added": 28,
+          "date": "2026-12-24",
+          "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__faq.html.diff",
+          "markdown": "documents/scs/faq.md",
+          "page": "https://www.ipa.go.jp/security/scs/faq.html",
+          "removed": 13,
+          "sha256": "2e7d8efc529cc62b0f4d6c29107cae4233083c8a5e7038768c12a2a283497d60",
+          "url": "https://www.ipa.go.jp/security/scs/faq.html",
+          "version": "2026-12-24"
         }
       ],
       "via": "トップページのカード"
     },
     "https://www.ipa.go.jp/security/scs/index.html": {
       "changelog": [
+        {
+          "date": "2026年12月24日",
+          "text": "お知らせを追加しました。"
+        },
         {
           "date": "2026年12月8日",
           "text": "お知らせを追加しました。"
@@ -3900,10 +4500,6 @@
         {
           "date": "2026年7月7日",
           "text": "メールニュースの登録フォームを公開しました。"
-        },
-        {
-          "date": "2026年6月12日",
-          "text": "お知らせを追加しました。"
         }
       ],
       "dates": [],
@@ -3912,7 +4508,7 @@
       "page": "https://www.ipa.go.jp/security/scs/index.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "ff94abf27df0019f38dc9b0ffc032e3ab0cfb8c83f355d28184aafc987e21ec4",
+      "sha256": "a3ac019bd899bc99b6014405d7cfa55599eb3d6a2cb7d4ad620ee25f65c3f468",
       "status": "active",
       "title": "サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）",
       "versions": [
@@ -3954,14 +4550,26 @@
         },
         {
           "added": 5,
+          "archived": true,
           "date": "2026-12-09",
           "diff": "history/diffs/2026-12-09/www.ipa.go.jp__security__scs__index.html.diff",
-          "markdown": "documents/scs/index.md",
+          "markdown": "archive/scs/2026-12-09_index.md",
           "page": "https://www.ipa.go.jp/security/scs/index.html",
           "removed": 3,
           "sha256": "ff94abf27df0019f38dc9b0ffc032e3ab0cfb8c83f355d28184aafc987e21ec4",
           "url": "https://www.ipa.go.jp/security/scs/index.html",
           "version": "2026-12-09"
+        },
+        {
+          "added": 13,
+          "date": "2026-12-24",
+          "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__index.html.diff",
+          "markdown": "documents/scs/index.md",
+          "page": "https://www.ipa.go.jp/security/scs/index.html",
+          "removed": 4,
+          "sha256": "a3ac019bd899bc99b6014405d7cfa55599eb3d6a2cb7d4ad620ee25f65c3f468",
+          "url": "https://www.ipa.go.jp/security/scs/index.html",
+          "version": "2026-12-24"
         }
       ],
       "via": "トップページ"
@@ -4053,6 +4661,10 @@
     "https://www.ipa.go.jp/security/scs/regulation.html": {
       "changelog": [
         {
+          "date": "2026年12月24日",
+          "text": "SCSセキュリティ専門家規則を公開しました"
+        },
+        {
           "date": "2026年12月1日",
           "text": "基本規程を一部修正し、再公開しました。"
         },
@@ -4087,14 +4699,14 @@
       ],
       "dates": [
         "公開日：2026年4月21日",
-        "最終更新日：2026年12月1日"
+        "最終更新日：2026年12月24日"
       ],
       "first_seen": "2026-11-27",
-      "order": 2,
+      "order": 3,
       "page": "https://www.ipa.go.jp/security/scs/regulation.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "de764d47632088b2c0579bf14981e646bc5e9f1faec3c88ab452c4952b58ec4e",
+      "sha256": "6993869afe438bcd75b610aa9aa5c7b88bbe8c5b6e3d67bb9add5285dc88c8eb",
       "status": "active",
       "title": "制度規程",
       "versions": [
@@ -4112,14 +4724,26 @@
         },
         {
           "added": 7,
+          "archived": true,
           "date": "2026-12-02",
           "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__scs__regulation.html.diff",
-          "markdown": "documents/scs/regulation.md",
+          "markdown": "archive/scs/2026-12-02_regulation.md",
           "page": "https://www.ipa.go.jp/security/scs/regulation.html",
           "removed": 4,
           "sha256": "de764d47632088b2c0579bf14981e646bc5e9f1faec3c88ab452c4952b58ec4e",
           "url": "https://www.ipa.go.jp/security/scs/regulation.html",
           "version": "2026-12-02"
+        },
+        {
+          "added": 15,
+          "date": "2026-12-24",
+          "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__regulation.html.diff",
+          "markdown": "documents/scs/regulation.md",
+          "page": "https://www.ipa.go.jp/security/scs/regulation.html",
+          "removed": 2,
+          "sha256": "6993869afe438bcd75b610aa9aa5c7b88bbe8c5b6e3d67bb9add5285dc88c8eb",
+          "url": "https://www.ipa.go.jp/security/scs/regulation.html",
+          "version": "2026-12-24"
         }
       ],
       "via": "トップページのカード"
@@ -4144,7 +4768,7 @@
         "最終更新日：2026年12月2日"
       ],
       "first_seen": "2026-10-28",
-      "order": 7,
+      "order": 8,
       "page": "https://www.ipa.go.jp/security/scs/related-regulations-policies.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -4202,7 +4826,7 @@
         "最終更新日：2026年12月1日"
       ],
       "first_seen": "2026-10-28",
-      "order": 3,
+      "order": 4,
       "page": "https://www.ipa.go.jp/security/scs/requirements-criteria.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -4258,8 +4882,46 @@
       ],
       "via": "トップページのカード"
     },
+    "https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html": {
+      "changelog": [
+        {
+          "date": "2026年12月24日",
+          "text": "新規公開しました。"
+        }
+      ],
+      "dates": [
+        "公開日：2026年12月24日",
+        "最終更新日：2026年12月24日"
+      ],
+      "first_seen": "2026-12-24",
+      "order": 12,
+      "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html",
+      "scope": "SCS評価制度",
+      "selector": "main.container--col2__main",
+      "sha256": "a397c7372b3bc7e0f191b690fc9eca23b74d9139dac412466bef64a0de8951c1",
+      "status": "active",
+      "title": "SCSセキュリティ専門家の登録",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "markdown": "documents/scs/security-experts-organization/expert.md",
+          "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html",
+          "removed": 0,
+          "sha256": "a397c7372b3bc7e0f191b690fc9eca23b74d9139dac412466bef64a0de8951c1",
+          "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html",
+          "version": "2026-12-24"
+        }
+      ],
+      "via": "カード（評価機関・技術検証事業者・研修事業者・SCSセキ…）"
+    },
     "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html": {
       "changelog": [
+        {
+          "date": "2026年12月24日",
+          "text": "評価機関・技術検証事業者・研修事業者を公開しました。 「SCSセキュリティ専門家の登録」を公開しました。 「制度研修（制度理解）」を公開しました。"
+        },
         {
           "date": "2026年10月28日",
           "text": "技術検証事業者・研修事業者について追記しました。"
@@ -4279,23 +4941,36 @@
       ],
       "dates": [],
       "first_seen": "2026-10-28",
-      "order": 5,
+      "order": 6,
       "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "add8463821ef2522b7820474b2d8b1b40aaa6198999eec995702abd4661aa5c8",
+      "sha256": "f7f65b760b01344d3223a5b25f92dc809feb8c5e8a3be54eb1d10d271ecf83f7",
       "status": "active",
       "title": "評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家",
       "versions": [
         {
           "added": 0,
+          "archived": true,
           "date": "2026-10-28",
           "diff": null,
-          "markdown": "documents/scs/security-experts-organization/index.md",
+          "markdown": "archive/scs/security-experts-organization/2026-10-28_index.md",
+          "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
           "removed": 0,
           "sha256": "add8463821ef2522b7820474b2d8b1b40aaa6198999eec995702abd4661aa5c8",
           "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
           "version": "2026-10-28"
+        },
+        {
+          "added": 18,
+          "date": "2026-12-24",
+          "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__security-experts-organization__index.html.diff",
+          "markdown": "documents/scs/security-experts-organization/index.md",
+          "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
+          "removed": 4,
+          "sha256": "f7f65b760b01344d3223a5b25f92dc809feb8c5e8a3be54eb1d10d271ecf83f7",
+          "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html",
+          "version": "2026-12-24"
         }
       ],
       "via": "トップページのカード"
@@ -4328,7 +5003,7 @@
         "最終更新日：2026年10月26日"
       ],
       "first_seen": "2026-10-28",
-      "order": 11,
+      "order": 14,
       "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/setsumeikai.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -4389,7 +5064,7 @@
         "最終更新日：2026年10月26日"
       ],
       "first_seen": "2026-10-28",
-      "order": 10,
+      "order": 11,
       "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/shiteishinsei.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
@@ -4422,6 +5097,39 @@
         }
       ],
       "via": "カード（SCS評価制度の詳細情報）"
+    },
+    "https://www.ipa.go.jp/security/scs/security-experts-organization/training.html": {
+      "changelog": [
+        {
+          "date": "2026年12月24日",
+          "text": "新規公開しました。"
+        }
+      ],
+      "dates": [
+        "公開日：2026年12月24日"
+      ],
+      "first_seen": "2026-12-24",
+      "order": 13,
+      "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/training.html",
+      "scope": "SCS評価制度",
+      "selector": "main.container--col2__main",
+      "sha256": "a260ceb8e73008a6d985c7240dc5e0d82f591c574556ad0036866a058b738631",
+      "status": "active",
+      "title": "制度研修（制度理解）",
+      "versions": [
+        {
+          "added": 0,
+          "date": "2026-12-24",
+          "diff": null,
+          "markdown": "documents/scs/security-experts-organization/training.md",
+          "page": "https://www.ipa.go.jp/security/scs/security-experts-organization/training.html",
+          "removed": 0,
+          "sha256": "a260ceb8e73008a6d985c7240dc5e0d82f591c574556ad0036866a058b738631",
+          "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/training.html",
+          "version": "2026-12-24"
+        }
+      ],
+      "via": "カード（評価機関・技術検証事業者・研修事業者・SCSセキ…）"
     },
     "https://www.ipa.go.jp/security/sme/otasuke-scs.html": {
       "changelog": [
@@ -4472,7 +5180,7 @@
         "独立行政法人情報処理推進機構 セキュリティセンター"
       ],
       "first_seen": "2026-10-28",
-      "order": 8,
+      "order": 9,
       "page": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",

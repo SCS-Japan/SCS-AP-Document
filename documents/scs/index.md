@@ -26,6 +26,14 @@ dates: []
 
 ## お知らせ
 
+- 【2026年12月24日】
+  - [「評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家」のページに評価機関・技術検証事業者・研修事業者を公開しました。](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html)
+  - [「SCSセキュリティ専門家の登録」のページを公開しました。](https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html)
+  - [「制度研修(制度理解)」のページを公開しました。](https://www.ipa.go.jp/security/scs/security-experts-organization/training.html)
+  - [「登録申請手続き」ページを公開しました。](https://www.ipa.go.jp/security/scs/entry.html)
+  - [「制度規程」のページにSCSセキュリティ専門家規則を公開しました。](https://www.ipa.go.jp/security/scs/regulation.html)
+  - [「委員会」のページに第３回指定委員会の配付資料と議事要旨を公開しました。](https://www.ipa.go.jp/security/scs/advisory-committeess.html)
+  - 「SCS評価制度の詳細情報」、「よくある質問」を更新しました。
 - 【2026年12月8日】
   - [制度ロゴマークを公開しました。](https://www.ipa.go.jp/security/scs/details.html)
 - 【2026年12月1日】
@@ -68,6 +76,7 @@ dates: []
   - サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）のサイトを公開しました。
 
 - [SCS評価制度の詳細情報](https://www.ipa.go.jp/security/scs/details.html)
+- [登録申請手続き](https://www.ipa.go.jp/security/scs/entry.html)
 - [制度規程](https://www.ipa.go.jp/security/scs/regulation.html)
 - [要求事項・評価基準及び評価用ガイド類](https://www.ipa.go.jp/security/scs/requirements-criteria.html)
 - [委員会](https://www.ipa.go.jp/security/scs/advisory-committeess.html)
@@ -80,10 +89,13 @@ dates: []
 IPA セキュリティセンター リスクマネジメント部 セキュリティ制度グループ
 
 - [「SCS評価制度 に関するお問い合わせ」](https://info.ipa.go.jp/form/pub/inquire/scs-inq)
-  - SCS評価制度に関してご質問されたい方は、上記の問い合わせフォーム「SCS評価制度 に関するお問い合わせ」より、お問い合わせ下さい。
+  - SCS評価制度に関してご質問されたい方は、上記の問い合わせフォーム「SCS評価制度に関するお問い合わせ」より、お問い合わせ下さい。
 
 ## 更新履歴
 
+- 2026年12月24日
+
+  お知らせを追加しました。
 - 2026年12月8日
 
   お知らせを追加しました。
@@ -111,6 +123,3 @@ IPA セキュリティセンター リスクマネジメント部 セキュリ�
 - 2026年7月7日
 
   メールニュースの登録フォームを公開しました。
-- 2026年6月12日
-
-  お知らせを追加しました。
