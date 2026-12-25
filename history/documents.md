@@ -1,6 +1,6 @@
 # 取得対象のページと文書
 
-最終確認：2026-12-24
+最終確認：2026-12-25
 
 ## ページ
 
@@ -15,7 +15,7 @@
 | [評価機関・技術検証事業者・研修事業者・SCSセキュリティ専門家](https://www.ipa.go.jp/security/scs/security-experts-organization/index.html) | トップページのカード | 2026年12月24日 | 掲載中 | 2026-12-24 | [md](../documents/scs/security-experts-organization/index.md) |
 | [よくある質問](https://www.ipa.go.jp/security/scs/faq.html) | トップページのカード | 2026年12月24日 | 掲載中 | 2026-12-24 | [md](../documents/scs/faq.md) |
 | [関連制度・施策](https://www.ipa.go.jp/security/scs/related-regulations-policies.html) | トップページのカード | 2026年12月2日 | 掲載中 | 2026-12-02 | [md](../documents/scs/related-regulations-policies.md) |
-| [サイバーセキュリティお助け隊サービス（新類型）実証事業](https://www.ipa.go.jp/security/sme/otasuke-scs.html) | トップページのリンク | 2026年12月1日 | 掲載中 | 2026-12-02 | [md](../documents/sme/otasuke-scs.md) |
+| [サイバーセキュリティお助け隊サービス（新類型）実証事業](https://www.ipa.go.jp/security/sme/otasuke-scs.html) | トップページのリンク | 2026年12月25日 | 掲載中 | 2026-12-25 | [md](../documents/sme/otasuke-scs.md) |
 | [「サイバーセキュリティお助け隊サービス（新類型）実証事業」に係る企画競争](https://www.ipa.go.jp/choutatsu/koubo/2026/koubo20260626.html) | トップページのリンク | 2026年7月21日 | 掲載中 | 2026-10-28 | [md](../documents/choutatsu/koubo/2026/koubo20260626.md) |
 | [指定申請について（評価機関・技術検証事業者・研修事業者向け）](https://www.ipa.go.jp/security/scs/security-experts-organization/shiteishinsei.html) | カード（SCS評価制度の詳細情報） | 2026年10月26日 | 掲載中 | 2026-11-27 | [md](../documents/scs/security-experts-organization/shiteishinsei.md) |
 | [SCSセキュリティ専門家の登録](https://www.ipa.go.jp/security/scs/security-experts-organization/expert.html) | カード（評価機関・技術検証事業者・研修事業者・SCSセキ…） | 2026年12月24日 | 掲載中 | 2026-12-24 | [md](../documents/scs/security-experts-organization/expert.md) |
@@ -132,6 +132,18 @@
 
 ### ページの過去の版
 
+<details><summary>サイバーセキュリティお助け隊サービス（新類型）実証事業（掲載中）</summary>
+
+| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
+|---|---|---|---|---|---|
+| 2026-12-25 | documents（最新） |  | +7 / -7 | [md](../documents/sme/otasuke-scs.md) | [diff](diffs/2026-12-25/www.ipa.go.jp__security__sme__otasuke-scs.html.diff) |
+| 2026-12-02 | archive |  | +7 / -8 | [md](../archive/sme/2026-12-02_otasuke-scs.md) | [diff](diffs/2026-12-02/www.ipa.go.jp__security__sme__otasuke-scs.html.diff) |
+| 2026-11-09 | archive |  | +8 / -8 | [md](../archive/sme/2026-11-09_otasuke-scs.md) | [diff](diffs/2026-11-09/www.ipa.go.jp__security__sme__otasuke-scs.html.diff) |
+| 2026-11-06 | archive |  | +7 / -4 | [md](../archive/sme/2026-11-06_otasuke-scs.md) | [diff](diffs/2026-11-06/www.ipa.go.jp__security__sme__otasuke-scs.html.diff) |
+| 2026-10-28 | archive |  | — | [md](../archive/sme/2026-10-28_otasuke-scs.md) | — |
+
+</details>
+
 <details><summary>サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）（掲載中）</summary>
 
 | バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
@@ -214,17 +226,6 @@
 |---|---|---|---|---|---|
 | 2026-12-02 | documents（最新） |  | +25 / -2 | [md](../documents/scs/related-regulations-policies.md) | [diff](diffs/2026-12-02/www.ipa.go.jp__security__scs__related-regulations-policies.html.diff) |
 | 2026-10-28 | archive |  | — | [md](../archive/scs/2026-10-28_related-regulations-policies.md) | — |
-
-</details>
-
-<details><summary>サイバーセキュリティお助け隊サービス（新類型）実証事業（掲載中）</summary>
-
-| バージョン | 保存先 | サイズ | 変更行 | 保存 | 差分 |
-|---|---|---|---|---|---|
-| 2026-12-02 | documents（最新） |  | +7 / -8 | [md](../documents/sme/otasuke-scs.md) | [diff](diffs/2026-12-02/www.ipa.go.jp__security__sme__otasuke-scs.html.diff) |
-| 2026-11-09 | archive |  | +8 / -8 | [md](../archive/sme/2026-11-09_otasuke-scs.md) | [diff](diffs/2026-11-09/www.ipa.go.jp__security__sme__otasuke-scs.html.diff) |
-| 2026-11-06 | archive |  | +7 / -4 | [md](../archive/sme/2026-11-06_otasuke-scs.md) | [diff](diffs/2026-11-06/www.ipa.go.jp__security__sme__otasuke-scs.html.diff) |
-| 2026-10-28 | archive |  | — | [md](../archive/sme/2026-10-28_otasuke-scs.md) | — |
 
 </details>
 

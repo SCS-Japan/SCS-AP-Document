@@ -64,6 +64,51 @@
 
 ## 検知した変更
 
+### 2026-12-25
+
+- **ページ更新** [サイバーセキュリティお助け隊サービス（新類型）実証事業 [2026年12月25日] 事業者の募集状況等を更新](https://www.ipa.go.jp/security/sme/otasuke-scs.html)（+7 / -7） — [md](../documents/sme/otasuke-scs.md) / [diff](diffs/2026-12-25/www.ipa.go.jp__security__sme__otasuke-scs.html.diff)
+
+  <details><summary>差分を表示</summary>
+
+  ````diff
+  --- archive/sme/2026-12-02_otasuke-scs.md
+  +++ documents/sme/otasuke-scs.md
+  @@ -3,3 +3,3 @@
+   title: "サイバーセキュリティお助け隊サービス（新類型）実証事業"
+  -dates: ["公開日：2026年9月15日", "最終更新日：2026年12月1日", "独立行政法人情報処理推進機構 セキュリティセンター"]
+  +dates: ["公開日：2026年9月15日", "最終更新日：2026年12月25日", "独立行政法人情報処理推進機構 セキュリティセンター"]
+   ---
+  @@ -9,3 +9,3 @@
+   
+  -最終更新日：2026年12月1日
+  +最終更新日：2026年12月25日
+   
+  @@ -222,3 +222,3 @@
+   
+  -現在第2クール募集中
+  +**募集終了。キャンセル待ち**
+   
+  @@ -397,3 +397,3 @@
+   
+  -現在募集中
+  +第1クール締切済み。次回募集予定は現時点で未定
+   
+  @@ -621,2 +621,5 @@
+   
+  +- 2026年12月25日
+  +
+  +  事業者の募集状況等を更新
+   - 2026年12月1日
+  @@ -649,4 +652 @@
+     「株式会社アクシス」へ実証サービス紹介サイトのリンクを追加
+  -- 2026年9月17日
+  -
+  -  「株式会社セキュアイノベーション」へ実証サービス紹介サイトのリンクを追加および連絡先（電子メール）を変更
+  ````
+
+  </details>
+
+
 ### 2026-12-24
 
 - **ページ更新** [サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） [2026年12月24日] お知らせを追加しました。](https://www.ipa.go.jp/security/scs/index.html)（+13 / -4） — [md](../documents/scs/index.md) / [diff](diffs/2026-12-24/www.ipa.go.jp__security__scs__index.html.diff)
@@ -1044,7 +1089,7 @@
 
   </details>
 
-- **ページ更新** [サイバーセキュリティお助け隊サービス（新類型）実証事業 [2026年12月1日] 事業者の募集状況等を更新](https://www.ipa.go.jp/security/sme/otasuke-scs.html)（+7 / -8） — [md](../documents/sme/otasuke-scs.md) / [diff](diffs/2026-12-02/www.ipa.go.jp__security__sme__otasuke-scs.html.diff)
+- **ページ更新** [サイバーセキュリティお助け隊サービス（新類型）実証事業 [2026年12月1日] 事業者の募集状況等を更新](https://www.ipa.go.jp/security/sme/otasuke-scs.html)（+7 / -8） — [md](../archive/sme/2026-12-02_otasuke-scs.md) / [diff](diffs/2026-12-02/www.ipa.go.jp__security__sme__otasuke-scs.html.diff)
 
   <details><summary>差分を表示</summary>
 
@@ -1727,20 +1772,6 @@
   </details>
 
 - **文書差し替え** [評価機関指定規則（SCS-210.pdf → SCS-210.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-210.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-210.pdf) / [md](../documents/scs/regulation/SCS-210.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-210.pdf.diff)
-
-  <details><summary>差分を表示</summary>
-
-  ````diff
-  --- archive/scs/regulation/2026-10-28_SCS-210.pdf.md
-  +++ documents/scs/regulation/SCS-210.pdf.md
-  @@ -1,2 +1,2 @@
-  -<!-- source: https://www.ipa.go.jp/security/scs/rcu1hd0000007af3-att/SCS-210.pdf -->
-  +<!-- source: https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-210.pdf -->
-   
-  ````
-
-  </details>
-
 - **文書差し替え** [技術検証事業者指定規則（SCS-220.pdf → SCS-220.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-220.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-220.pdf) / [md](../documents/scs/regulation/SCS-220.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-220.pdf.diff)
 - **文書差し替え** [研修事業者指定規則（SCS-230.pdf → SCS-230.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-230.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-230.pdf) / [md](../documents/scs/regulation/SCS-230.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-230.pdf.diff)
 - **文書差し替え** [評価機関指定基準（SCS-310_hyouka-kijyun.pdf → SCS-310_hyouka-kijyun.pdf）](https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-310_hyouka-kijyun.pdf)（+1 / -1） — [原本](../documents/scs/regulation/SCS-310_hyouka-kijyun.pdf) / [md](../documents/scs/regulation/SCS-310_hyouka-kijyun.pdf.md) / [diff](diffs/2026-11-27/www.ipa.go.jp__security__scs__rqr7mi000000ggsi-att__SCS-310_hyouka-kijyun.pdf.diff)

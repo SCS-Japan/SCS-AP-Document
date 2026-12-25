@@ -2453,6 +2453,18 @@
   },
   "events": [
     {
+      "added": 7,
+      "date": "2026-12-25",
+      "diff": "history/diffs/2026-12-25/www.ipa.go.jp__security__sme__otasuke-scs.html.diff",
+      "markdown": "documents/sme/otasuke-scs.md",
+      "original": null,
+      "removed": 7,
+      "title": "サイバーセキュリティお助け隊サービス（新類型）実証事業 [2026年12月25日] 事業者の募集状況等を更新",
+      "type": "ページ更新",
+      "url": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
+      "version": "2026-12-25"
+    },
+    {
       "added": 13,
       "date": "2026-12-24",
       "diff": "history/diffs/2026-12-24/www.ipa.go.jp__security__scs__index.html.diff",
@@ -2819,7 +2831,7 @@
       "added": 7,
       "date": "2026-12-02",
       "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__sme__otasuke-scs.html.diff",
-      "markdown": "documents/sme/otasuke-scs.md",
+      "markdown": "archive/sme/2026-12-02_otasuke-scs.md",
       "original": null,
       "removed": 8,
       "title": "サイバーセキュリティお助け隊サービス（新類型）実証事業 [2026年12月1日] 事業者の募集状況等を更新",
@@ -5134,6 +5146,10 @@
     "https://www.ipa.go.jp/security/sme/otasuke-scs.html": {
       "changelog": [
         {
+          "date": "2026年12月25日",
+          "text": "事業者の募集状況等を更新"
+        },
+        {
           "date": "2026年12月1日",
           "text": "事業者の募集状況等を更新"
         },
@@ -5168,15 +5184,11 @@
         {
           "date": "2026年9月18日",
           "text": "「GMOサイバーセキュリティ byイエラエ株式会社」の連絡先（電子メール）を変更 「株式会社アクシス」へ実証サービス紹介サイトのリンクを追加"
-        },
-        {
-          "date": "2026年9月17日",
-          "text": "「株式会社セキュアイノベーション」へ実証サービス紹介サイトのリンクを追加および連絡先（電子メール）を変更"
         }
       ],
       "dates": [
         "公開日：2026年9月15日",
-        "最終更新日：2026年12月1日",
+        "最終更新日：2026年12月25日",
         "独立行政法人情報処理推進機構 セキュリティセンター"
       ],
       "first_seen": "2026-10-28",
@@ -5184,7 +5196,7 @@
       "page": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
       "scope": "SCS評価制度",
       "selector": "main.container--col2__main",
-      "sha256": "cad2fdc4dd38aeb630ff56c7e7ccc59231e64ac96fbb8020909c902839454709",
+      "sha256": "9d5585347e62f1de5632283853f40a38e15d31abd09e131dfe70511a662c8b03",
       "status": "active",
       "title": "サイバーセキュリティお助け隊サービス（新類型）実証事業",
       "versions": [
@@ -5226,14 +5238,26 @@
         },
         {
           "added": 7,
+          "archived": true,
           "date": "2026-12-02",
           "diff": "history/diffs/2026-12-02/www.ipa.go.jp__security__sme__otasuke-scs.html.diff",
-          "markdown": "documents/sme/otasuke-scs.md",
+          "markdown": "archive/sme/2026-12-02_otasuke-scs.md",
           "page": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
           "removed": 8,
           "sha256": "cad2fdc4dd38aeb630ff56c7e7ccc59231e64ac96fbb8020909c902839454709",
           "url": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
           "version": "2026-12-02"
+        },
+        {
+          "added": 7,
+          "date": "2026-12-25",
+          "diff": "history/diffs/2026-12-25/www.ipa.go.jp__security__sme__otasuke-scs.html.diff",
+          "markdown": "documents/sme/otasuke-scs.md",
+          "page": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
+          "removed": 7,
+          "sha256": "9d5585347e62f1de5632283853f40a38e15d31abd09e131dfe70511a662c8b03",
+          "url": "https://www.ipa.go.jp/security/sme/otasuke-scs.html",
+          "version": "2026-12-25"
         }
       ],
       "via": "トップページのリンク"
